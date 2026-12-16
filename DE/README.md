@@ -21,3 +21,13 @@ Feldkatalog und Pflichtlogik der Erfassungsfragebögen und der BZSt2-/AStG-Meldu
 **Betriebsablauf für den Kanzlei-Bot** (Formularvorschlag → Datenerfassung → ELSTER-Anmeldung HH/ZH → Absenden nur mit Freigabe → Übermittlungsprotokoll ablegen): siehe [`elster/elster-formularausfuellung-ablauf.md`](elster/elster-formularausfuellung-ablauf.md) mit der Vorschlagsliste [`elster/erfassungsformulare.json`](elster/erfassungsformulare.json). Portal- und Formularpraxis (ESt 1 C/1 D, EÜR, USt): [`elster/praxis/ausfuellhinweise-portal.md`](elster/praxis/ausfuellhinweise-portal.md).
 
 Die SharePoint-Listenplanung (Inhaltstypen, Spalten, Forms, Pilot-Site) liegt im Repo `steuerkanzlei` unter `sharepoint-architektur/elster-listen/`.
+
+## Steuererklärungen: Katalog, Feldkataloge, Erhebungslisten
+
+Für die Jahreserklärungen und Anlagen gibt es eine eigene, dreistufige Ablage (Stand VZ 2025):
+
+- **Ebene 1 – Katalog:** [`erklaerungen-katalog.md`](erklaerungen-katalog.md) ([JSON](erklaerungen-katalog.json), [Schema](erklaerungen-katalog.schema.json)) — welche Erklärungen/Anlagen es gibt, Rechtsgrundlage, Abgabeweg.
+- **Ebene 2 – Feldkatalog je Vordruck:** Zeile, Kennzahl, Bezeichnung, Datentyp, Pflicht; Schema [`schemas/erklaerung-feldkatalog.schema.json`](schemas/erklaerung-feldkatalog.schema.json). Ablage unter [`EStG/`](EStG/README.md) und [`UStG/`](UStG/README.md) (`<Steuer>/<VZ>/<formular_id>/`).
+- **Ebene 3 – Erhebungsliste je Vordruck:** welche Angaben und Belege wir vom Mandanten brauchen; Schema [`schemas/erklaerung-erhebungsliste.schema.json`](schemas/erklaerung-erhebungsliste.schema.json).
+
+Die Feldkataloge beruhen auf amtlichen Vordrucken, Anleitungen und der ELSTER-Hilfe, nicht auf einem ERiC-Paket (siehe [`elster/README.md`](elster/README.md) Abschnitt 3.1). Verwendung im Ablauf: [`elster/elster-formularausfuellung-ablauf.md`](elster/elster-formularausfuellung-ablauf.md).

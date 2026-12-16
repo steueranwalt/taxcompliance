@@ -52,6 +52,8 @@ Diese liegen typischerweise im separaten **ERiC-Entwicklerbereich** bzw. in jäh
 - eBilanzen / E-Bilanz-Taxonomien
 - Anmeldungssteuern-Pakete (LStA, UStVA) als eigene COALA-Downloads
 
+**Hinweis zu den Feldkatalogen VZ 2025:** Für ESt-Vordrucke (ESt 1 A/1 C/1 D, Anlagen u. a. V, EÜR, AUS) und für USt 2 A/Anlage UN liegen Feldkataloge und Erhebungslisten unter [`../EStG/README.md`](../EStG/README.md) bzw. [`../UStG/README.md`](../UStG/README.md) (Katalog: [`../erklaerungen-katalog.md`](../erklaerungen-katalog.md)). Sie beruhen auf amtlichen Vordrucken, Anleitungen, BMF-Schreiben bzw. der ELSTER-Hilfe, **nicht** auf einem ERiC-Paket (`eric_pfad` ist überall `null`). Das Inventar [`inventar.json`](inventar.json) führt nur ELSTER-Entwicklerpakete und bleibt unverändert; die ERiC-Formularlücke selbst besteht weiter. Als Bot-Formulare sind sie in [`erfassungsformulare.json`](erfassungsformulare.json) verzeichnet.
+
 ### 3.2 Portal-Downloads noch fehlend
 
 | Datei | Priorität | Grund |
