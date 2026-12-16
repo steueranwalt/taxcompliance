@@ -1,0 +1,320 @@
+{
+  "schema_version": "1.0",
+  "vz": 2025,
+  "formular_id": "anlage-v-fewo",
+  "feldkatalog": "feldkatalog-anlage-v-fewo-2025.json",
+  "stand": "2026-12-16",
+  "fragen": [
+    {
+      "id": "fw_person",
+      "block": "Kopf",
+      "frage": "Wie lauten Name, Vorname und Steuernummer der Person, für die die Anlage V-FeWo erstellt wird? Wie viele Anlagen V-FeWo gibt es (laufende Nummer)?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z01_name",
+        "z02_vorname",
+        "z03_steuernummer",
+        "z03_lfd_nr_anlage"
+      ],
+      "belege": [
+        "Stammdaten der Kanzlei",
+        "Steuerbescheid"
+      ]
+    },
+    {
+      "id": "fw1_zuordnung",
+      "block": "Block 1: 1. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Zu welcher Anlage V (laufende Nummer, Aktenzeichen Grundsteuermessbescheid, ggf. Bezeichnung) gehört die Ferienwohnung/kurzfristig vermietete Wohnung?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z04_lfd_nr_anlage_v",
+        "z05_aktenzeichen_grundsteuermessbescheid",
+        "z06_bezeichnung"
+      ],
+      "belege": [
+        "Grundsteuermessbescheid",
+        "Objektliste/Anlage V"
+      ]
+    },
+    {
+      "id": "fw1_flaeche",
+      "block": "Block 1: 1. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Wie groß ist die Wohnfläche, die an wechselnde Feriengäste bzw. kurzfristig vermietet wird (m²)?",
+      "antworttyp": "zahl",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z07_wohnflaeche_m2"
+      ],
+      "belege": [
+        "Wohnflächenberechnung",
+        "Mietvertrag/Vermittlungsvertrag"
+      ]
+    },
+    {
+      "id": "fw1_nutzung",
+      "block": "Block 1: 1. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Haben Sie die Wohnung 2025 auch selbst genutzt oder unentgeltlich überlassen (oder war Selbstnutzung vorbehalten)? An wie vielen Tagen selbst genutzt, vermietet, leer gestanden?",
+      "antworttyp": "zahl",
+      "pflicht": "pflicht",
+      "erlaeuterung": "Kurzbesuche für Wartung, Reinigung, Renovierung oder Kontrolle zählen nicht als Selbstnutzung. Tage genau angeben.",
+      "bedingung": null,
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z08_selbstnutzung_2025",
+        "z09_tage_selbstnutzung",
+        "z09_vermietungstage",
+        "z09_leerstandstage"
+      ],
+      "belege": [
+        "Buchungskalender/Belegungsübersicht",
+        "Aufzeichnungen zur Eigennutzung"
+      ]
+    },
+    {
+      "id": "fw1_ortsueblich",
+      "block": "Block 1: 1. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Nur wenn Sie nicht selbst genutzt haben: Wie viele Tage sind ortsüblich für die Vermietung an wechselnde Feriengäste (Auskunft Gemeinde/Kurverwaltung)? Wurde ein Vermittler beauftragt und ist Eigennutzung ganzjährig ausgeschlossen? Liegt die Wohnung in der Nähe Ihrer selbst genutzten Wohnung oder an einem Ort mit weiteren selbst genutzten Ferienwohnungen von Ihnen?",
+      "antworttyp": "ja_nein",
+      "pflicht": "bedingt",
+      "bedingung": "ausschließliche Vermietung an wechselnde Feriengäste ohne Selbstnutzung",
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z10_ortsuebliche_vermietungstage",
+        "z11_vermittler_eigennutzung_ausgeschlossen",
+        "z12_naehe_selbst_genutzte_wohnung",
+        "z13_ort_mit_weiteren_selbst_genutzten_fewo"
+      ],
+      "belege": [
+        "Auskunft Fremdenverkehrsamt/Kurverwaltung/Gemeinde",
+        "Vermittlungsvertrag"
+      ]
+    },
+    {
+      "id": "fw2_zuordnung",
+      "block": "Block 2: 2. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Zu welcher Anlage V (laufende Nummer, Aktenzeichen Grundsteuermessbescheid, ggf. Bezeichnung) gehört die Ferienwohnung/kurzfristig vermietete Wohnung?",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn Sie mehr als 1 Ferienwohnung(en)/kurzfristig vermietete Wohnung(en) haben",
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z14_lfd_nr_anlage_v",
+        "z15_aktenzeichen_grundsteuermessbescheid",
+        "z16_bezeichnung"
+      ],
+      "belege": [
+        "Grundsteuermessbescheid",
+        "Objektliste/Anlage V"
+      ]
+    },
+    {
+      "id": "fw2_flaeche",
+      "block": "Block 2: 2. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Wie groß ist die Wohnfläche, die an wechselnde Feriengäste bzw. kurzfristig vermietet wird (m²)?",
+      "antworttyp": "zahl",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn Sie mehr als 1 Ferienwohnung(en)/kurzfristig vermietete Wohnung(en) haben",
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z17_wohnflaeche_m2"
+      ],
+      "belege": [
+        "Wohnflächenberechnung",
+        "Mietvertrag/Vermittlungsvertrag"
+      ]
+    },
+    {
+      "id": "fw2_nutzung",
+      "block": "Block 2: 2. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Haben Sie die Wohnung 2025 auch selbst genutzt oder unentgeltlich überlassen (oder war Selbstnutzung vorbehalten)? An wie vielen Tagen selbst genutzt, vermietet, leer gestanden?",
+      "antworttyp": "zahl",
+      "pflicht": "bedingt",
+      "erlaeuterung": "Kurzbesuche für Wartung, Reinigung, Renovierung oder Kontrolle zählen nicht als Selbstnutzung. Tage genau angeben.",
+      "bedingung": "nur wenn Sie mehr als 1 Ferienwohnung(en)/kurzfristig vermietete Wohnung(en) haben",
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z18_selbstnutzung_2025",
+        "z19_tage_selbstnutzung",
+        "z19_vermietungstage",
+        "z19_leerstandstage"
+      ],
+      "belege": [
+        "Buchungskalender/Belegungsübersicht",
+        "Aufzeichnungen zur Eigennutzung"
+      ]
+    },
+    {
+      "id": "fw2_ortsueblich",
+      "block": "Block 2: 2. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Nur wenn Sie nicht selbst genutzt haben: Wie viele Tage sind ortsüblich für die Vermietung an wechselnde Feriengäste (Auskunft Gemeinde/Kurverwaltung)? Wurde ein Vermittler beauftragt und ist Eigennutzung ganzjährig ausgeschlossen? Liegt die Wohnung in der Nähe Ihrer selbst genutzten Wohnung oder an einem Ort mit weiteren selbst genutzten Ferienwohnungen von Ihnen?",
+      "antworttyp": "ja_nein",
+      "pflicht": "bedingt",
+      "bedingung": "ausschließliche Vermietung an wechselnde Feriengäste ohne Selbstnutzung; nur bei weiterer Wohnung",
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z20_ortsuebliche_vermietungstage",
+        "z21_vermittler_eigennutzung_ausgeschlossen",
+        "z22_naehe_selbst_genutzte_wohnung",
+        "z23_ort_mit_weiteren_selbst_genutzten_fewo"
+      ],
+      "belege": [
+        "Auskunft Fremdenverkehrsamt/Kurverwaltung/Gemeinde",
+        "Vermittlungsvertrag"
+      ]
+    },
+    {
+      "id": "fw3_zuordnung",
+      "block": "Block 3: 3. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Zu welcher Anlage V (laufende Nummer, Aktenzeichen Grundsteuermessbescheid, ggf. Bezeichnung) gehört die Ferienwohnung/kurzfristig vermietete Wohnung?",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn Sie mehr als 2 Ferienwohnung(en)/kurzfristig vermietete Wohnung(en) haben",
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z24_lfd_nr_anlage_v",
+        "z25_aktenzeichen_grundsteuermessbescheid",
+        "z26_bezeichnung"
+      ],
+      "belege": [
+        "Grundsteuermessbescheid",
+        "Objektliste/Anlage V"
+      ]
+    },
+    {
+      "id": "fw3_flaeche",
+      "block": "Block 3: 3. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Wie groß ist die Wohnfläche, die an wechselnde Feriengäste bzw. kurzfristig vermietet wird (m²)?",
+      "antworttyp": "zahl",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn Sie mehr als 2 Ferienwohnung(en)/kurzfristig vermietete Wohnung(en) haben",
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z27_wohnflaeche_m2"
+      ],
+      "belege": [
+        "Wohnflächenberechnung",
+        "Mietvertrag/Vermittlungsvertrag"
+      ]
+    },
+    {
+      "id": "fw3_nutzung",
+      "block": "Block 3: 3. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Haben Sie die Wohnung 2025 auch selbst genutzt oder unentgeltlich überlassen (oder war Selbstnutzung vorbehalten)? An wie vielen Tagen selbst genutzt, vermietet, leer gestanden?",
+      "antworttyp": "zahl",
+      "pflicht": "bedingt",
+      "erlaeuterung": "Kurzbesuche für Wartung, Reinigung, Renovierung oder Kontrolle zählen nicht als Selbstnutzung. Tage genau angeben.",
+      "bedingung": "nur wenn Sie mehr als 2 Ferienwohnung(en)/kurzfristig vermietete Wohnung(en) haben",
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z28_selbstnutzung_2025",
+        "z29_tage_selbstnutzung",
+        "z29_vermietungstage",
+        "z29_leerstandstage"
+      ],
+      "belege": [
+        "Buchungskalender/Belegungsübersicht",
+        "Aufzeichnungen zur Eigennutzung"
+      ]
+    },
+    {
+      "id": "fw3_ortsueblich",
+      "block": "Block 3: 3. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Nur wenn Sie nicht selbst genutzt haben: Wie viele Tage sind ortsüblich für die Vermietung an wechselnde Feriengäste (Auskunft Gemeinde/Kurverwaltung)? Wurde ein Vermittler beauftragt und ist Eigennutzung ganzjährig ausgeschlossen? Liegt die Wohnung in der Nähe Ihrer selbst genutzten Wohnung oder an einem Ort mit weiteren selbst genutzten Ferienwohnungen von Ihnen?",
+      "antworttyp": "ja_nein",
+      "pflicht": "bedingt",
+      "bedingung": "ausschließliche Vermietung an wechselnde Feriengäste ohne Selbstnutzung; nur bei weiterer Wohnung",
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z30_ortsuebliche_vermietungstage",
+        "z31_vermittler_eigennutzung_ausgeschlossen",
+        "z32_naehe_selbst_genutzte_wohnung",
+        "z33_ort_mit_weiteren_selbst_genutzten_fewo"
+      ],
+      "belege": [
+        "Auskunft Fremdenverkehrsamt/Kurverwaltung/Gemeinde",
+        "Vermittlungsvertrag"
+      ]
+    },
+    {
+      "id": "fw4_zuordnung",
+      "block": "Block 4: 4. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Zu welcher Anlage V (laufende Nummer, Aktenzeichen Grundsteuermessbescheid, ggf. Bezeichnung) gehört die Ferienwohnung/kurzfristig vermietete Wohnung?",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn Sie mehr als 3 Ferienwohnung(en)/kurzfristig vermietete Wohnung(en) haben",
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z34_lfd_nr_anlage_v",
+        "z35_aktenzeichen_grundsteuermessbescheid",
+        "z36_bezeichnung"
+      ],
+      "belege": [
+        "Grundsteuermessbescheid",
+        "Objektliste/Anlage V"
+      ]
+    },
+    {
+      "id": "fw4_flaeche",
+      "block": "Block 4: 4. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Wie groß ist die Wohnfläche, die an wechselnde Feriengäste bzw. kurzfristig vermietet wird (m²)?",
+      "antworttyp": "zahl",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn Sie mehr als 3 Ferienwohnung(en)/kurzfristig vermietete Wohnung(en) haben",
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z37_wohnflaeche_m2"
+      ],
+      "belege": [
+        "Wohnflächenberechnung",
+        "Mietvertrag/Vermittlungsvertrag"
+      ]
+    },
+    {
+      "id": "fw4_nutzung",
+      "block": "Block 4: 4. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Haben Sie die Wohnung 2025 auch selbst genutzt oder unentgeltlich überlassen (oder war Selbstnutzung vorbehalten)? An wie vielen Tagen selbst genutzt, vermietet, leer gestanden?",
+      "antworttyp": "zahl",
+      "pflicht": "bedingt",
+      "erlaeuterung": "Kurzbesuche für Wartung, Reinigung, Renovierung oder Kontrolle zählen nicht als Selbstnutzung. Tage genau angeben.",
+      "bedingung": "nur wenn Sie mehr als 3 Ferienwohnung(en)/kurzfristig vermietete Wohnung(en) haben",
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z38_selbstnutzung_2025",
+        "z39_tage_selbstnutzung",
+        "z39_vermietungstage",
+        "z39_leerstandstage"
+      ],
+      "belege": [
+        "Buchungskalender/Belegungsübersicht",
+        "Aufzeichnungen zur Eigennutzung"
+      ]
+    },
+    {
+      "id": "fw4_ortsueblich",
+      "block": "Block 4: 4. Ferienwohnung / kurzfristig vermietete Wohnung",
+      "frage": "Nur wenn Sie nicht selbst genutzt haben: Wie viele Tage sind ortsüblich für die Vermietung an wechselnde Feriengäste (Auskunft Gemeinde/Kurverwaltung)? Wurde ein Vermittler beauftragt und ist Eigennutzung ganzjährig ausgeschlossen? Liegt die Wohnung in der Nähe Ihrer selbst genutzten Wohnung oder an einem Ort mit weiteren selbst genutzten Ferienwohnungen von Ihnen?",
+      "antworttyp": "ja_nein",
+      "pflicht": "bedingt",
+      "bedingung": "ausschließliche Vermietung an wechselnde Feriengäste ohne Selbstnutzung; nur bei weiterer Wohnung",
+      "wiederholbar_je": "Ferienwohnung",
+      "speist_felder": [
+        "z40_ortsuebliche_vermietungstage",
+        "z41_vermittler_eigennutzung_ausgeschlossen",
+        "z42_naehe_selbst_genutzte_wohnung",
+        "z43_ort_mit_weiteren_selbst_genutzten_fewo"
+      ],
+      "belege": [
+        "Auskunft Fremdenverkehrsamt/Kurverwaltung/Gemeinde",
+        "Vermittlungsvertrag"
+      ]
+    }
+  ]
+}

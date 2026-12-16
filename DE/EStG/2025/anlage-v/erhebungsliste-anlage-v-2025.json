@@ -1,0 +1,745 @@
+{
+  "schema_version": "1.0",
+  "vz": 2025,
+  "formular_id": "anlage-v",
+  "feldkatalog": "feldkatalog-anlage-v-2025.json",
+  "stand": "2026-12-16",
+  "fragen": [
+    {
+      "id": "v_person",
+      "block": "1 Objekt und Person",
+      "frage": "Wie lauten Name, Vorname und Steuernummer der Person, für die die Anlage V erstellt wird?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "erlaeuterung": "Bei Zusammenveranlagung wird die Anlage V gemeinsam ausgefüllt. Die Zuordnung in der Kanzlei erfolgt zusätzlich über die Steuer-ID (Metadatum).",
+      "bedingung": null,
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z01_name",
+        "z02_vorname",
+        "z03_steuernummer"
+      ],
+      "belege": [
+        "Steuerbescheid",
+        "Stammdaten der Kanzlei"
+      ]
+    },
+    {
+      "id": "v_lfd_nr",
+      "block": "1 Objekt und Person",
+      "frage": "Haben Sie mehrere vermietete Objekte? Welche laufende Nummer soll diese Anlage tragen?",
+      "antworttyp": "zahl",
+      "pflicht": "bedingt",
+      "bedingung": "bei mehreren vermieteten Objekten (je Objekt eine Anlage V)",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z03_lfd_nr_anlage"
+      ],
+      "belege": [
+        "Objektliste des Mandanten"
+      ]
+    },
+    {
+      "id": "v_lage",
+      "block": "1 Objekt und Person",
+      "frage": "Wo liegt das vermietete Grundstück bzw. die Eigentumswohnung (Straße, Hausnummer, PLZ, Ort)?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z04_strasse_hausnummer",
+        "z05_plz",
+        "z05_ort"
+      ],
+      "belege": [
+        "Mietvertrag",
+        "Grundbuchauszug",
+        "Grundsteuerbescheid"
+      ]
+    },
+    {
+      "id": "v_aktenzeichen",
+      "block": "1 Objekt und Person",
+      "frage": "Wie lautet das Aktenzeichen des Grundsteuermessbescheids für das Objekt (bisher Einheitswert-Aktenzeichen)?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "erlaeuterung": "Ohne Sonderzeichen eintragen.",
+      "bedingung": null,
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z06_kz00_aktenzeichen_grundsteuermessbescheid"
+      ],
+      "belege": [
+        "Grundsteuermessbescheid",
+        "Grundsteuerbescheid der Gemeinde"
+      ]
+    },
+    {
+      "id": "v_erwerb",
+      "block": "1 Objekt und Person",
+      "frage": "Haben Sie das Objekt gekauft oder übernommen? Wann war der Notar-/Kaufvertrag und wann der Eigentumsübergang (Übergang von Besitz, Nutzen, Lasten)?",
+      "antworttyp": "datum",
+      "pflicht": "bedingt",
+      "bedingung": "bei Anschaffung des Objekts",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z07_notar_kaufvertrag_vom",
+        "z07_eigentumsuebergang_am"
+      ],
+      "belege": [
+        "Notarvertrag/Kaufvertrag",
+        "Übergabeprotokoll"
+      ]
+    },
+    {
+      "id": "v_herstellung",
+      "block": "1 Objekt und Person",
+      "frage": "Haben Sie das Gebäude selbst gebaut? Wann wurde es fertiggestellt? Wann wurde der Bauantrag bzw. die Bauanzeige gestellt?",
+      "antworttyp": "datum",
+      "pflicht": "bedingt",
+      "bedingung": "bei Herstellung; Bauantragsdatum nur bei degressiver AfA oder Sonderabschreibung § 7b EStG",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z07_fertig_gestellt_am",
+        "z07_bauantrag_bauanzeige_baubeginnsanzeige_vom"
+      ],
+      "belege": [
+        "Baugenehmigung",
+        "Fertigstellungsanzeige/Abnahmeprotokoll"
+      ]
+    },
+    {
+      "id": "v_veraeusserung",
+      "block": "1 Objekt und Person",
+      "frage": "Haben Sie das Objekt 2025 verkauft oder übertragen? Wann wurde der Vertrag geschlossen und wann ging das Eigentum über?",
+      "antworttyp": "datum",
+      "pflicht": "bedingt",
+      "bedingung": "bei Veräußerung/Übertragung im Jahr 2025",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z08_kz53_veraeussert_uebertragen_am",
+        "z08_eigentumsuebergang_veraeusserung_am"
+      ],
+      "belege": [
+        "Kaufvertrag/Übertragungsvertrag",
+        "Übergabeprotokoll"
+      ]
+    },
+    {
+      "id": "v_widnr",
+      "block": "1 Objekt und Person",
+      "frage": "Wurde Ihnen vom Bundeszentralamt für Steuern eine Wirtschafts-Identifikationsnummer für die Vermietung mitgeteilt? Wenn ja, welche?",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn eine W-IdNr mitgeteilt wurde",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z09_wirtschafts_identifikationsnummer"
+      ],
+      "belege": [
+        "Mitteilung des BZSt"
+      ]
+    },
+    {
+      "id": "v_nutzungsart",
+      "block": "1 Objekt und Person",
+      "frage": "Wird das Objekt ganz oder teilweise als Ferienwohnung genutzt, kurzfristig vermietet (z. B. über Online-Plattformen) oder an Angehörige zu Wohnzwecken vermietet?",
+      "antworttyp": "ja_nein",
+      "pflicht": "bedingt",
+      "erlaeuterung": "Bei Ferienwohnung/kurzfristiger Vermietung ist zusätzlich die Anlage V-FeWo nötig.",
+      "bedingung": "Angabe zur Nutzungsart",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z10_kz61_kz61_ferienwohnung_genutzt",
+        "z10_kz63_kz63_kurzfristig_vermietet",
+        "z10_kz62_kz62_angehoerige_wohnzwecke"
+      ],
+      "belege": [
+        "Mietverträge",
+        "Buchungsübersichten der Plattformen"
+      ]
+    },
+    {
+      "id": "v_flaechen",
+      "block": "1 Objekt und Person",
+      "frage": "Wie groß ist die gesamte Wohnfläche? Wie viel davon nutzen Sie selbst oder überlassen Sie unentgeltlich Dritten, wie viel nutzen Sie als Ferienwohnung?",
+      "antworttyp": "zahl",
+      "pflicht": "bedingt",
+      "erlaeuterung": "Flächen in m². Keller, Dachböden, Garagen zählen nicht zur Wohnfläche.",
+      "bedingung": "bei Vermietung von Wohnraum",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z11_kz54_gesamtwohnflaeche_m2",
+        "z12_kz55_eigengenutzter_unentgeltlich_ueberlassener_wohnraum_m2",
+        "z12_kz56_ferienwohnung_wohnraum_m2"
+      ],
+      "belege": [
+        "Mietvertrag",
+        "Wohnflächenberechnung",
+        "Teilungserklärung"
+      ]
+    },
+    {
+      "id": "v_miete_wohnungen",
+      "block": "2 Mieteinnahmen",
+      "frage": "Welche Wohnungen haben Sie 2025 vermietet (Bezeichnung, z. B. Stockwerk/Nummer), mit welcher Wohnfläche und welche Kaltmiete (ohne Nebenkosten und Umsatzsteuer) haben Sie 2025 tatsächlich erhalten?",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "erlaeuterung": "Maßgeblich ist, was 2025 bei Ihnen eingegangen ist (Zufluss).",
+      "bedingung": "bei Vermietung von Wohnungen",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z13_wohneinheit_bezeichnung",
+        "z13_wohneinheit_wohnflaeche_m2",
+        "z13_mieteinnahmen_wohnung",
+        "z14_weitere_wohneinheit_bezeichnung",
+        "z14_weitere_wohneinheit_wohnflaeche_m2",
+        "z14_mieteinnahmen_weitere_wohneinheiten"
+      ],
+      "belege": [
+        "Mietverträge",
+        "Kontoauszüge des Mietkontos",
+        "Mietenaufstellung der Hausverwaltung"
+      ],
+      "ableitung": "Summe der im Jahr 2025 zugeflossenen Kaltmieten je Wohneinheit; Zeile 15 = Summe der Zeilen 13/14"
+    },
+    {
+      "id": "v_miete_raeume",
+      "block": "2 Mieteinnahmen",
+      "frage": "Haben Sie auch andere Räume vermietet (z. B. Gewerbe, Büro, Lager)? Bezeichnung, Nutzfläche und erhaltene Miete ohne Nebenkosten/Umsatzsteuer?",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "bei Vermietung anderer Räume",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z16_einheit_bezeichnung",
+        "z16_einheit_nutzflaeche_m2",
+        "z16_einnahmen_andere_raeume",
+        "z17_weitere_einheit_bezeichnung",
+        "z17_weitere_einheit_nutzflaeche_m2",
+        "z17_einnahmen_weitere_einheiten"
+      ],
+      "belege": [
+        "Mietverträge",
+        "Kontoauszüge"
+      ]
+    },
+    {
+      "id": "v_miete_angehoerige",
+      "block": "2 Mieteinnahmen",
+      "frage": "Haben Sie eine Wohnung an Angehörige vermietet (z. B. Eltern, Kinder, Geschwister)? Bezeichnung, Wohnfläche und erhaltene Miete ohne Nebenkosten?",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "bei Vermietung an Angehörige",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z19_angehoerige_wohneinheit_bezeichnung",
+        "z19_angehoerige_wohneinheit_wohnflaeche_m2",
+        "z19_kz03_einnahmen_angehoerige"
+      ],
+      "belege": [
+        "Mietvertrag mit dem Angehörigen",
+        "Kontoauszüge"
+      ]
+    },
+    {
+      "id": "v_umlagen",
+      "block": "3 Nebenkosten (Umlagen)",
+      "frage": "Wie viel Nebenkosten-Vorauszahlungen haben die Mieter 2025 an Sie gezahlt (Wohnungen/andere Räume, getrennt von Angehörigen-Wohnungen)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "bei Umlagen neben der Miete",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z20_kz04_laufende_nebenkosten_zeilen_15_18",
+        "z22_kz05_laufende_nebenkosten_zeile_19"
+      ],
+      "belege": [
+        "Kontoauszüge",
+        "Nebenkostenabrechnung"
+      ]
+    },
+    {
+      "id": "v_nk_abrechnung",
+      "block": "3 Nebenkosten (Umlagen)",
+      "frage": "Welche Nachzahlungen haben Sie 2025 von Mietern erhalten bzw. welche Erstattungen an Mieter gezahlt (aus der Nebenkostenabrechnung für 2024)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "erlaeuterung": "Erstattungen an Mieter als negativer Betrag.",
+      "bedingung": "wenn 2025 Nachzahlungen/Erstattungen geflossen sind",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z21_kz11_nachzahlungen_erstattungen_zeilen_15_18",
+        "z23_kz12_nachzahlungen_erstattungen_zeile_19"
+      ],
+      "belege": [
+        "Nebenkostenabrechnung 2024",
+        "Kontoauszüge"
+      ],
+      "ableitung": "Nachzahlung positiv, Erstattung negativ (Minuszeichen)"
+    },
+    {
+      "id": "v_nk_nicht_vereinbart",
+      "block": "3 Nebenkosten (Umlagen)",
+      "frage": "Wurden mit den Mietern keine Nebenkosten gesondert vereinbart (Pauschalmiete/Warmmiete)?",
+      "antworttyp": "ja_nein",
+      "pflicht": "bedingt",
+      "bedingung": "bei Pauschal-/Inklusivmiete",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z24_kz13_nebenkosten_nicht_gesondert_vereinbart"
+      ],
+      "belege": [
+        "Mietvertrag"
+      ]
+    },
+    {
+      "id": "v_sonstige_einnahmen",
+      "block": "4 Sonstige Einnahmen",
+      "frage": "Haben Sie 2025 weitere Einnahmen aus dem Objekt erhalten: Mieten für frühere Jahre, verrechnete Mietkautionen, Mietvorauszahlungen aus Baukostenzuschüssen?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "soweit angefallen",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z25_kz06_fruehere_jahre_mietkautionen_mietvorauszahlungen"
+      ],
+      "belege": [
+        "Kontoauszüge",
+        "Abrechnung Kaution",
+        "Vereinbarung Baukostenzuschuss"
+      ]
+    },
+    {
+      "id": "v_garagen_flaechen",
+      "block": "4 Sonstige Einnahmen",
+      "frage": "Haben Sie Garagen, Werbeflächen, Grund und Boden (z. B. für Kioske, Mobilfunkantennen, WLAN-Hotspots) vermietet? Wie viel haben Sie dafür erhalten?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "soweit angefallen",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z26_kz07_garagen_werbeflaechen_kioske"
+      ],
+      "belege": [
+        "Mietverträge/Nutzungsverträge",
+        "Kontoauszüge"
+      ]
+    },
+    {
+      "id": "v_umsatzsteuer",
+      "block": "4 Sonstige Einnahmen",
+      "frage": "Vermieten Sie umsatzsteuerpflichtig? Wie viel Umsatzsteuer haben Sie von Mietern vereinnahmt und wie viel hat Ihnen das Finanzamt erstattet?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei umsatzsteuerpflichtiger Vermietung",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z27_kz09_vereinnahmte_umsatzsteuer",
+        "z28_kz10_vom_finanzamt_erstattete_umsatzsteuer"
+      ],
+      "belege": [
+        "Umsatzsteuer-Voranmeldungen/-erklärung",
+        "Kontoauszüge"
+      ]
+    },
+    {
+      "id": "v_zuschuesse",
+      "block": "4 Sonstige Einnahmen",
+      "frage": "Haben Sie 2025 Zuschüsse (z. B. nach dem Wohnraumförderungsgesetz, zu Erhaltungsaufwendungen), Aufwendungszuschüsse, Guthabenzinsen aus Bausparverträgen oder sonstige Einnahmen erhalten? Welcher Teil davon entfällt auf selbst genutzte oder unentgeltlich überlassene Wohnungen?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "soweit angefallen",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z29_zuschuesse_aufwendungszuschuesse_guthabenzinsen_sonstige",
+        "z30_davon_eigengenutzte_unentgeltlich_ueberlassene_wohnungen"
+      ],
+      "belege": [
+        "Bewilligungsbescheid",
+        "Bausparkontoauszug/Jahresmitteilung"
+      ]
+    },
+    {
+      "id": "v_afa_gebaeude_direkt",
+      "block": "5 Abschreibung (AfA)",
+      "frage": "Welche Abschreibung (AfA) für das Gebäude setzen Sie an: linear oder degressiv, mit welchem Prozentsatz und Betrag? Ist es dieselbe wie im Vorjahr?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "erlaeuterung": "Bei erstmaliger AfA reichen Sie bitte eine gesonderte Erläuterung ein (Kaufpreisaufteilung Gebäude/Grund und Boden).",
+      "bedingung": "wenn Aufwendungen dieser Art angefallen sind",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z33_afa_gebaeude_direkt_art",
+        "z33_afa_gebaeude_direkt_satz_prozent",
+        "z33_afa_gebaeude_direkt_vorjahr",
+        "z33_afa_gebaeude_direkt"
+      ],
+      "belege": [
+        "AfA-Aufstellung/Vorjahreserklärung",
+        "Kaufvertrag mit Kaufpreisaufteilung",
+        "Herstellungskosten-Aufstellung"
+      ]
+    },
+    {
+      "id": "v_afa_gebaeude_verh",
+      "block": "5 Abschreibung (AfA)",
+      "frage": "Wird das Gebäude nur teilweise für die Vermietung genutzt (z. B. teilweise selbst genutzt)? Dann: AfA-Gesamtbetrag, Anteil in % und der abzugsfähige Betrag.",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z34_afa_gebaeude_verh_art",
+        "z34_afa_gebaeude_verh_satz_prozent",
+        "z34_afa_gebaeude_verh_vorjahr",
+        "z34_afa_gebaeude_verh_gesamtbetrag",
+        "z34_afa_gebaeude_verh_anteil_prozent",
+        "z34_afa_gebaeude_verh_betrag"
+      ],
+      "belege": [
+        "AfA-Aufstellung",
+        "Flächenberechnung"
+      ]
+    },
+    {
+      "id": "v_sonderafa_7b",
+      "block": "5 Abschreibung (AfA)",
+      "frage": "Nehmen Sie die Sonderabschreibung für Mietwohnungsneubau (§ 7b EStG) in Anspruch? Welcher Betrag (direkt zuordenbar bzw. anteilig)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "bei Sonderabschreibung nach § 7b EStG",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z36_sonderafa_7b_direkt_vorjahr",
+        "z36_sonderafa_7b_direkt",
+        "z37_sonderafa_7b_verh_vorjahr",
+        "z37_sonderafa_7b_verh_gesamtbetrag",
+        "z37_sonderafa_7b_verh_anteil_prozent",
+        "z37_sonderafa_7b_verh_betrag"
+      ],
+      "belege": [
+        "Bauantrag/Bauanzeige",
+        "Nachweis Effizienzhaus/Qualitätssiegel",
+        "Checkliste De-minimis"
+      ]
+    },
+    {
+      "id": "v_erhoehte_afa",
+      "block": "5 Abschreibung (AfA)",
+      "frage": "Nehmen Sie erhöhte Absetzungen nach §§ 7h, 7i EStG (Sanierungsgebiet/Denkmal) oder nach dem Schutzbaugesetz in Anspruch? Welcher Betrag?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "bei erhöhten Absetzungen",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z39_erhoehte_afa_direkt_vorjahr",
+        "z39_erhoehte_afa_direkt",
+        "z40_erhoehte_afa_verh_vorjahr",
+        "z40_erhoehte_afa_verh_gesamtbetrag",
+        "z40_erhoehte_afa_verh_anteil_prozent",
+        "z40_erhoehte_afa_verh_betrag"
+      ],
+      "belege": [
+        "Bescheinigung der Gemeinde/Denkmalbehörde",
+        "Rechnungen"
+      ]
+    },
+    {
+      "id": "v_afa_bewegliche",
+      "block": "5 Abschreibung (AfA)",
+      "frage": "Haben Sie bewegliche Wirtschaftsgüter für die Vermietung angeschafft (z. B. Einbauküche, Möbel)? Bezeichnung, Anschaffungskosten und -datum, Nutzungsdauer und Abschreibung 2025?",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "wenn Aufwendungen dieser Art angefallen sind",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z42_afa_wirtschaftsgueter_direkt_vorjahr",
+        "z42_afa_wirtschaftsgueter_direkt_einzelangaben",
+        "z42_afa_wirtschaftsgueter_direkt",
+        "z43_afa_wirtschaftsgueter_verh_vorjahr",
+        "z43_afa_wirtschaftsgueter_verh_einzelangaben",
+        "z44_afa_wirtschaftsgueter_verh_gesamtbetrag",
+        "z44_afa_wirtschaftsgueter_verh_anteil_prozent",
+        "z44_afa_wirtschaftsgueter_verh_betrag"
+      ],
+      "belege": [
+        "Rechnungen",
+        "Anlagenverzeichnis/Vorjahres-AfA"
+      ]
+    },
+    {
+      "id": "v_schuldzinsen",
+      "block": "6 Finanzierungskosten",
+      "frage": "Welche Schuldzinsen (ohne Tilgung) haben Sie 2025 für das Objekt gezahlt (Kreditinstitut, Betrag)?",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "erlaeuterung": "Auch Disagio/Damnum und Erbbauzinsen gehören dazu.",
+      "bedingung": "wenn Aufwendungen dieser Art angefallen sind",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z46_schuldzinsen_direkt_einzelangaben",
+        "z46_schuldzinsen_direkt",
+        "z47_schuldzinsen_verh_einzelangaben",
+        "z47_schuldzinsen_verh_gesamtbetrag",
+        "z47_schuldzinsen_verh_anteil_prozent",
+        "z47_schuldzinsen_verh_betrag"
+      ],
+      "belege": [
+        "Jahreskontoauszug/Zinsbescheinigung der Bank",
+        "Darlehensvertrag"
+      ]
+    },
+    {
+      "id": "v_geldbeschaffung",
+      "block": "6 Finanzierungskosten",
+      "frage": "Hatten Sie Geldbeschaffungskosten (z. B. Schätz-, Notar-, Grundbuchgebühren für die Finanzierung)?",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "wenn Aufwendungen dieser Art angefallen sind",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z49_geldbeschaffungskosten_direkt_einzelangaben",
+        "z49_geldbeschaffungskosten_direkt",
+        "z50_geldbeschaffungskosten_verh_einzelangaben",
+        "z50_geldbeschaffungskosten_verh_gesamtbetrag",
+        "z50_geldbeschaffungskosten_verh_anteil_prozent",
+        "z50_geldbeschaffungskosten_verh_betrag"
+      ],
+      "belege": [
+        "Rechnungen Notar/Gutachter",
+        "Grundbuchkosten-Bescheid"
+      ]
+    },
+    {
+      "id": "v_renten",
+      "block": "6 Finanzierungskosten",
+      "frage": "Zahlen Sie Renten oder dauernde Lasten im Zusammenhang mit dem Objekt (z. B. Altenteil)?",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "wenn Aufwendungen dieser Art angefallen sind",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z52_renten_dauernde_lasten_direkt_einzelangaben",
+        "z52_renten_dauernde_lasten_direkt",
+        "z53_renten_dauernde_lasten_verh_einzelangaben",
+        "z53_renten_dauernde_lasten_verh_gesamtbetrag",
+        "z53_renten_dauernde_lasten_verh_anteil_prozent",
+        "z53_renten_dauernde_lasten_verh_betrag"
+      ],
+      "belege": [
+        "Übergabevertrag",
+        "Zahlungsnachweise"
+      ]
+    },
+    {
+      "id": "v_erhaltung_voll",
+      "block": "7 Erhaltungsaufwendungen (Reparaturen, Instandhaltung)",
+      "frage": "Welche Erhaltungsaufwendungen (Reparaturen, Renovierung; auch Entnahmen aus der Erhaltungsrücklage) wollen Sie 2025 komplett absetzen?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "erlaeuterung": "Beiträge zur Erhaltungsrücklage zählen erst bei Ausgabe des Geldes.",
+      "bedingung": "wenn Aufwendungen dieser Art angefallen sind",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z55_kz36_erhaltung_voll_direkt",
+        "z56_erhaltung_voll_verh_gesamtbetrag",
+        "z56_erhaltung_voll_verh_anteil_prozent",
+        "z56_kz37_erhaltung_voll_verh_betrag"
+      ],
+      "belege": [
+        "Handwerkerrechnungen",
+        "Hausgeldabrechnung/Beschluss Erhaltungsrücklage"
+      ]
+    },
+    {
+      "id": "v_erhaltung_verteilt",
+      "block": "7 Erhaltungsaufwendungen (Reparaturen, Instandhaltung)",
+      "frage": "Gab es größere Erhaltungsmaßnahmen 2025, die Sie auf 2 bis 5 Jahre verteilen wollen? Gesamtaufwand und der 2025 abzuziehende Teil?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "bei auf bis zu 5 Jahre verteilten Erhaltungsaufwendungen (§§ 11a, 11b EStG, § 82b EStDV)",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z57_kz57_erhaltung_verteilt_gesamtaufwand_2025",
+        "z57_erhaltung_verteilt_davon_2025_abzuziehen",
+        "z58_erhaltung_verteilt_direkt",
+        "z59_erhaltung_verteilt_verh_gesamtbetrag",
+        "z59_erhaltung_verteilt_verh_anteil_prozent",
+        "z59_erhaltung_verteilt_verh_betrag"
+      ],
+      "belege": [
+        "Rechnungen",
+        "Bescheinigung Denkmal/Sanierungsgebiet (§§ 11a, 11b EStG)"
+      ]
+    },
+    {
+      "id": "v_erhaltung_vorjahre",
+      "block": "7 Erhaltungsaufwendungen (Reparaturen, Instandhaltung)",
+      "frage": "Verteilen Sie Erhaltungsaufwendungen aus den Jahren 2021 bis 2024? Welcher Anteil entfällt 2025 darauf (je Jahr)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "wenn aus 2021–2024 Anteile zu berücksichtigen sind",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z61_erhaltung_aus_2021_direkt",
+        "z62_erhaltung_aus_2021_verh_gesamtbetrag",
+        "z62_erhaltung_aus_2021_verh_anteil_prozent",
+        "z62_erhaltung_aus_2021_verh_betrag",
+        "z64_erhaltung_aus_2022_direkt",
+        "z65_erhaltung_aus_2022_verh_gesamtbetrag",
+        "z65_erhaltung_aus_2022_verh_anteil_prozent",
+        "z65_erhaltung_aus_2022_verh_betrag",
+        "z67_erhaltung_aus_2023_direkt",
+        "z68_erhaltung_aus_2023_verh_gesamtbetrag",
+        "z68_erhaltung_aus_2023_verh_anteil_prozent",
+        "z68_erhaltung_aus_2023_verh_betrag",
+        "z70_erhaltung_aus_2024_direkt",
+        "z71_erhaltung_aus_2024_verh_gesamtbetrag",
+        "z71_erhaltung_aus_2024_verh_anteil_prozent",
+        "z71_erhaltung_aus_2024_verh_betrag"
+      ],
+      "belege": [
+        "Verteilungsaufstellung aus den Vorjahreserklärungen"
+      ]
+    },
+    {
+      "id": "v_umgelegte_kosten",
+      "block": "8 Laufende Kosten",
+      "frage": "Welche Kosten, die Sie auf die Mieter umlegen (Grundsteuer, Wasser, Müll, Heizung, Versicherung, Hauswart, Reinigung, Aufzug …), hatten Sie 2025? Bitte je Kostenart mit Betrag.",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "erlaeuterung": "Bei Hausgeldabrechnung die Nachzahlung/Erstattung gegenüber der Hausverwaltung berücksichtigen (ohne Erhaltungsrücklage).",
+      "bedingung": "wenn Aufwendungen dieser Art angefallen sind",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z73_umgelegte_kosten_direkt_einzelangaben",
+        "z73_umgelegte_kosten_direkt",
+        "z74_umgelegte_kosten_verh_einzelangaben",
+        "z74_umgelegte_kosten_verh_gesamtbetrag",
+        "z74_umgelegte_kosten_verh_anteil_prozent",
+        "z74_umgelegte_kosten_verh_betrag"
+      ],
+      "belege": [
+        "Nebenkostenabrechnung",
+        "Hausgeldabrechnung",
+        "Grundsteuerbescheid",
+        "Versicherungsrechnungen"
+      ]
+    },
+    {
+      "id": "v_nicht_umgelegte",
+      "block": "8 Laufende Kosten",
+      "frage": "Welche Kosten, die Sie nicht auf Mieter umlegen (Verwaltung, Kontoführung des Mietkontos, …), hatten Sie 2025?",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "wenn Aufwendungen dieser Art angefallen sind",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z76_nicht_umgelegte_kosten_direkt_einzelangaben",
+        "z76_nicht_umgelegte_kosten_direkt",
+        "z77_nicht_umgelegte_kosten_verh_einzelangaben",
+        "z77_nicht_umgelegte_kosten_verh_gesamtbetrag",
+        "z77_nicht_umgelegte_kosten_verh_anteil_prozent",
+        "z77_nicht_umgelegte_kosten_verh_betrag"
+      ],
+      "belege": [
+        "Hausverwaltungsrechnung",
+        "Kontoführungsentgelte"
+      ]
+    },
+    {
+      "id": "v_ust_gezahlt",
+      "block": "8 Laufende Kosten",
+      "frage": "Haben Sie bei umsatzsteuerpflichtiger Vermietung Umsatzsteuer an das Finanzamt gezahlt (ggf. verrechnet)? Wie hoch waren abziehbare Vorsteuern in Ihren Kosten?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei umsatzsteuerpflichtiger Vermietung",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z79_kz58_an_finanzamt_gezahlte_umsatzsteuer_direkt",
+        "z84_kz59_abziehbare_vorsteuerbetraege"
+      ],
+      "belege": [
+        "Umsatzsteuer-Voranmeldungen/-erklärung"
+      ]
+    },
+    {
+      "id": "v_sonstige_kosten",
+      "block": "8 Laufende Kosten",
+      "frage": "Welche weiteren Kosten hatten Sie 2025 für das Objekt (z. B. Fahrtkosten zum Objekt, Anzeigen, Rechtsberatung)?",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "wenn Aufwendungen dieser Art angefallen sind",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z80_sonstige_kosten_direkt_einzelangaben",
+        "z80_sonstige_kosten_direkt",
+        "z81_sonstige_kosten_verh_einzelangaben",
+        "z81_sonstige_kosten_verh_gesamtbetrag",
+        "z81_sonstige_kosten_verh_anteil_prozent",
+        "z81_sonstige_kosten_verh_betrag"
+      ],
+      "belege": [
+        "Rechnungen",
+        "Fahrtenaufstellung"
+      ]
+    },
+    {
+      "id": "v_zurechnung",
+      "block": "9 Ergebnis und Zurechnung",
+      "frage": "Wem gehört das Objekt und zu welchem Anteil sollen die Einkünfte jeder Person zugerechnet werden (Person A / Person B)?",
+      "antworttyp": "betrag",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z85_ueberschuss",
+        "z86_kz20_zurechnung_person_a",
+        "z86_kz21_zurechnung_person_b"
+      ],
+      "belege": [
+        "Grundbuchauszug",
+        "Kaufvertrag",
+        "Gesellschaftsvertrag/Bruchteilsvereinbarung"
+      ],
+      "ableitung": "Überschuss (Z. 85) = Einnahmen (Z. 32) − Werbungskosten (Z. 83); Zurechnung nach Eigentumsanteil, Summe der Beträge Person A + B = Z. 85"
+    },
+    {
+      "id": "v_verbilligt",
+      "block": "10 Verbilligte Vermietung und Zuschüsse",
+      "frage": "Vermieten Sie ganz oder teilweise weit unter der ortsüblichen Miete (z. B. an Angehörige)? Wie hoch ist die vereinbarte Miete im Verhältnis zur ortsüblichen Miete?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "bei Miete unter 66 % der ortsüblichen Marktmiete (inkl. umlagefähiger Kosten); entweder Prozent (ganzes Objekt) oder Betrag (Teil des Objekts)",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z87_kz50_kuerzung_werbungskosten_prozent",
+        "z88_kz51_kuerzung_werbungskosten_betrag"
+      ],
+      "belege": [
+        "Mietvertrag",
+        "Mietspiegel/Vergleichsmieten/Gutachten"
+      ],
+      "ableitung": "Kürzungssatz % = 100 % − (vereinbarte Miete + Umlagen) / (ortsübliche Miete + umlagefähige Kosten); Betrag bei Teilobjekt (laut Anleitung ELSTER-Hilfe Zeilen 87/88)"
+    },
+    {
+      "id": "v_zuschuesse_ahk",
+      "block": "10 Verbilligte Vermietung und Zuschüsse",
+      "frage": "Haben Sie 2025 öffentliche Zuschüsse zu den Anschaffungs- oder Herstellungskosten erhalten oder bewilligt bekommen? Betrag je Person?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "bei solchen Zuschüssen",
+      "wiederholbar_je": "Objekt",
+      "speist_felder": [
+        "z89_zuschuesse_ahk_person_a",
+        "z89_zuschuesse_ahk_person_b"
+      ],
+      "belege": [
+        "Bewilligungsbescheid",
+        "Verwendungsnachweis"
+      ]
+    }
+  ]
+}

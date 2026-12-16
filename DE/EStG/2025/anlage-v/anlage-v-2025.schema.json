@@ -1,0 +1,1024 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/steueranwalt/taxcompliance/DE/EStG/2025/anlage-v/anlage-v-2025.schema.json",
+  "title": "Anlage V 2025: Datensatz zum Ausfüllen",
+  "description": "Ein Datensatz für EINEN Vordruck Anlage V (VZ 2025). Properties = Feld-IDs aus feldkatalog-anlage-v-2025.json plus das Kanzlei-Metadatum 'zuordnung' (kein Vordruckfeld).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "z01_name",
+    "z02_vorname",
+    "z03_steuernummer",
+    "z04_strasse_hausnummer",
+    "z05_plz",
+    "z05_ort",
+    "z06_kz00_aktenzeichen_grundsteuermessbescheid",
+    "z85_ueberschuss",
+    "zuordnung"
+  ],
+  "properties": {
+    "z01_name": {
+      "type": "string",
+      "description": "Z. 1, Kz –: Name"
+    },
+    "z02_vorname": {
+      "type": "string",
+      "description": "Z. 2, Kz –: Vorname"
+    },
+    "z03_steuernummer": {
+      "type": "string",
+      "pattern": "^[0-9]{10,13}$",
+      "description": "Z. 3, Kz –: Steuernummer"
+    },
+    "z03_lfd_nr_anlage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 3, Kz –: lfd. Nr. der Anlage. Bedingung: bei mehreren Anlagen V (je Objekt eine Anlage)"
+    },
+    "z04_strasse_hausnummer": {
+      "type": "string",
+      "description": "Z. 4, Kz –: Straße, Hausnummer (Lage des Grundstücks / der Eigentumswohnung)"
+    },
+    "z05_plz": {
+      "type": "string",
+      "pattern": "^[0-9]{5}$",
+      "description": "Z. 5, Kz –: Postleitzahl"
+    },
+    "z05_ort": {
+      "type": "string",
+      "description": "Z. 5, Kz –: Ort"
+    },
+    "z06_kz00_aktenzeichen_grundsteuermessbescheid": {
+      "type": "string",
+      "description": "Z. 6, Kz 00: Aktenzeichen laut Grundsteuermessbescheid (ohne Sonderzeichen) – bisher Einheitswert-Aktenzeichen –. Hinweis: Anleitung: «stets» anzugeben"
+    },
+    "z07_notar_kaufvertrag_vom": {
+      "type": "string",
+      "format": "date",
+      "description": "Z. 7, Kz –: Notar- / Kaufvertrag vom. Bedingung: bei Anschaffung des Objekts"
+    },
+    "z07_eigentumsuebergang_am": {
+      "type": "string",
+      "format": "date",
+      "description": "Z. 7, Kz –: Eigentumsübergang am. Bedingung: bei Anschaffung des Objekts"
+    },
+    "z07_bauantrag_bauanzeige_baubeginnsanzeige_vom": {
+      "type": "string",
+      "format": "date",
+      "description": "Z. 7, Kz –: Bauantrag / Bauanzeige / Baubeginnsanzeige vom. Bedingung: nur bei degressiver AfA (§ 7 Abs. 5/5a EStG) oder Sonderabschreibung nach § 7b EStG"
+    },
+    "z07_fertig_gestellt_am": {
+      "type": "string",
+      "format": "date",
+      "description": "Z. 7, Kz –: Fertig gestellt am. Bedingung: bei Herstellung des Objekts"
+    },
+    "z08_kz53_veraeussert_uebertragen_am": {
+      "type": "string",
+      "format": "date",
+      "description": "Z. 8, Kz 53: Veräußert / Übertragen am. Bedingung: wenn das Objekt im Jahr veräußert/übertragen wurde. Hinweis: Kz 53 steht im Vordruck am Zeilenanfang; Zuordnung zum zweiten Feld der Zeile nicht belegt"
+    },
+    "z08_eigentumsuebergang_veraeusserung_am": {
+      "type": "string",
+      "format": "date",
+      "description": "Z. 8, Kz –: Eigentumsübergang bei Veräußerung / Übertragung am. Bedingung: wenn das Objekt im Jahr veräußert/übertragen wurde"
+    },
+    "z09_wirtschafts_identifikationsnummer": {
+      "type": "string",
+      "description": "Z. 9, Kz –: Wirtschafts-Identifikationsnummer. Bedingung: wenn vom BZSt für die Vermietung/Verpachtung eine W-IdNr mitgeteilt wurde. Hinweis: Format laut Anleitung: 'DE' + 9 Ziffern, Bindestrich, 5-stelliges Unterscheidungsmerkmal"
+    },
+    "z10_kz61_kz61_ferienwohnung_genutzt": {
+      "type": "boolean",
+      "description": "Z. 10, Kz 61: Das in Zeile 4 bezeichnete Objekt wird ganz oder teilweise als Ferienwohnung genutzt. Bedingung: Angabe zur Nutzungsart; bei Ja zusätzlich Anlage V-FeWo"
+    },
+    "z10_kz63_kz63_kurzfristig_vermietet": {
+      "type": "boolean",
+      "description": "Z. 10, Kz 63: Das in Zeile 4 bezeichnete Objekt wird ganz oder teilweise kurzfristig vermietet. Bedingung: Angabe zur Nutzungsart; bei Ja zusätzlich Anlage V-FeWo"
+    },
+    "z10_kz62_kz62_angehoerige_wohnzwecke": {
+      "type": "boolean",
+      "description": "Z. 10, Kz 62: Das in Zeile 4 bezeichnete Objekt wird ganz oder teilweise an Angehörige zu Wohnzwecken vermietet. Bedingung: Angabe zur Nutzungsart"
+    },
+    "z11_kz54_gesamtwohnflaeche_m2": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Z. 11, Kz 54: Gesamtwohnfläche (in m²). Bedingung: bei Vermietung von Wohnraum. Hinweis: Zahlenformat (ganzzahlig/Dezimal) im Vordruck nicht belegt"
+    },
+    "z12_kz55_eigengenutzter_unentgeltlich_ueberlassener_wohnraum_m2": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Z. 12, Kz 55: in Zeile 11 enthaltener eigengenutzter / unentgeltlich an Dritte überlassener Wohnraum (in m²). Bedingung: wenn Teile des Wohnraums selbst genutzt/unentgeltlich überlassen werden"
+    },
+    "z12_kz56_ferienwohnung_wohnraum_m2": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Z. 12, Kz 56: in Zeile 11 enthaltener als Ferienwohnung genutzter Wohnraum (in m²). Bedingung: wenn Teile des Wohnraums als Ferienwohnung genutzt werden"
+    },
+    "z13_wohneinheit_bezeichnung": {
+      "type": "string",
+      "description": "Z. 13, Kz –: Bezeichnung der Wohneinheit (z. B. Stockwerk, Nummer der Wohnung). Bedingung: bei Mieteinnahmen für Wohnungen"
+    },
+    "z13_wohneinheit_wohnflaeche_m2": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Z. 13, Kz –: Wohnfläche (in m²). Bedingung: bei Mieteinnahmen für Wohnungen"
+    },
+    "z13_mieteinnahmen_wohnung": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 13, Kz –: Mieteinnahmen für Wohnungen (ohne Umlagen / ohne Umsatzsteuer), EUR. Bedingung: bei Mieteinnahmen für Wohnungen"
+    },
+    "z14_weitere_wohneinheit_bezeichnung": {
+      "type": "string",
+      "description": "Z. 14, Kz –: Bezeichnung weiterer Wohneinheiten (z. B. Stockwerk, Nummer der Wohnung). Bedingung: bei weiteren Wohneinheiten"
+    },
+    "z14_weitere_wohneinheit_wohnflaeche_m2": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Z. 14, Kz –: Wohnfläche (in m²) (weitere Wohneinheiten). Bedingung: bei weiteren Wohneinheiten"
+    },
+    "z14_mieteinnahmen_weitere_wohneinheiten": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 14, Kz –: + Mieteinnahmen weiterer Wohneinheiten, EUR. Bedingung: bei weiteren Wohneinheiten"
+    },
+    "z15_kz01_summe_mieteinnahmen_wohnungen": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 15, Kz 01: Summe (Mieteinnahmen für Wohnungen). Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z16_einheit_bezeichnung": {
+      "type": "string",
+      "description": "Z. 16, Kz –: Bezeichnung der Einheit (z. B. Stockwerk, Nummer der Einheit). Bedingung: bei Einnahmen für andere Räume (z. B. Gewerbe, Garage als Raum)"
+    },
+    "z16_einheit_nutzflaeche_m2": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Z. 16, Kz –: Nutzfläche (in m²). Bedingung: bei Einnahmen für andere Räume"
+    },
+    "z16_einnahmen_andere_raeume": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 16, Kz –: Einnahmen für andere Räume (ohne Umlagen / ohne Umsatzsteuer), EUR. Bedingung: bei Einnahmen für andere Räume"
+    },
+    "z17_weitere_einheit_bezeichnung": {
+      "type": "string",
+      "description": "Z. 17, Kz –: Bezeichnung weiterer Einheiten (z. B. Stockwerk, Nummer der Einheit). Bedingung: bei weiteren Einheiten"
+    },
+    "z17_weitere_einheit_nutzflaeche_m2": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Z. 17, Kz –: Nutzfläche (in m²) (weitere Einheiten). Bedingung: bei weiteren Einheiten"
+    },
+    "z17_einnahmen_weitere_einheiten": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 17, Kz –: + Einnahmen weiterer Einheiten, EUR. Bedingung: bei weiteren Einheiten"
+    },
+    "z18_kz02_summe_einnahmen_andere_raeume": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 18, Kz 02: Summe (Einnahmen für andere Räume). Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z19_angehoerige_wohneinheit_bezeichnung": {
+      "type": "string",
+      "description": "Z. 19, Kz –: Bezeichnung der Wohneinheit (z. B. Stockwerk, Nummer der Wohnung) (an Angehörige vermietet). Bedingung: bei Vermietung an Angehörige"
+    },
+    "z19_angehoerige_wohneinheit_wohnflaeche_m2": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Z. 19, Kz –: Wohnfläche (in m²) (an Angehörige vermietet). Bedingung: bei Vermietung an Angehörige"
+    },
+    "z19_kz03_einnahmen_angehoerige": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 19, Kz 03: Einnahmen für an Angehörige vermietete Wohnungen (ohne Umlagen / ohne Umsatzsteuer), EUR. Bedingung: bei Vermietung an Angehörige"
+    },
+    "z20_kz04_laufende_nebenkosten_zeilen_15_18": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 20, Kz 04: auf die Zeilen 15 und 18 entfallende laufende Neben- / Betriebskosten. Bedingung: bei Umlagen neben der Miete (Wohnungen/andere Räume)"
+    },
+    "z21_kz11_nachzahlungen_erstattungen_zeilen_15_18": {
+      "type": "integer",
+      "description": "Z. 21, Kz 11: auf die Zeilen 15 und 18 entfallende und im Jahr 2025 erhaltene Nachzahlungen / geleistete Erstattungen (negativen Betrag mit vorangestelltem Minuszeichen eintragen). Bedingung: wenn 2025 Nebenkosten-Nachzahlungen/Erstattungen angefallen sind"
+    },
+    "z22_kz05_laufende_nebenkosten_zeile_19": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 22, Kz 05: auf Zeile 19 entfallende laufende Neben- / Betriebskosten. Bedingung: bei Umlagen für an Angehörige vermietete Wohnungen"
+    },
+    "z23_kz12_nachzahlungen_erstattungen_zeile_19": {
+      "type": "integer",
+      "description": "Z. 23, Kz 12: auf Zeile 19 entfallende und im Jahr 2025 erhaltene Nachzahlungen / geleistete Erstattungen (negativen Betrag mit vorangestelltem Minuszeichen eintragen). Bedingung: bei Nachzahlungen/Erstattungen für an Angehörige vermietete Wohnungen"
+    },
+    "z24_kz13_nebenkosten_nicht_gesondert_vereinbart": {
+      "type": "boolean",
+      "description": "Z. 24, Kz 13: Neben- / Betriebskosten wurden nicht gesondert vereinbart.. Bedingung: wenn keine Neben-/Betriebskosten gesondert vereinbart wurden"
+    },
+    "z25_kz06_fruehere_jahre_mietkautionen_mietvorauszahlungen": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 25, Kz 06: Vereinnahmte Mieten für frühere Jahre / verrechnete Mietkautionen / auf das Kalenderjahr entfallende Mietvorauszahlungen aus Baukostenzuschüssen. Bedingung: soweit angefallen"
+    },
+    "z26_kz07_garagen_werbeflaechen_kioske": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 26, Kz 07: Einnahmen aus Vermietung von Garagen, Werbeflächen, Grund und Boden für Kioske usw.. Bedingung: soweit angefallen"
+    },
+    "z27_kz09_vereinnahmte_umsatzsteuer": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 27, Kz 09: Vereinnahmte Umsatzsteuer. Bedingung: nur bei umsatzsteuerpflichtiger Vermietung"
+    },
+    "z28_kz10_vom_finanzamt_erstattete_umsatzsteuer": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 28, Kz 10: Vom Finanzamt erstattete und ggf. verrechnete Umsatzsteuer. Bedingung: nur bei umsatzsteuerpflichtiger Vermietung"
+    },
+    "z29_zuschuesse_aufwendungszuschuesse_guthabenzinsen_sonstige": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 29, Kz –: Öffentliche Zuschüsse nach dem Wohnraumförderungsgesetz oder zu Erhaltungsaufwendungen, Aufwendungszuschüsse, Guthabenzinsen aus Bausparverträgen und sonstige Einnahmen. Bedingung: soweit angefallen"
+    },
+    "z30_davon_eigengenutzte_unentgeltlich_ueberlassene_wohnungen": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 30, Kz –: davon entfallen auf eigengenutzte oder unentgeltlich an Dritte überlassene Wohnungen laut Zeile 12 (Abzug). Bedingung: wenn Zeile 29 anteilig auf eigengenutzte/unentgeltlich überlassene Wohnungen entfällt"
+    },
+    "z31_kz08_ergebnis_zeilen_29_30": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 31, Kz 08: Ergebnis der Zeilen 29 und 30. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z32_summe_einnahmen": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 32, Kz –: Summe der Einnahmen aus den Zeilen 15, 18 bis 28 und 31. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z33_afa_gebaeude_direkt_art": {
+      "enum": [
+        "1",
+        "2"
+      ],
+      "description": "Z. 33, Kz –: Absetzung für Abnutzung für Gebäude – durch direkte Zuordnung ermittelt: 1 = linear / 2 = degressiv (1 = linear; 2 = degressiv). Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z33_afa_gebaeude_direkt_satz_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 33, Kz –: Absetzung für Abnutzung für Gebäude – durch direkte Zuordnung ermittelt: %. Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z33_afa_gebaeude_direkt_vorjahr": {
+      "enum": [
+        "1",
+        "2"
+      ],
+      "description": "Z. 33, Kz –: Absetzung für Abnutzung für Gebäude – durch direkte Zuordnung ermittelt: 1 = wie Vorjahr / 2 = laut Erläuterung (1 = wie Vorjahr; 2 = laut Erläuterung). Bedingung: wenn Aufwendungen dieser Art angefallen sind. Hinweis: Bei 'laut Erläuterung' (z. B. erstmalige AfA) gesonderte Erläuterung einreichen (Anleitung)"
+    },
+    "z33_afa_gebaeude_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 33, Kz –: Absetzung für Abnutzung für Gebäude – durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z34_afa_gebaeude_verh_art": {
+      "enum": [
+        "1",
+        "2"
+      ],
+      "description": "Z. 34, Kz –: Absetzung für Abnutzung für Gebäude – durch verhältnismäßige Zuordnung ermittelt: 1 = linear / 2 = degressiv (1 = linear; 2 = degressiv). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z34_afa_gebaeude_verh_satz_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 34, Kz –: Absetzung für Abnutzung für Gebäude – durch verhältnismäßige Zuordnung ermittelt: %. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z34_afa_gebaeude_verh_vorjahr": {
+      "enum": [
+        "1",
+        "2"
+      ],
+      "description": "Z. 34, Kz –: Absetzung für Abnutzung für Gebäude – durch verhältnismäßige Zuordnung ermittelt: 1 = wie Vorjahr / 2 = laut Erläuterung (1 = wie Vorjahr; 2 = laut Erläuterung). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z34_afa_gebaeude_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 34, Kz –: Absetzung für Abnutzung für Gebäude – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z34_afa_gebaeude_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 34, Kz –: Absetzung für Abnutzung für Gebäude – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z34_afa_gebaeude_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 34, Kz –: Absetzung für Abnutzung für Gebäude – durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z35_kz30_afa_gebaeude_abzugsfaehig": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 35, Kz 30: Abzugsfähige Werbungskosten. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z36_sonderafa_7b_direkt_vorjahr": {
+      "enum": [
+        "1",
+        "2"
+      ],
+      "description": "Z. 36, Kz –: Sonderabschreibung nach § 7b EStG – durch direkte Zuordnung ermittelt: 1 = wie Vorjahr / 2 = laut Erläuterung (1 = wie Vorjahr; 2 = laut Erläuterung). Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z36_sonderafa_7b_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 36, Kz –: Sonderabschreibung nach § 7b EStG – durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z37_sonderafa_7b_verh_vorjahr": {
+      "enum": [
+        "1",
+        "2"
+      ],
+      "description": "Z. 37, Kz –: Sonderabschreibung nach § 7b EStG – durch verhältnismäßige Zuordnung ermittelt: 1 = wie Vorjahr / 2 = laut Erläuterung (1 = wie Vorjahr; 2 = laut Erläuterung). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z37_sonderafa_7b_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 37, Kz –: Sonderabschreibung nach § 7b EStG – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z37_sonderafa_7b_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 37, Kz –: Sonderabschreibung nach § 7b EStG – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z37_sonderafa_7b_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 37, Kz –: Sonderabschreibung nach § 7b EStG – durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z38_kz70_sonderafa_7b_abzugsfaehig": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 38, Kz 70: Abzugsfähige Werbungskosten. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z39_erhoehte_afa_direkt_vorjahr": {
+      "enum": [
+        "1",
+        "2"
+      ],
+      "description": "Z. 39, Kz –: Erhöhte Absetzungen nach den §§ 7h, 7i EStG und / oder nach dem Schutzbaugesetz – durch direkte Zuordnung ermittelt: 1 = wie Vorjahr / 2 = laut Erläuterung (1 = wie Vorjahr; 2 = laut Erläuterung). Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z39_erhoehte_afa_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 39, Kz –: Erhöhte Absetzungen nach den §§ 7h, 7i EStG und / oder nach dem Schutzbaugesetz – durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z40_erhoehte_afa_verh_vorjahr": {
+      "enum": [
+        "1",
+        "2"
+      ],
+      "description": "Z. 40, Kz –: Erhöhte Absetzungen nach den §§ 7h, 7i EStG und / oder nach dem Schutzbaugesetz – durch verhältnismäßige Zuordnung ermittelt: 1 = wie Vorjahr / 2 = laut Erläuterung (1 = wie Vorjahr; 2 = laut Erläuterung). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z40_erhoehte_afa_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 40, Kz –: Erhöhte Absetzungen nach den §§ 7h, 7i EStG – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z40_erhoehte_afa_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 40, Kz –: Erhöhte Absetzungen nach den §§ 7h, 7i EStG – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z40_erhoehte_afa_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 40, Kz –: Erhöhte Absetzungen nach den §§ 7h, 7i EStG – durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z41_kz31_erhoehte_afa_abzugsfaehig": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 41, Kz 31: Abzugsfähige Werbungskosten. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z42_afa_wirtschaftsgueter_direkt_vorjahr": {
+      "enum": [
+        "1",
+        "2"
+      ],
+      "description": "Z. 42, Kz –: Absetzung für Abnutzung für Wirtschaftsgüter, die keine Gebäude sind – durch direkte Zuordnung ermittelt: 1 = wie Vorjahr / 2 = laut Erläuterung (1 = wie Vorjahr; 2 = laut Erläuterung). Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z42_afa_wirtschaftsgueter_direkt_einzelangaben": {
+      "type": "string",
+      "description": "Z. 42, Kz –: Einzelangaben (z. B. Bezeichnung, Anschaffungskosten und -datum, Nutzungsdauer) (durch direkte Zuordnung ermittelt). Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z42_afa_wirtschaftsgueter_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 42, Kz –: Absetzung für Abnutzung für Wirtschaftsgüter, die keine Gebäude sind – durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z43_afa_wirtschaftsgueter_verh_vorjahr": {
+      "enum": [
+        "1",
+        "2"
+      ],
+      "description": "Z. 43, Kz –: Absetzung für Abnutzung für Wirtschaftsgüter, die keine Gebäude sind – durch verhältnismäßige Zuordnung ermittelt: 1 = wie Vorjahr / 2 = laut Erläuterung (1 = wie Vorjahr; 2 = laut Erläuterung). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z43_afa_wirtschaftsgueter_verh_einzelangaben": {
+      "type": "string",
+      "description": "Z. 43, Kz –: Einzelangaben (z. B. Bezeichnung, Anschaffungskosten und -datum, Nutzungsdauer) (durch verhältnismäßige Zuordnung ermittelt). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z44_afa_wirtschaftsgueter_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 44, Kz –: Absetzung für Abnutzung für Wirtschaftsgüter – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z44_afa_wirtschaftsgueter_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 44, Kz –: Absetzung für Abnutzung für Wirtschaftsgüter – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z44_afa_wirtschaftsgueter_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 44, Kz –: Absetzung für Abnutzung für Wirtschaftsgüter, die keine Gebäude sind – durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z45_kz60_afa_wirtschaftsgueter_abzugsfaehig": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 45, Kz 60: Abzugsfähige Werbungskosten. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z46_schuldzinsen_direkt_einzelangaben": {
+      "type": "string",
+      "description": "Z. 46, Kz –: Einzelangaben (z. B. Kreditinstitut) (durch direkte Zuordnung ermittelt). Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z46_schuldzinsen_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 46, Kz –: Schuldzinsen (ohne Tilgungsbeträge) – durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z47_schuldzinsen_verh_einzelangaben": {
+      "type": "string",
+      "description": "Z. 47, Kz –: Einzelangaben (z. B. Kreditinstitut) (durch verhältnismäßige Zuordnung ermittelt). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z47_schuldzinsen_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 47, Kz –: Schuldzinsen (ohne Tilgungsbeträge) – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z47_schuldzinsen_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 47, Kz –: Schuldzinsen (ohne Tilgungsbeträge) – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z47_schuldzinsen_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 47, Kz –: Schuldzinsen (ohne Tilgungsbeträge) – durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z48_kz33_schuldzinsen_abzugsfaehig": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 48, Kz 33: Abzugsfähige Werbungskosten. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z49_geldbeschaffungskosten_direkt_einzelangaben": {
+      "type": "string",
+      "description": "Z. 49, Kz –: Einzelangaben (durch direkte Zuordnung ermittelt). Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z49_geldbeschaffungskosten_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 49, Kz –: Geldbeschaffungskosten (z. B. Schätz-, Notar-, Grundbuchgebühren) – durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z50_geldbeschaffungskosten_verh_einzelangaben": {
+      "type": "string",
+      "description": "Z. 50, Kz –: Einzelangaben (durch verhältnismäßige Zuordnung ermittelt). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z50_geldbeschaffungskosten_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 50, Kz –: Geldbeschaffungskosten (z. B. Schätz-, Notar-, Grundbuchgebühren) – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z50_geldbeschaffungskosten_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 50, Kz –: Geldbeschaffungskosten (z. B. Schätz-, Notar-, Grundbuchgebühren) – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z50_geldbeschaffungskosten_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 50, Kz –: Geldbeschaffungskosten (z. B. Schätz-, Notar-, Grundbuchgebühren) – durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z51_kz34_geldbeschaffungskosten_abzugsfaehig": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 51, Kz 34: Abzugsfähige Werbungskosten. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z52_renten_dauernde_lasten_direkt_einzelangaben": {
+      "type": "string",
+      "description": "Z. 52, Kz –: Einzelangaben (durch direkte Zuordnung ermittelt). Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z52_renten_dauernde_lasten_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 52, Kz –: Renten, dauernde Lasten – durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z53_renten_dauernde_lasten_verh_einzelangaben": {
+      "type": "string",
+      "description": "Z. 53, Kz –: Einzelangaben (durch verhältnismäßige Zuordnung ermittelt). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z53_renten_dauernde_lasten_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 53, Kz –: Renten, dauernde Lasten – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z53_renten_dauernde_lasten_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 53, Kz –: Renten, dauernde Lasten – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z53_renten_dauernde_lasten_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 53, Kz –: Renten, dauernde Lasten – durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z54_kz35_renten_dauernde_lasten_abzugsfaehig": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 54, Kz 35: Abzugsfähige Werbungskosten. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z55_kz36_erhaltung_voll_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 55, Kz 36: 2025 voll abzuziehende Erhaltungsaufwendungen (einschließlich Entnahmen aus der Erhaltungsrücklage) – durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z56_erhaltung_voll_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 56, Kz –: 2025 voll abzuziehende Erhaltungsaufwendungen – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z56_erhaltung_voll_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 56, Kz –: 2025 voll abzuziehende Erhaltungsaufwendungen – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z56_kz37_erhaltung_voll_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 56, Kz 37: 2025 voll abzuziehende Erhaltungsaufwendungen (einschließlich Entnahmen aus der Erhaltungsrücklage) – durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z57_kz57_erhaltung_verteilt_gesamtaufwand_2025": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 57, Kz 57: Gesamtaufwand 2025 (€). Bedingung: bei auf bis zu 5 Jahre zu verteilenden Erhaltungsaufwendungen"
+    },
+    "z57_erhaltung_verteilt_davon_2025_abzuziehen": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 57, Kz –: davon 2025 abzuziehen (€). Bedingung: bei auf bis zu 5 Jahre zu verteilenden Erhaltungsaufwendungen"
+    },
+    "z58_erhaltung_verteilt_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 58, Kz –: Auf bis zu 5 Jahre zu verteilende Erhaltungsaufwendungen – durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z59_erhaltung_verteilt_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 59, Kz –: Auf bis zu 5 Jahre zu verteilende Erhaltungsaufwendungen – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z59_erhaltung_verteilt_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 59, Kz –: Auf bis zu 5 Jahre zu verteilende Erhaltungsaufwendungen – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z59_erhaltung_verteilt_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 59, Kz –: Auf bis zu 5 Jahre zu verteilende Erhaltungsaufwendungen – durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z60_kz38_erhaltung_verteilt_abzugsfaehig": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 60, Kz 38: Abzugsfähige Werbungskosten. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z61_erhaltung_aus_2021_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 61, Kz –: aus 2021 durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn 2025 ein Anteil verteilter Erhaltungsaufwendungen aus 2021 zu berücksichtigen ist"
+    },
+    "z62_erhaltung_aus_2021_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 62, Kz –: aus 2021 durch verhältnismäßige Zuordnung ermittelt – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z62_erhaltung_aus_2021_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 62, Kz –: aus 2021 durch verhältnismäßige Zuordnung ermittelt – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z62_erhaltung_aus_2021_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 62, Kz –: aus 2021 durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z63_kz39_erhaltung_aus_2021_abzugsfaehig": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 63, Kz 39: Abzugsfähige Werbungskosten. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z64_erhaltung_aus_2022_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 64, Kz –: aus 2022 durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn 2025 ein Anteil verteilter Erhaltungsaufwendungen aus 2022 zu berücksichtigen ist"
+    },
+    "z65_erhaltung_aus_2022_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 65, Kz –: aus 2022 durch verhältnismäßige Zuordnung ermittelt – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z65_erhaltung_aus_2022_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 65, Kz –: aus 2022 durch verhältnismäßige Zuordnung ermittelt – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z65_erhaltung_aus_2022_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 65, Kz –: aus 2022 durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z66_kz40_erhaltung_aus_2022_abzugsfaehig": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 66, Kz 40: Abzugsfähige Werbungskosten. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z67_erhaltung_aus_2023_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 67, Kz –: aus 2023 durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn 2025 ein Anteil verteilter Erhaltungsaufwendungen aus 2023 zu berücksichtigen ist"
+    },
+    "z68_erhaltung_aus_2023_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 68, Kz –: aus 2023 durch verhältnismäßige Zuordnung ermittelt – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z68_erhaltung_aus_2023_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 68, Kz –: aus 2023 durch verhältnismäßige Zuordnung ermittelt – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z68_erhaltung_aus_2023_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 68, Kz –: aus 2023 durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z69_kz41_erhaltung_aus_2023_abzugsfaehig": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 69, Kz 41: Abzugsfähige Werbungskosten. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z70_erhaltung_aus_2024_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 70, Kz –: aus 2024 durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn 2025 ein Anteil verteilter Erhaltungsaufwendungen aus 2024 zu berücksichtigen ist"
+    },
+    "z71_erhaltung_aus_2024_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 71, Kz –: aus 2024 durch verhältnismäßige Zuordnung ermittelt – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z71_erhaltung_aus_2024_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 71, Kz –: aus 2024 durch verhältnismäßige Zuordnung ermittelt – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z71_erhaltung_aus_2024_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 71, Kz –: aus 2024 durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z72_kz42_erhaltung_aus_2024_abzugsfaehig": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 72, Kz 42: Abzugsfähige Werbungskosten. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z73_umgelegte_kosten_direkt_einzelangaben": {
+      "type": "string",
+      "description": "Z. 73, Kz –: Einzelangaben (durch direkte Zuordnung ermittelt). Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z73_umgelegte_kosten_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 73, Kz –: Umgelegte Kosten (z. B. Grundsteuer, Straßenreinigung, Müllabfuhr, Wasserversorgung, Entwässerung, Hausbeleuchtung, Heizung, Warmwasser, Schornsteinreinigung, Hausversicherungen, Hauswart, Treppenhausreinigung, Fahrstuhl) – durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z74_umgelegte_kosten_verh_einzelangaben": {
+      "type": "string",
+      "description": "Z. 74, Kz –: Einzelangaben (durch verhältnismäßige Zuordnung ermittelt). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z74_umgelegte_kosten_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 74, Kz –: Umgelegte Kosten – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z74_umgelegte_kosten_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 74, Kz –: Umgelegte Kosten – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z74_umgelegte_kosten_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 74, Kz –: Umgelegte Kosten – durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z75_kz52_umgelegte_kosten_abzugsfaehig": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 75, Kz 52: Abzugsfähige Werbungskosten. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z76_nicht_umgelegte_kosten_direkt_einzelangaben": {
+      "type": "string",
+      "description": "Z. 76, Kz –: Einzelangaben (durch direkte Zuordnung ermittelt). Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z76_nicht_umgelegte_kosten_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 76, Kz –: Nicht umgelegte Kosten (z. B. Verwaltungskosten, Bank- und Kontoführungsgebühren – ohne Erhaltungsrücklage –) – durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z77_nicht_umgelegte_kosten_verh_einzelangaben": {
+      "type": "string",
+      "description": "Z. 77, Kz –: Einzelangaben (durch verhältnismäßige Zuordnung ermittelt). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z77_nicht_umgelegte_kosten_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 77, Kz –: Nicht umgelegte Kosten – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z77_nicht_umgelegte_kosten_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 77, Kz –: Nicht umgelegte Kosten – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z77_nicht_umgelegte_kosten_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 77, Kz –: Nicht umgelegte Kosten – durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z78_kz48_nicht_umgelegte_kosten_abzugsfaehig": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 78, Kz 48: Abzugsfähige Werbungskosten. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z79_kz58_an_finanzamt_gezahlte_umsatzsteuer_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 79, Kz 58: Nur bei umsatzsteuerpflichtiger Vermietung: an das Finanzamt gezahlte und ggf. verrechnete Umsatzsteuer – durch direkte Zuordnung ermittelt, EUR. Bedingung: nur bei umsatzsteuerpflichtiger Vermietung"
+    },
+    "z80_sonstige_kosten_direkt_einzelangaben": {
+      "type": "string",
+      "description": "Z. 80, Kz –: Einzelangaben (durch direkte Zuordnung ermittelt). Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z80_sonstige_kosten_direkt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 80, Kz –: Sonstige Kosten – durch direkte Zuordnung ermittelt, EUR. Bedingung: wenn Aufwendungen dieser Art angefallen sind"
+    },
+    "z81_sonstige_kosten_verh_einzelangaben": {
+      "type": "string",
+      "description": "Z. 81, Kz –: Einzelangaben (durch verhältnismäßige Zuordnung ermittelt). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z81_sonstige_kosten_verh_gesamtbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "minimum": 0,
+      "description": "Z. 81, Kz –: Sonstige Kosten – Gesamtbetrag in EUR, Ct. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z81_sonstige_kosten_verh_anteil_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 81, Kz –: Sonstige Kosten – abzugsfähiger Anteil (in %). Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z81_sonstige_kosten_verh_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 81, Kz –: Sonstige Kosten – durch verhältnismäßige Zuordnung ermittelt, EUR. Bedingung: nur wenn die Aufwendungen für das Gebäude nur teilweise Werbungskosten sind (verhältnismäßige Zuordnung)"
+    },
+    "z82_kz49_sonstige_kosten_abzugsfaehig": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 82, Kz 49: Abzugsfähige Werbungskosten. Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z83_summe_werbungskosten": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 83, Kz –: Summe der Werbungskosten (Summe der Zeilen 35, 38, 41, 45, 48, 51, 54, 55, 56, 60, 63, 66, 69, 72, 75, 78, 79 und 82). Summen-/Ergebniszeile (berechneter Wert, optional mitführbar)"
+    },
+    "z84_kz59_abziehbare_vorsteuerbetraege": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 84, Kz 59: Nur bei umsatzsteuerpflichtiger Vermietung: in den Werbungskosten laut Zeile 83 enthaltene abziehbare Vorsteuerbeträge. Bedingung: nur bei umsatzsteuerpflichtiger Vermietung"
+    },
+    "z85_ueberschuss": {
+      "type": "integer",
+      "description": "Z. 85, Kz –: Überschuss (Einnahmen laut Zeile 32 abzüglich Werbungskosten laut Zeile 83) – negativen Betrag mit vorangestelltem Minuszeichen eintragen –. Hinweis: Vordruck: «Bitte füllen Sie die Zeilen 85 und 86 immer aus.» Wert = Zeile 32 − Zeile 83"
+    },
+    "z86_kz20_zurechnung_person_a": {
+      "type": "integer",
+      "description": "Z. 86, Kz 20: Zurechnung des Betrags aus Zeile 85 – Steuerpflichtige Person / Ehemann / Person A, EUR. Bedingung: Zeile 86 immer ausfüllen; mindestens eine der Kz 20/21 (Summe = Zeile 85)"
+    },
+    "z86_kz21_zurechnung_person_b": {
+      "type": "integer",
+      "description": "Z. 86, Kz 21: Zurechnung des Betrags aus Zeile 85 – Ehefrau / Person B, EUR. Bedingung: bei Zusammenveranlagung/Miteigentum von Person B"
+    },
+    "z87_kz50_kuerzung_werbungskosten_prozent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Z. 87, Kz 50: Kürzung der Werbungskosten wegen verbilligter Vermietung (in %). Bedingung: bei verbilligter Vermietung des gesamten Objekts; entweder Zeile 87 oder Zeile 88"
+    },
+    "z88_kz51_kuerzung_werbungskosten_betrag": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 88, Kz 51: Betragsmäßige Kürzung der Werbungskosten wegen verbilligter Vermietung eines Teils des Objekts. Bedingung: bei verbilligter Vermietung nur eines Teils des Objekts; entweder Zeile 87 oder Zeile 88"
+    },
+    "z89_zuschuesse_ahk_person_a": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 89, Kz –: 2025 vereinnahmte oder bewilligte Zuschüsse aus öffentlichen Mitteln zu den Anschaffungs- / Herstellungskosten (laut gesonderter Aufstellung) – Steuerpflichtige Person / Ehemann / Person A, EUR. Bedingung: bei solchen Zuschüssen; gesonderte Aufstellung beifügen"
+    },
+    "z89_zuschuesse_ahk_person_b": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 89, Kz –: 2025 vereinnahmte oder bewilligte Zuschüsse aus öffentlichen Mitteln zu den Anschaffungs- / Herstellungskosten (laut gesonderter Aufstellung) – Ehefrau / Person B, EUR. Bedingung: bei solchen Zuschüssen; gesonderte Aufstellung beifügen"
+    },
+    "zuordnung": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "identifikationsnummer",
+        "objekt_bezeichnung"
+      ],
+      "description": "Kanzlei-Metadatum, KEIN Vordruckfeld (nicht im Feldkatalog). Die Anlage V wird über diese Steuer-ID (IdNr) der Person zugeordnet, der die Einkünfte zugerechnet werden; je Objekt (Grundstück/Wohnung) ein Datensatz.",
+      "properties": {
+        "identifikationsnummer": {
+          "type": "string",
+          "pattern": "^[0-9]{11}$",
+          "description": "Steuerliche Identifikationsnummer (11 Ziffern) der Person, der die Einkünfte zugerechnet werden. In Beispielen nur fiktive Werte (z. B. 00000000000, «fiktiv»)."
+        },
+        "objekt_bezeichnung": {
+          "type": "string",
+          "description": "Freie Bezeichnung des Objekts (Grundstück/Wohnung) zur Unterscheidung mehrerer Anlagen V derselben Person."
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "anyOf": [
+        {
+          "required": [
+            "z86_kz20_zurechnung_person_a"
+          ]
+        },
+        {
+          "required": [
+            "z86_kz21_zurechnung_person_b"
+          ]
+        }
+      ]
+    },
+    {
+      "not": {
+        "required": [
+          "z87_kz50_kuerzung_werbungskosten_prozent",
+          "z88_kz51_kuerzung_werbungskosten_betrag"
+        ]
+      }
+    }
+  ],
+  "dependentRequired": {
+    "z34_afa_gebaeude_verh_gesamtbetrag": [
+      "z34_afa_gebaeude_verh_anteil_prozent"
+    ],
+    "z34_afa_gebaeude_verh_anteil_prozent": [
+      "z34_afa_gebaeude_verh_gesamtbetrag"
+    ],
+    "z37_sonderafa_7b_verh_gesamtbetrag": [
+      "z37_sonderafa_7b_verh_anteil_prozent"
+    ],
+    "z37_sonderafa_7b_verh_anteil_prozent": [
+      "z37_sonderafa_7b_verh_gesamtbetrag"
+    ],
+    "z40_erhoehte_afa_verh_gesamtbetrag": [
+      "z40_erhoehte_afa_verh_anteil_prozent"
+    ],
+    "z40_erhoehte_afa_verh_anteil_prozent": [
+      "z40_erhoehte_afa_verh_gesamtbetrag"
+    ],
+    "z44_afa_wirtschaftsgueter_verh_gesamtbetrag": [
+      "z44_afa_wirtschaftsgueter_verh_anteil_prozent"
+    ],
+    "z44_afa_wirtschaftsgueter_verh_anteil_prozent": [
+      "z44_afa_wirtschaftsgueter_verh_gesamtbetrag"
+    ],
+    "z47_schuldzinsen_verh_gesamtbetrag": [
+      "z47_schuldzinsen_verh_anteil_prozent"
+    ],
+    "z47_schuldzinsen_verh_anteil_prozent": [
+      "z47_schuldzinsen_verh_gesamtbetrag"
+    ],
+    "z50_geldbeschaffungskosten_verh_gesamtbetrag": [
+      "z50_geldbeschaffungskosten_verh_anteil_prozent"
+    ],
+    "z50_geldbeschaffungskosten_verh_anteil_prozent": [
+      "z50_geldbeschaffungskosten_verh_gesamtbetrag"
+    ],
+    "z53_renten_dauernde_lasten_verh_gesamtbetrag": [
+      "z53_renten_dauernde_lasten_verh_anteil_prozent"
+    ],
+    "z53_renten_dauernde_lasten_verh_anteil_prozent": [
+      "z53_renten_dauernde_lasten_verh_gesamtbetrag"
+    ],
+    "z56_erhaltung_voll_verh_gesamtbetrag": [
+      "z56_erhaltung_voll_verh_anteil_prozent"
+    ],
+    "z56_erhaltung_voll_verh_anteil_prozent": [
+      "z56_erhaltung_voll_verh_gesamtbetrag"
+    ],
+    "z59_erhaltung_verteilt_verh_gesamtbetrag": [
+      "z59_erhaltung_verteilt_verh_anteil_prozent"
+    ],
+    "z59_erhaltung_verteilt_verh_anteil_prozent": [
+      "z59_erhaltung_verteilt_verh_gesamtbetrag"
+    ],
+    "z62_erhaltung_aus_2021_verh_gesamtbetrag": [
+      "z62_erhaltung_aus_2021_verh_anteil_prozent"
+    ],
+    "z62_erhaltung_aus_2021_verh_anteil_prozent": [
+      "z62_erhaltung_aus_2021_verh_gesamtbetrag"
+    ],
+    "z65_erhaltung_aus_2022_verh_gesamtbetrag": [
+      "z65_erhaltung_aus_2022_verh_anteil_prozent"
+    ],
+    "z65_erhaltung_aus_2022_verh_anteil_prozent": [
+      "z65_erhaltung_aus_2022_verh_gesamtbetrag"
+    ],
+    "z68_erhaltung_aus_2023_verh_gesamtbetrag": [
+      "z68_erhaltung_aus_2023_verh_anteil_prozent"
+    ],
+    "z68_erhaltung_aus_2023_verh_anteil_prozent": [
+      "z68_erhaltung_aus_2023_verh_gesamtbetrag"
+    ],
+    "z71_erhaltung_aus_2024_verh_gesamtbetrag": [
+      "z71_erhaltung_aus_2024_verh_anteil_prozent"
+    ],
+    "z71_erhaltung_aus_2024_verh_anteil_prozent": [
+      "z71_erhaltung_aus_2024_verh_gesamtbetrag"
+    ],
+    "z74_umgelegte_kosten_verh_gesamtbetrag": [
+      "z74_umgelegte_kosten_verh_anteil_prozent"
+    ],
+    "z74_umgelegte_kosten_verh_anteil_prozent": [
+      "z74_umgelegte_kosten_verh_gesamtbetrag"
+    ],
+    "z77_nicht_umgelegte_kosten_verh_gesamtbetrag": [
+      "z77_nicht_umgelegte_kosten_verh_anteil_prozent"
+    ],
+    "z77_nicht_umgelegte_kosten_verh_anteil_prozent": [
+      "z77_nicht_umgelegte_kosten_verh_gesamtbetrag"
+    ],
+    "z81_sonstige_kosten_verh_gesamtbetrag": [
+      "z81_sonstige_kosten_verh_anteil_prozent"
+    ],
+    "z81_sonstige_kosten_verh_anteil_prozent": [
+      "z81_sonstige_kosten_verh_gesamtbetrag"
+    ]
+  }
+}
