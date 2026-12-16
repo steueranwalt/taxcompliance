@@ -1,0 +1,444 @@
+{
+  "schema_version": "1.0",
+  "vz": 2025,
+  "formular_id": "est1a",
+  "feldkatalog": "feldkatalog-est1a-2025.json",
+  "stand": "2026-12-16",
+  "fragen": [
+    {
+      "id": "q_art_der_erklaerung",
+      "block": "Art der Erklärung / Anträge",
+      "frage": "Was soll das Finanzamt für das Jahr 2025 bearbeiten?",
+      "erlaeuterung": "Mehrfachauswahl möglich. Die Einkommensteuererklärung ist in der Regel anzukreuzen; weitere Kästchen nur bei den jeweiligen Anträgen.",
+      "antworttyp": "auswahl",
+      "auswahlwerte": [
+        "Einkommensteuererklärung",
+        "Festsetzung der Arbeitnehmer-Sparzulage",
+        "Erklärung zur Festsetzung der Kirchensteuer auf Kapitalerträge",
+        "Erklärung zur Feststellung des verbleibenden Verlustvortrags",
+        "Festsetzung der Mobilitätsprämie"
+      ],
+      "pflicht": "pflicht",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z01_est_erklaerung",
+        "z01_arbeitnehmer_sparzulage",
+        "z02_kirchensteuer_kapitalertraege",
+        "z02_verlustvortrag_feststellung",
+        "z03_mobilitaetspraemie"
+      ],
+      "belege": [
+        "Steuerbescheid des Vorjahres",
+        "Aufforderung zur Abgabe des Finanzamts (falls vorhanden)"
+      ]
+    },
+    {
+      "id": "q_steuernummer",
+      "block": "Finanzamt und Steuernummer",
+      "frage": "Wie lautet Ihre Steuernummer? (Falls Ihnen noch keine vergeben wurde, geben Sie das bitte an.)",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "Falls bereits vergeben",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z04_steuernummer"
+      ],
+      "belege": [
+        "Letzter Steuerbescheid",
+        "Schreiben des Finanzamts"
+      ]
+    },
+    {
+      "id": "q_finanzamt",
+      "block": "Finanzamt und Steuernummer",
+      "frage": "Welches Finanzamt ist für Sie zuständig?",
+      "erlaeuterung": "Zuständig ist in der Regel das Finanzamt Ihres Wohnsitzes; bei mehreren Wohnungen gelten Sonderregeln (Anleitung „Zuständiges Finanzamt“).",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z05_finanzamt"
+      ],
+      "belege": [
+        "Letzter Steuerbescheid",
+        "Schreiben des Finanzamts"
+      ]
+    },
+    {
+      "id": "q_wohnsitzwechsel",
+      "block": "Finanzamt und Steuernummer",
+      "frage": "Sind Sie umgezogen und hat sich dadurch das zuständige Finanzamt geändert? Wenn ja: welches war bisher zuständig?",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Wohnsitzwechsel",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z06_bisheriges_finanzamt"
+      ],
+      "belege": [
+        "Letzter Steuerbescheid",
+        "Meldebescheinigung"
+      ]
+    },
+    {
+      "id": "q_telefon",
+      "block": "Persönliche Angaben",
+      "frage": "Unter welcher Telefonnummer sind Sie tagsüber für Rückfragen erreichbar?",
+      "antworttyp": "text",
+      "pflicht": "optional",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z07_telefon_rueckfragen"
+      ],
+      "belege": []
+    },
+    {
+      "id": "q_person_a_identifikation",
+      "block": "Persönliche Angaben",
+      "frage": "Wie lauten Ihre steuerliche Identifikationsnummer (11 Ziffern) und Ihr Geburtsdatum?",
+      "erlaeuterung": "Bei Zusammenveranlagung ist „Person A“ die Person, deren Nachname alphabetisch zuerst kommt (bei Gleichheit Vorname, dann das höhere Alter).",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z08_idnr_a",
+        "z08_geburtsdatum_a"
+      ],
+      "belege": [
+        "Schreiben des Bundeszentralamts für Steuern zur Identifikationsnummer",
+        "Lohnsteuerbescheinigung",
+        "Steuerbescheid",
+        "Personalausweis"
+      ]
+    },
+    {
+      "id": "q_person_a_sterbefall",
+      "block": "Persönliche Angaben",
+      "frage": "Wird die Erklärung für eine verstorbene Person abgegeben? Wenn ja: Sterbedatum?",
+      "antworttyp": "datum",
+      "pflicht": "bedingt",
+      "bedingung": "Nur im Sterbefall",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z08_sterbedatum_a"
+      ],
+      "belege": [
+        "Sterbeurkunde",
+        "Erbschein (falls vorhanden)",
+        "Aufstellung der Erben"
+      ]
+    },
+    {
+      "id": "q_person_a_name_beruf",
+      "block": "Persönliche Angaben",
+      "frage": "Wie lauten Ihr Name, Vorname, ggf. akademischer Titel und Ihr ausgeübter Beruf?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z09_name_a",
+        "z10_vorname_a",
+        "z11_titel_a",
+        "z12_beruf_a"
+      ],
+      "belege": [
+        "Personalausweis",
+        "Lohnsteuerbescheinigung"
+      ]
+    },
+    {
+      "id": "q_person_a_religion",
+      "block": "Persönliche Angaben",
+      "frage": "Welcher Religionsgemeinschaft gehörten Sie am 31.12.2025 an (z. B. evangelisch, römisch-katholisch, keine)? Hat sich das im Jahr 2025 geändert (Austritt, Wechsel, Eintritt)?",
+      "erlaeuterung": "Schlüssel: EV, RK, VD (nicht kirchensteuerpflichtig), weitere laut Anleitung. Änderung nur angeben, wenn sich 2025 etwas geändert hat.",
+      "antworttyp": "auswahl",
+      "auswahlwerte": [
+        "Evangelisch (EV)",
+        "Römisch-Katholisch (RK)",
+        "Nicht kirchensteuerpflichtig (VD)",
+        "Andere (Schlüssel laut Anleitung)",
+        "Änderung 2025: Austritt",
+        "Änderung 2025: Wechsel",
+        "Änderung 2025: Eintritt"
+      ],
+      "pflicht": "pflicht",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z11_religion_a",
+        "z12_religionsaenderung_a"
+      ],
+      "belege": [
+        "Lohnsteuerbescheinigung (Kirchensteuermerkmal)",
+        "Kirchenaustritts- / Eintrittsbescheinigung"
+      ]
+    },
+    {
+      "id": "q_anschrift",
+      "block": "Anschrift",
+      "frage": "Wie lautet Ihre aktuelle Anschrift (Straße, Hausnummer, Zusatz, Adressergänzung, PLZ, Wohnort; bei Wohnsitz im Ausland auch der Staat)?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z13_strasse",
+        "z14_hausnummer",
+        "z14_hausnummerzusatz",
+        "z14_adressergaenzung",
+        "z15_plz_inland",
+        "z15_plz_ausland",
+        "z16_wohnort",
+        "z17_staat"
+      ],
+      "belege": [
+        "Meldebescheinigung",
+        "Personalausweis"
+      ]
+    },
+    {
+      "id": "q_familienstand",
+      "block": "Familienstand und Veranlagung",
+      "frage": "Sind oder waren Sie verheiratet bzw. verpartnert? Seit wann verheiratet/verpartnert, verwitwet, geschieden/aufgehoben oder dauernd getrennt (jeweils Datum)?",
+      "erlaeuterung": "Bei Scheidung/Aufhebung bitte auch den Tag der Trennung angeben. Nur vorübergehendes Getrenntleben (z. B. auswärtige Tätigkeit) zählt nicht.",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei verheirateten / verpartnerten Personen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z18_verheiratet_seit",
+        "z18_verwitwet_seit",
+        "z18_geschieden_seit",
+        "z18_dauernd_getrennt_seit"
+      ],
+      "belege": [
+        "Heiratsurkunde / Urkunde zur Lebenspartnerschaft",
+        "Scheidungsbeschluss",
+        "Sterbeurkunde",
+        "Nachweis zum Datum der Trennung"
+      ]
+    },
+    {
+      "id": "q_veranlagungsart",
+      "block": "Familienstand und Veranlagung",
+      "frage": "Haben Sie 2025 mit Ihrem Ehegatten / Lebenspartner im Inland zusammengelebt? Wenn ja: Zusammenveranlagung oder Einzelveranlagung? Haben Sie Gütergemeinschaft vereinbart?",
+      "erlaeuterung": "Zusammenveranlagung gilt nur, wenn beide sie wählen; bei Einzelveranlagung gibt jede Person eine eigene Erklärung ab.",
+      "antworttyp": "auswahl",
+      "auswahlwerte": [
+        "Zusammenveranlagung",
+        "Einzelveranlagung von Ehegatten / Lebenspartnern",
+        "Gütergemeinschaft vereinbart"
+      ],
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Ehegatten / Lebenspartnern",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z19_zusammenveranlagung",
+        "z19_einzelveranlagung",
+        "z19_guetergemeinschaft"
+      ],
+      "belege": [
+        "Ehevertrag (bei Gütergemeinschaft)"
+      ]
+    },
+    {
+      "id": "q_person_b_identifikation",
+      "block": "Ehegatte / Lebenspartner",
+      "frage": "Wie lauten die Identifikationsnummer (11 Ziffern) und das Geburtsdatum Ihres Ehegatten / Lebenspartners (Person B)? Bei Sterbefall: Sterbedatum.",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Zusammenveranlagung",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z20_idnr_b",
+        "z20_geburtsdatum_b",
+        "z20_sterbedatum_b"
+      ],
+      "belege": [
+        "Schreiben des Bundeszentralamts für Steuern",
+        "Lohnsteuerbescheinigung",
+        "Sterbeurkunde (im Sterbefall)"
+      ]
+    },
+    {
+      "id": "q_person_b_name_beruf",
+      "block": "Ehegatte / Lebenspartner",
+      "frage": "Wie lauten Name, Vorname, ggf. akademischer Titel und ausgeübter Beruf von Person B?",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Zusammenveranlagung",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z21_name_b",
+        "z22_vorname_b",
+        "z23_titel_b",
+        "z24_beruf_b"
+      ],
+      "belege": [
+        "Personalausweis",
+        "Lohnsteuerbescheinigung"
+      ]
+    },
+    {
+      "id": "q_person_b_religion",
+      "block": "Ehegatte / Lebenspartner",
+      "frage": "Welcher Religionsgemeinschaft gehörte Person B am 31.12.2025 an? Hat sich das 2025 geändert (Austritt, Wechsel, Eintritt)?",
+      "antworttyp": "auswahl",
+      "auswahlwerte": [
+        "Evangelisch (EV)",
+        "Römisch-Katholisch (RK)",
+        "Nicht kirchensteuerpflichtig (VD)",
+        "Andere (Schlüssel laut Anleitung)",
+        "Änderung 2025: Austritt",
+        "Änderung 2025: Wechsel",
+        "Änderung 2025: Eintritt"
+      ],
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Zusammenveranlagung",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z23_religion_b",
+        "z24_religionsaenderung_b"
+      ],
+      "belege": [
+        "Lohnsteuerbescheinigung (Kirchensteuermerkmal)",
+        "Kirchenaustritts- / Eintrittsbescheinigung"
+      ]
+    },
+    {
+      "id": "q_person_b_abweichende_anschrift",
+      "block": "Ehegatte / Lebenspartner",
+      "frage": "Wohnt Person B an einer anderen Adresse als Sie? Wenn ja: Straße, Hausnummer, Zusatz, Adressergänzung, PLZ, Wohnort, ggf. Staat.",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Zusammenveranlagung und abweichender Anschrift",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z25_strasse_b",
+        "z26_hausnummer_b",
+        "z26_hausnummerzusatz_b",
+        "z26_adressergaenzung_b",
+        "z27_plz_inland_b",
+        "z27_plz_ausland_b",
+        "z28_wohnort_b",
+        "z29_staat_b"
+      ],
+      "belege": [
+        "Meldebescheinigung"
+      ]
+    },
+    {
+      "id": "q_iban",
+      "block": "Bankverbindung",
+      "frage": "Auf welches Konto sollen Steuererstattungen überwiesen werden? Bitte IBAN (inländisch oder ausländisch), bei ausländischem Konto außerhalb des EU-/EWR-Raums auch die BIC.",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z30_iban_inland",
+        "z31_iban_ausland",
+        "z32_bic_ausland"
+      ],
+      "belege": [
+        "Kontoauszug",
+        "Bankkarte"
+      ]
+    },
+    {
+      "id": "q_kontoinhaber",
+      "block": "Bankverbindung",
+      "frage": "Wem gehört das Konto (Sie, Person B oder jemand anderes – z. B. bei Abtretung des Erstattungsanspruchs)?",
+      "antworttyp": "auswahl",
+      "auswahlwerte": [
+        "Steuerpflichtige Person / Person A",
+        "Person B",
+        "Andere Person (Name)"
+      ],
+      "pflicht": "pflicht",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z33_kontoinhaber_a",
+        "z33_kontoinhaber_b",
+        "z33_kontoinhaber_name"
+      ],
+      "belege": [
+        "Kontoauszug",
+        "Abtretungsvordruck (bei Abtretung)"
+      ]
+    },
+    {
+      "id": "q_sparzulage",
+      "block": "Arbeitnehmer-Sparzulage",
+      "frage": "Haben Sie vermögenswirksame Leistungen (z. B. Bausparvertrag, Fondssparplan) und möchten Sie dafür die Arbeitnehmer-Sparzulage beantragen? (Person A und/oder Person B)",
+      "erlaeuterung": "Ein Anspruch besteht in der Regel nur bis zu einem zu versteuernden Einkommen von 40.000 € (einzeln) bzw. 80.000 € (zusammen veranlagt). Bei Neuverträgen ab 26.05.2018 ist eine Einwilligung zur Datenübermittlung nötig.",
+      "antworttyp": "ja_nein",
+      "pflicht": "bedingt",
+      "bedingung": "Nur wenn der Antrag gestellt werden soll",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z34_kz17_sparzulage_a",
+        "z34_kz18_sparzulage_b"
+      ],
+      "belege": [
+        "Vermögensbildungsbescheinigung (wird von Anbieter / Arbeitgeber elektronisch übermittelt)",
+        "Vertragsunterlagen zu vermögenswirksamen Leistungen"
+      ]
+    },
+    {
+      "id": "q_lohnersatzleistungen_a",
+      "block": "Lohnersatzleistungen",
+      "frage": "Haben Sie 2025 Lohn-/Entgeltersatzleistungen erhalten (z. B. Arbeitslosengeld, Elterngeld, Krankengeld, Mutterschaftsgeld, Insolvenzgeld)? Welcher Betrag laut Bescheinigung – und gab es vergleichbare Leistungen aus einem EU-/EWR-Staat oder der Schweiz?",
+      "erlaeuterung": "Die Beträge werden meist elektronisch gemeldet und müssen dann nicht eingetragen werden; nötig nur, wenn Sie eine Bescheinigung erhalten haben, weil die Übermittlung nicht möglich war, oder die Daten abweichen.",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": "Nur wenn Leistungen bezogen wurden und nicht elektronisch gemeldet sind",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z35_kz120_ersatzleistungen_a",
+        "z36_kz136_vergleichbar_a"
+      ],
+      "belege": [
+        "Leistungsnachweis / Bescheinigung der Agentur für Arbeit, Krankenkasse, Elterngeldstelle o. Ä.",
+        "Bescheid des ausländischen Trägers"
+      ]
+    },
+    {
+      "id": "q_lohnersatzleistungen_b",
+      "block": "Lohnersatzleistungen",
+      "frage": "Dieselbe Frage für Person B: Lohn-/Entgeltersatzleistungen 2025 und vergleichbare Leistungen aus EU/EWR/Schweiz (Betrag laut Bescheinigung)?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": "Nur bei Zusammenveranlagung und bezogenen, nicht elektronisch gemeldeten Leistungen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z35_kz121_ersatzleistungen_b",
+        "z36_kz137_vergleichbar_b"
+      ],
+      "belege": [
+        "Leistungsnachweis / Bescheinigung des Leistungsträgers",
+        "Bescheid des ausländischen Trägers"
+      ]
+    },
+    {
+      "id": "q_besonderheiten",
+      "block": "Besonderheiten",
+      "frage": "Gibt es Besonderheiten, die das Finanzamt wissen sollte – z. B. Sachverhalte, die Sie nicht erklären konnten, eine bewusst abweichende Rechtsauffassung, oder einen Sterbefall? (Nur nach Rücksprache mit der Kanzlei beantworten.)",
+      "erlaeuterung": "Nur ausfüllen, wenn einer der Sachverhalte vorliegt; die Angaben werden gesondert geprüft und können die Bearbeitung verlängern.",
+      "antworttyp": "auswahl",
+      "auswahlwerte": [
+        "Steuererhebliche Sachverhalte konnten nicht erklärt werden",
+        "Bewusst abweichende Rechtsauffassung",
+        "Sachverhalte sollen personell vertieft geprüft werden",
+        "Mehrere der genannten Gründe"
+      ],
+      "pflicht": "bedingt",
+      "bedingung": "Nur wenn ein entsprechender Sachverhalt vorliegt",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z37_kz500_ergaenzende_angaben"
+      ],
+      "belege": [
+        "Gesonderte Anlage „Ergänzende Angaben zur Steuererklärung“",
+        "Aufstellung der Erben / Erbschein (bei Sterbefall)"
+      ]
+    }
+  ]
+}

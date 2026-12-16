@@ -1,0 +1,306 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/steueranwalt/taxcompliance/DE/EStG/2025/anlage-aus/anlage-aus-2025.schema.json",
+  "title": "Anlage AUS 2025 – Datensatz",
+  "description": "Ein Datensatz zum Ausfüllen des Vordrucks Anlage AUS im VZ 2025. Wiederholbare Gruppen sind Arrays; Feld-IDs entsprechen dem Feldkatalog. Bedingte Pflichten stehen in den Beschreibungen.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "z01_name": {
+      "description": "Z. 1, Kz –: Name",
+      "type": "string"
+    },
+    "z02_vorname": {
+      "description": "Z. 2, Kz –: Vorname",
+      "type": "string"
+    },
+    "z03_steuernummer": {
+      "description": "Z. 3, Kz –: Steuernummer – Bedingung: Falls bereits erteilt",
+      "type": "string",
+      "pattern": "^[0-9]{10,13}$"
+    },
+    "z03_lfd_nr_anlage": {
+      "description": "Z. 3, Kz –: lfd. Nr. der Anlage",
+      "type": "integer"
+    },
+    "z03_person_a": {
+      "description": "Z. 3, Kz –: Steuerpflichtige Person / Ehemann / Person A – Bedingung: Genau eines der Kästchen Person A / Person B ankreuzen – Hinweis: Auswahl der Person, für die diese Anlage AUS abgegeben wird.",
+      "type": "boolean"
+    },
+    "z03_person_b": {
+      "description": "Z. 3, Kz –: Ehefrau / Person B – Bedingung: Genau eines der Kästchen Person A / Person B ankreuzen",
+      "type": "boolean"
+    },
+    "z14_kz800_pauschalierung": {
+      "description": "Z. 14, Kz 800: In Zeile 7 nicht enthaltene Einkünfte, für die die Pauschalierung beantragt wird – Bedingung: Nur in der ersten Anlage AUS",
+      "type": "integer"
+    },
+    "z15_kz827_einkuenfte_50d_abs7": {
+      "description": "Z. 15, Kz 827: Einkünfte i. S. d. § 50d Abs. 7 EStG – Bedingung: Nur in der ersten Anlage AUS",
+      "type": "integer"
+    },
+    "z16_kz828_anrechenbare_steuer_50d_abs7": {
+      "description": "Z. 16, Kz 828: Anrechenbare ausländische Steuer nach § 50d Abs. 7 Satz 2 EStG – Bedingung: Nur in der ersten Anlage AUS",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z17_kz824_einkuenfte_50d_abs10": {
+      "description": "Z. 17, Kz 824: Inländische Einkünfte i. S. d. § 50d Abs. 10 EStG – Bedingung: Nur in der ersten Anlage AUS",
+      "type": "integer"
+    },
+    "z18_kz825_anrechenbare_steuer_50d_abs10": {
+      "description": "Z. 18, Kz 825: Anrechenbare ausländische Steuer nach § 50d Abs. 10 Satz 5 EStG – Bedingung: Nur in der ersten Anlage AUS",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z19_hb_finanzamt": {
+      "description": "Z. 19, Kz –: Finanzamt – Bedingung: Nur in der ersten Anlage AUS; bei Hinzurechnungsbetrag laut Feststellung",
+      "type": "string"
+    },
+    "z20_hb_steuernummer": {
+      "description": "Z. 20, Kz –: Steuernummer – Bedingung: Wie Z. 19 – Hinweis: Steuernummer der Feststellung (beim feststellenden Finanzamt).",
+      "type": "string"
+    },
+    "z21_hb_staat": {
+      "description": "Z. 21, Kz –: Staat – Bedingung: Wie Z. 19 – Hinweis: Staat des Sitzes/der Geschäftsleitung der Zwischengesellschaft (ELSTER-Hilfe 2025).",
+      "type": "string"
+    },
+    "z22_kz801_hinzurechnungsbetrag": {
+      "description": "Z. 22, Kz 801: Hinzurechnungsbetrag laut Feststellung des Finanzamts (zuzüglich der anzurechnenden Steuern laut Zeile 23, soweit diese den Hinzurechnungsbetrag gemindert haben) – Bedingung: Wie Z. 19",
+      "type": "integer"
+    },
+    "z23_kz802_steuern_12_abs1": {
+      "description": "Z. 23, Kz 802: Nach § 12 Abs. 1 AStG anzurechnende Steuern laut Feststellung – Bedingung: Wie Z. 19",
+      "type": "integer"
+    },
+    "z24_kz803_steuern_12_abs2": {
+      "description": "Z. 24, Kz 803: Auf Antrag nach § 12 Abs. 2 AStG anzurechnende Steuern laut Feststellung – Bedingung: Wie Z. 19",
+      "type": "integer"
+    },
+    "z25_stiftung_bezeichnung": {
+      "description": "Z. 25, Kz –: Bezeichnung – Bedingung: Einkünfte einer ausländischen Familienstiftung, die der tariflichen Einkommensteuer unterliegen (nur in der ersten Anlage AUS)",
+      "type": "string"
+    },
+    "z26_stiftung_finanzamt": {
+      "description": "Z. 26, Kz –: Finanzamt – Bedingung: Wie Z. 25",
+      "type": "string"
+    },
+    "z27_stiftung_steuernummer": {
+      "description": "Z. 27, Kz –: Steuernummer – Bedingung: Wie Z. 25",
+      "type": "string"
+    },
+    "z28_kz818_stiftung_betrag": {
+      "description": "Z. 28, Kz 818: Betrag (in den Anlagen G, KAP [Zeile 54], L, S, V enthalten) – Bedingung: Wie Z. 25",
+      "type": "integer"
+    },
+    "z29_kz819_stiftung_steuern_15_abs5": {
+      "description": "Z. 29, Kz 819: Nach § 15 Abs. 5 Satz 1 AStG anzurechnende ausländische Steuern – Bedingung: Wie Z. 25",
+      "type": "integer"
+    },
+    "z30_kz820_stiftung_steuern_15_abs11": {
+      "description": "Z. 30, Kz 820: Auf Antrag nach § 15 Abs. 11 Satz 2 AStG anzurechnende ausländische Steuern auf Zuwendungen einer ausländischen Familienstiftung – Bedingung: Wie Z. 25",
+      "type": "integer"
+    },
+    "z41_kz817_kapitalertraege_32d": {
+      "description": "Z. 41, Kz 817: Summe der ausländischen Kapitalerträge, die im Inland dem gesonderten Steuertarif nach § 32d Abs. 1 EStG unterlägen – Bedingung: Falls zutreffend",
+      "type": "integer"
+    },
+    "z42_kz815_gewinne_betriebsstaetten": {
+      "description": "Z. 42, Kz 815: In den Einkünften i. S. d. § 32b EStG laut den Zeilen 36 bis 40 enthaltene Gewinne aus gewerblichen Betriebsstätten, für die die Hinzurechnung nach § 2a Abs. 3 Satz 3 und Abs. 4 i. V. m. § 52 Abs. 2 Satz 3 und 4 EStG, § 2 Abs. 1 Satz 3 und Abs. 2 AuslInvG vorzunehmen ist – Bedingung: Falls zutreffend",
+      "type": "integer"
+    },
+    "z43_kz816_ausserordentliche_einkuenfte": {
+      "description": "Z. 43, Kz 816: außerordentliche Einkünfte i. S. d. §§ 34, 34b EStG, soweit nicht in Zeile 42 enthalten – Bedingung: Falls zutreffend",
+      "type": "integer"
+    },
+    "z44_steuerstundungsmodell_zeile": {
+      "description": "Z. 44, Kz –: Bei den in den Zeilen 36 bis 40 erklärten Einkünften handelt es sich in Zeile … um ein Steuerstundungsmodell i. S. d. § 15b EStG. – Bedingung: Falls zutreffend (Zeilennummer(n) eintragen) – Hinweis: Im Vordruck ein kleines Eingabefeld für die Zeilennummer; Datentyp aus dem Seitenbild abgeleitet, Auslassung „…“ im Wortlaut ergänzt.",
+      "type": "string"
+    },
+    "z45_staat": {
+      "description": "Z. 45, Kz –: aus dem Staat – Bedingung: Falls zutreffend",
+      "type": "string"
+    },
+    "z45_einkunftsquelle": {
+      "description": "Z. 45, Kz –: aus der Einkunftsquelle – Bedingung: Wie Staat",
+      "type": "string"
+    },
+    "z45_kz826_einkuenfte": {
+      "description": "Z. 45, Kz 826: Einkünfte (EUR) – Bedingung: Wie Staat",
+      "type": "integer"
+    },
+    "z46_negative_einkuenfte_10d_festgestellt": {
+      "description": "Z. 46, Kz –: Es wurden verbleibende negative Einkünfte nach § 10d EStG zum 31.12.2024 festgestellt. – Hinweis: Im Vordruck ohne Kz.",
+      "type": "boolean"
+    },
+    "z47_verzicht_verlustruecktrag": {
+      "description": "Z. 47, Kz –: Ich beantrage von einem Verlustrücktrag nach § 10d EStG in das Jahr 2024 abzusehen. – Hinweis: Im Vordruck ohne Kz („1 = Ja“).",
+      "type": "boolean"
+    },
+    "staaten": {
+      "type": "array",
+      "maxItems": 3,
+      "description": "Z. 4–13: je Staat / Spezial-Investmentfonds eine Spalte (max. 3 je Anlage AUS).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "z04_staat": {
+            "description": "Z. 4, Kz –: aus dem Staat / Spezial-Investmentfonds – Hinweis: Je Spalte 1. / 2. / 3. Staat / Spezial-Investmentfonds.",
+            "type": "string"
+          },
+          "z05_einkunftsquellen": {
+            "description": "Z. 5, Kz –: Einkunftsquellen – bei mehreren Einkunftsarten: Einzelangaben laut gesonderter Aufstellung – – Bedingung: Bei mehreren Einkunftsarten Einzelangaben laut gesonderter Aufstellung",
+            "type": "string"
+          },
+          "z06_enthalten_in_anlage_zeile": {
+            "description": "Z. 6, Kz –: Enthalten in Anlage(n) und Zeile(n) – Bedingung: Angabe, in welchen Anlagen/Zeilen die Einkünfte enthalten sind",
+            "type": "string"
+          },
+          "z07_kz107_einkuenfte": {
+            "description": "Z. 7, Kz 107 / 127 / 147: Einkünfte (einschließlich der gemäß § 3 Nr. 40 und § 3c Abs. 2 EStG steuerfreien Teile sowie Teilfreistellungsbeträge i. S. d. §§ 20, 21 InvStG) – Bedingung: Je Staat/Spezial-Investmentfonds – Hinweis: Kz 107 = 1. Spalte, 127 = 2. Spalte, 147 = 3. Spalte. Überschrift: „(einschließlich der Einkünfte nach § 20 Abs. 2 AStG)“.",
+            "type": "integer"
+          },
+          "z08_kz108_einkuenfte_3_nr_40": {
+            "description": "Z. 8, Kz 108 / 128 / 148: In Zeile 7 enthaltene Einkünfte, für die § 3 Nr. 40 und § 3c Abs. 2 EStG Anwendung finden – Bedingung: Falls zutreffend",
+            "type": "integer"
+          },
+          "z09_kz115_teilfreistellung": {
+            "description": "Z. 9, Kz 115 / 135 / 155: In Zeile 7 enthaltene zu berücksichtigende Teilfreistellungsbeträge i. S. d. §§ 20, 21 InvStG – Bedingung: Falls zutreffend",
+            "type": "integer"
+          },
+          "z10_kz113_abgezogene_steuer_34c_abs2": {
+            "description": "Z. 10, Kz 113 / 133 / 153: In Zeile 7 abgezogene ausländische Steuern nach § 34c Abs. 2 EStG – Bedingung: Falls zutreffend",
+            "type": "integer"
+          },
+          "z11_abgezogene_steuer_34c_abs3": {
+            "description": "Z. 11, Kz –: In Zeile 7 abgezogene ausländische Steuern nach § 34c Abs. 3 EStG – Bedingung: Falls zutreffend – Hinweis: Im Vordruck ohne Kennzahl.",
+            "type": "integer"
+          },
+          "z12_kz109_anzurechnende_steuern": {
+            "description": "Z. 12, Kz 109 / 129 / 149: für alle Einkunftsarten – Bedingung: Falls ausländische Steuern angerechnet werden sollen",
+            "type": "integer"
+          },
+          "z13_fiktive_steuern_dba": {
+            "description": "Z. 13, Kz –: In Zeile 12 enthaltene fiktive ausländische Steuern nach DBA – Bedingung: Falls fiktive Steuern nach DBA anzurechnen sind – Hinweis: Im Vordruck ohne Kennzahl.",
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "verluste_2a_inland": {
+      "type": "array",
+      "maxItems": 5,
+      "description": "Z. 31–35: Nicht nach DBA steuerfreie negative Einkünfte i. S. d. § 2a Abs. 1 EStG (max. 5 Zeilen je Anlage AUS).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "z31_35_staat": {
+            "description": "Z. 31-35, Kz –: aus dem Staat – 1 – – Bedingung: Je Zeile 1 bis 5 (Z. 31 bis 35) bei negativen Einkünften i. S. d. § 2a Abs. 1 EStG",
+            "type": "string"
+          },
+          "z31_35_2a_nr": {
+            "description": "Z. 31-35, Kz –: nach § 2a Abs. 1 Satz 1 Nr. ... EStG – 2 – – Bedingung: Je Zeile 1 bis 5 (Z. 31 bis 35) bei negativen Einkünften i. S. d. § 2a Abs. 1 EStG",
+            "type": "integer"
+          },
+          "z31_35_verluste_1985_2024": {
+            "description": "Z. 31-35, Kz –: noch nicht verrechnete Verluste 1985 bis 2024 – 3 – – Bedingung: Je Zeile 1 bis 5 (Z. 31 bis 35) bei negativen Einkünften i. S. d. § 2a Abs. 1 EStG",
+            "type": "integer"
+          },
+          "z31_35_nicht_ausgleichsfaehig_2025": {
+            "description": "Z. 31-35, Kz –: nicht ausgleichsfähige Verluste / Gewinnminderungen 2025 – 4 – – Bedingung: Je Zeile 1 bis 5 (Z. 31 bis 35) bei negativen Einkünften i. S. d. § 2a Abs. 1 EStG",
+            "type": "integer"
+          },
+          "z31_35_enthalten_in_spalte5": {
+            "description": "Z. 31-35, Kz –: enthalten in Anlage und Zeile – 5 – – Bedingung: Je Zeile 1 bis 5 (Z. 31 bis 35) bei negativen Einkünften i. S. d. § 2a Abs. 1 EStG",
+            "type": "string"
+          },
+          "z31_35_positive_einkuenfte_2025": {
+            "description": "Z. 31-35, Kz –: positive Einkünfte 2025 – 6 – – Bedingung: Je Zeile 1 bis 5 (Z. 31 bis 35) bei negativen Einkünften i. S. d. § 2a Abs. 1 EStG",
+            "type": "integer"
+          },
+          "z31_35_enthalten_in_spalte7": {
+            "description": "Z. 31-35, Kz –: enthalten in Anlage und Zeile – 7 – – Bedingung: Je Zeile 1 bis 5 (Z. 31 bis 35) bei negativen Einkünften i. S. d. § 2a Abs. 1 EStG",
+            "type": "string"
+          },
+          "z31_35_summe_spalten_3_4_6": {
+            "description": "Z. 31-35, Kz –: Summe der Spalten 3, 4 und 6 – 8 – – Bedingung: Je Zeile 1 bis 5 (Z. 31 bis 35) bei negativen Einkünften i. S. d. § 2a Abs. 1 EStG – Hinweis: Summe, vom Programm zu bilden; im Vordruck ohne Kz.",
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "progressionsvorbehalt_32b": {
+      "type": "array",
+      "maxItems": 5,
+      "description": "Z. 36–40: Einkünfte i. S. d. § 32b EStG je Staat/Einkunftsquelle/Einkunftsart (max. 5 Zeilen).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "z36_40_staat": {
+            "description": "Z. 36-40, Kz –: aus dem Staat – Bedingung: Je Zeile 1 bis 5 (Z. 36 bis 40); ohne steuerfreien Arbeitslohn laut Anlage N Zeile 21 und / oder 23 sowie ohne Einkünfte laut Zeile 45",
+            "type": "string"
+          },
+          "z36_40_einkunftsquelle": {
+            "description": "Z. 36-40, Kz –: aus der Einkunftsquelle – Bedingung: Wie Staat",
+            "type": "string"
+          },
+          "z36_40_einkunftsart": {
+            "description": "Z. 36-40, Kz –: Einkunftsart – Bedingung: Wie Staat",
+            "type": "string"
+          },
+          "z36_40_kz810_einkuenfte": {
+            "description": "Z. 36-40, Kz 810 / 811 / 812 / 813 / 814: Einkünfte (EUR) – Bedingung: Wie Staat – Hinweis: Kz je Zeile: Z. 36 = 810, Z. 37 = 811, Z. 38 = 812, Z. 39 = 813, Z. 40 = 814. Hinweis im Vordruck: Unter bestimmten Voraussetzungen erfolgt eine Mitteilung über die Höhe der in Deutschland steuerfreien Einkünfte an den anderen Staat; Einwendungen bitte als Anlage beifügen.",
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "verluste_2a_dba": {
+      "type": "array",
+      "maxItems": 5,
+      "description": "Z. 48–52: Nach DBA steuerfreie negative Einkünfte i. S. d. § 2a Abs. 1 EStG (max. 5 Zeilen).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "z48_52_staat": {
+            "description": "Z. 48-52, Kz –: aus dem Staat – 1 – – Bedingung: Je Zeile 1 bis 5 (Z. 48 bis 52) bei nach DBA steuerfreien negativen Einkünften i. S. d. § 2a Abs. 1 EStG",
+            "type": "string"
+          },
+          "z48_52_2a_nr": {
+            "description": "Z. 48-52, Kz –: nach § 2a Abs. 1 Satz 1 Nr. ... EStG – 2 – – Bedingung: Je Zeile 1 bis 5 (Z. 48 bis 52) bei nach DBA steuerfreien negativen Einkünften i. S. d. § 2a Abs. 1 EStG",
+            "type": "integer"
+          },
+          "z48_52_verluste_1985_2024": {
+            "description": "Z. 48-52, Kz –: noch nicht verrechnete Verluste 1985 bis 2024 – 3 – – Bedingung: Je Zeile 1 bis 5 (Z. 48 bis 52) bei nach DBA steuerfreien negativen Einkünften i. S. d. § 2a Abs. 1 EStG",
+            "type": "integer"
+          },
+          "z48_52_nicht_ausgleichsfaehig_2025": {
+            "description": "Z. 48-52, Kz –: nicht ausgleichsfähige Verluste / Gewinnminderungen 2025 – 4 – – Bedingung: Je Zeile 1 bis 5 (Z. 48 bis 52) bei nach DBA steuerfreien negativen Einkünften i. S. d. § 2a Abs. 1 EStG",
+            "type": "integer"
+          },
+          "z48_52_positive_einkuenfte_2025": {
+            "description": "Z. 48-52, Kz –: positive Einkünfte 2025 – 5 – – Bedingung: Je Zeile 1 bis 5 (Z. 48 bis 52) bei nach DBA steuerfreien negativen Einkünften i. S. d. § 2a Abs. 1 EStG",
+            "type": "integer"
+          },
+          "z48_52_summe_spalten_3_bis_5": {
+            "description": "Z. 48-52, Kz –: Summe der Spalten 3 bis 5 – 6 – – Bedingung: Je Zeile 1 bis 5 (Z. 48 bis 52) bei nach DBA steuerfreien negativen Einkünften i. S. d. § 2a Abs. 1 EStG – Hinweis: Summe, vom Programm zu bilden; im Vordruck ohne Kz.",
+            "type": "integer"
+          },
+          "z48_52_enthalten_in_zeile": {
+            "description": "Z. 48-52, Kz –: positive Summe laut Spalte 6 enthalten in Zeile – 7 – – Bedingung: Je Zeile 1 bis 5 (Z. 48 bis 52) bei nach DBA steuerfreien negativen Einkünften i. S. d. § 2a Abs. 1 EStG",
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "z01_name",
+    "z02_vorname",
+    "z03_lfd_nr_anlage"
+  ]
+}
