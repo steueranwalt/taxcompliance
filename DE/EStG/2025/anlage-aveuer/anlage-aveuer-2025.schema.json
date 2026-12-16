@@ -1,0 +1,495 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/steueranwalt/taxcompliance/DE/EStG/2025/anlage-aveuer/anlage-aveuer-2025.schema.json",
+  "title": "Anlage AVEÜR 2025 – Datensatz zum Ausfüllen",
+  "description": "Ein Datensatz für Anlage AVEÜR (VZ 2025). Felder und Zeilen siehe feldkatalog-anlage-aveuer-2025.json. Nicht betroffene Zeilen nicht ausfüllen (auch nicht mit 0,00). Bedingte Pflichten stehen in den Property-Beschreibungen.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "z01_name": {
+      "type": "string",
+      "description": "Z. 1, ohne Kz: Name des Steuerpflichtigen bzw. der Gesellschaft/Gemeinschaft/Körperschaft"
+    },
+    "z02_steuernummer": {
+      "type": "string",
+      "pattern": "^[0-9]{10,13}$",
+      "description": "Z. 2, ohne Kz: (Betriebs-)Steuernummer"
+    },
+    "z03_wirtschafts_idnr": {
+      "type": "string",
+      "description": "Z. 3, ohne Kz: Wirtschafts-Identifikationsnummer [bedingt: Nur wenn vergeben]"
+    },
+    "z04_kz100_grund_boden_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 4, Kz 100: Summe Anschaffungs-/Herstellungskosten/Einlagewerte"
+    },
+    "z05_kz101_grund_boden_bwb": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 5, Kz 101: Summe Buchwerte zu Beginn des Gewinnermittlungszeitraums"
+    },
+    "z06_kz102_grund_boden_zug": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 6, Kz 102: Summe Zugänge"
+    },
+    "z07_kz105_grund_boden_abg": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 7, Kz 105: Summe Abgänge (zu erfassen in Zeile 38 der Anlage EÜR)"
+    },
+    "z08_kz106_grund_boden_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 8, Kz 106: Summe Buchwerte am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z09_kz110_gebaeude_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 9, Kz 110: Summe Anschaffungs-/Herstellungskosten/Einlagewerte"
+    },
+    "z10_kz111_gebaeude_bwb": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 10, Kz 111: Summe Buchwerte zu Beginn des Gewinnermittlungszeitraums"
+    },
+    "z11_kz112_gebaeude_zug": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 11, Kz 112: Summe Zugänge"
+    },
+    "z12_kz113_gebaeude_sond": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 12, Kz 113: Summe Sonderabschreibungen nach § 7b EStG (zu erfassen in Zeile 34 der Anlage EÜR)"
+    },
+    "z13_kz114_gebaeude_afa": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 13, Kz 114: Summe AfA"
+    },
+    "z14_kz115_gebaeude_abg": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 14, Kz 115: Summe Abgänge (zu erfassen in Zeile 38 der Anlage EÜR)"
+    },
+    "z15_kz116_gebaeude_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 15, Kz 116: Summe Buchwerte am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z16_kz120_andere_grundstuecksgl_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 16, Kz 120: Summe Anschaffungs-/Herstellungskosten/Einlagewerte"
+    },
+    "z17_kz121_andere_grundstuecksgl_bwb": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 17, Kz 121: Summe Buchwerte zu Beginn des Gewinnermittlungszeitraums"
+    },
+    "z18_kz122_andere_grundstuecksgl_zug": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 18, Kz 122: Summe Zugänge"
+    },
+    "z19_kz124_andere_grundstuecksgl_afa": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 19, Kz 124: Summe AfA"
+    },
+    "z20_kz125_andere_grundstuecksgl_abg": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 20, Kz 125: Summe Abgänge (zu erfassen in Zeile 38 der Anlage EÜR)"
+    },
+    "z21_kz126_andere_grundstuecksgl_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 21, Kz 126: Summe Buchwerte am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z22_kz190_summe_afa_grundstuecke": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 22, Kz 190: Summe AfA aller Grundstücke/grundstücksgleichen Rechte (Summe der Zeilen 13 und 19; Übertrag in Zeile 31 der Anlage EÜR) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z23_kz200_az_grund_boden_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 23, Kz 200: Summe Anschaffungs-/Herstellungskosten/Einlagewerte"
+    },
+    "z24_kz201_az_grund_boden_bwb": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 24, Kz 201: Summe Buchwerte zu Beginn des Gewinnermittlungszeitraums"
+    },
+    "z25_kz202_az_grund_boden_zug": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 25, Kz 202: Summe Zugänge"
+    },
+    "z26_kz205_az_grund_boden_abg": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 26, Kz 205: Summe Abgänge (zu erfassen in Zeile 38 der Anlage EÜR)"
+    },
+    "z27_kz206_az_grund_boden_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 27, Kz 206: Summe Buchwerte am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z28_kz210_az_gebaeudeteil_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 28, Kz 210: Summe Anschaffungs-/Herstellungskosten/Einlagewerte"
+    },
+    "z29_kz211_az_gebaeudeteil_bwb": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 29, Kz 211: Summe Buchwerte zu Beginn des Gewinnermittlungszeitraums"
+    },
+    "z30_kz212_az_gebaeudeteil_zug": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 30, Kz 212: Summe Zugänge"
+    },
+    "z31_kz214_az_gebaeudeteil_afa": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 31, Kz 214: Summe AfA (zu erfassen in Zeile 65 der Anlage EÜR)"
+    },
+    "z32_kz215_az_gebaeudeteil_abg": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 32, Kz 215: Summe Abgänge (zu erfassen in Zeile 38 der Anlage EÜR)"
+    },
+    "z33_kz216_az_gebaeudeteil_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 33, Kz 216: Summe Buchwerte am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z34_kz320_immateriell_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 34, Kz 320: Summe Anschaffungs-/Herstellungskosten/Einlagewerte"
+    },
+    "z35_kz321_immateriell_bwb": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 35, Kz 321: Summe Buchwerte zu Beginn des Gewinnermittlungszeitraums"
+    },
+    "z36_kz322_immateriell_zug": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 36, Kz 322: Summe Zugänge"
+    },
+    "z37_kz324_immateriell_afa": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 37, Kz 324: Summe AfA (Übertrag in Zeile 32 der Anlage EÜR)"
+    },
+    "z38_kz325_immateriell_abg": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 38, Kz 325: Summe Abgänge (zu erfassen in Zeile 38 der Anlage EÜR)"
+    },
+    "z39_kz326_immateriell_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 39, Kz 326: Summe Buchwerte am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z40_kz400_kfz_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 40, Kz 400: Summe Anschaffungs-/Herstellungskosten/Einlagewerte"
+    },
+    "z41_kz401_kfz_bwb": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 41, Kz 401: Summe Buchwerte zu Beginn des Gewinnermittlungszeitraums"
+    },
+    "z42_kz402_kfz_zug": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 42, Kz 402: Summe Zugänge"
+    },
+    "z43_kz403_kfz_sond": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 43, Kz 403: Summe Sonderabschreibungen nach § 7g Abs. 5 und 6 EStG"
+    },
+    "z44_kz404_kfz_afa": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 44, Kz 404: Summe AfA"
+    },
+    "z45_kz405_kfz_abg": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 45, Kz 405: Summe Abgänge (zu erfassen in Zeile 38 der Anlage EÜR)"
+    },
+    "z46_kz406_kfz_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 46, Kz 406: Summe Buchwerte am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z47_kz407_elektro_hybrid_vorhanden": {
+      "type": "string",
+      "enum": [
+        "1",
+        "2"
+      ],
+      "description": "Z. 47, Kz 407: Es ist mindestens ein Elektro- oder extern aufladbares Hybridelektrofahrzeug vorhanden. [bedingt: Nur wenn Kfz im Anlagevermögen vorhanden]"
+    },
+    "z48_kz410_bueroausstattung_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 48, Kz 410: Summe Anschaffungs-/Herstellungskosten/Einlagewerte"
+    },
+    "z49_kz411_bueroausstattung_bwb": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 49, Kz 411: Summe Buchwerte zu Beginn des Gewinnermittlungszeitraums"
+    },
+    "z50_kz412_bueroausstattung_zug": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 50, Kz 412: Summe Zugänge"
+    },
+    "z51_kz413_bueroausstattung_sond": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 51, Kz 413: Summe Sonderabschreibungen nach § 7g Abs. 5 und 6 EStG"
+    },
+    "z52_kz414_bueroausstattung_afa": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 52, Kz 414: Summe AfA"
+    },
+    "z53_kz415_bueroausstattung_abg": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 53, Kz 415: Summe Abgänge (zu erfassen in Zeile 38 der Anlage EÜR)"
+    },
+    "z54_kz416_bueroausstattung_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 54, Kz 416: Summe Buchwerte am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z55_kz420_andere_bewegliche_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 55, Kz 420: Summe Anschaffungs-/Herstellungskosten/Einlagewerte"
+    },
+    "z56_kz421_andere_bewegliche_bwb": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 56, Kz 421: Summe Buchwerte zu Beginn des Gewinnermittlungszeitraums"
+    },
+    "z57_kz422_andere_bewegliche_zug": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 57, Kz 422: Summe Zugänge"
+    },
+    "z58_kz423_andere_bewegliche_sond": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 58, Kz 423: Summe Sonderabschreibungen nach § 7g Abs. 5 und 6 EStG"
+    },
+    "z59_kz424_andere_bewegliche_afa": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 59, Kz 424: Summe AfA"
+    },
+    "z60_kz425_andere_bewegliche_abg": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 60, Kz 425: Summe Abgänge (zu erfassen in Zeile 38 der Anlage EÜR)"
+    },
+    "z61_kz426_andere_bewegliche_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 61, Kz 426: Summe Buchwerte am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z62_kz480_summe_sonderabschreibungen_bewegliche": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 62, Kz 480: Summe Sonderabschreibungen nach § 7g Abs. 5 und 6 EStG aller beweglichen Wirtschaftsgüter (Summe der Zeilen 43, 51 und 58; zu erfassen in Zeile 34 der Anlage EÜR) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z63_kz490_summe_afa_bewegliche": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 63, Kz 490: Summe AfA aller beweglichen Wirtschaftsgüter (Summe der Zeilen 44, 52 und 59; Übertrag in Zeile 33 der Anlage EÜR) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z64_kz432_sp2025_bildung": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 64, Kz 432: Bildung"
+    },
+    "z65_kz434_sp2025_aufloesung": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 65, Kz 434: Auflösungsbetrag"
+    },
+    "z66_kz436_sp2025_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 66, Kz 436: Buchwert am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z67_kz440_sp2024_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 67, Kz 440: Anschaffungs-/Herstellungskosten/Einlagewert"
+    },
+    "z68_kz441_sp2024_bwb": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 68, Kz 441: Buchwert zu Beginn des Gewinnermittlungszeitraums"
+    },
+    "z69_kz444_sp2024_aufloesung": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 69, Kz 444: Auflösungsbetrag"
+    },
+    "z70_kz446_sp2024_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 70, Kz 446: Buchwert am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z71_kz450_sp2023_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 71, Kz 450: Anschaffungs-/Herstellungskosten/Einlagewert"
+    },
+    "z72_kz451_sp2023_bwb": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 72, Kz 451: Buchwert zu Beginn des Gewinnermittlungszeitraums"
+    },
+    "z73_kz454_sp2023_aufloesung": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 73, Kz 454: Auflösungsbetrag"
+    },
+    "z74_kz456_sp2023_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 74, Kz 456: Buchwert am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z75_kz460_sp2022_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 75, Kz 460: Anschaffungs-/Herstellungskosten/Einlagewert"
+    },
+    "z76_kz461_sp2022_bwb": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 76, Kz 461: Buchwert zu Beginn des Gewinnermittlungszeitraums"
+    },
+    "z77_kz464_sp2022_aufloesung": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 77, Kz 464: Auflösungsbetrag"
+    },
+    "z78_kz466_sp2022_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 78, Kz 466: Buchwert am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z79_kz470_sp2021_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 79, Kz 470: Anschaffungs-/Herstellungskosten/Einlagewert"
+    },
+    "z80_kz471_sp2021_bwb": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 80, Kz 471: Buchwert zu Beginn des Gewinnermittlungszeitraums"
+    },
+    "z81_kz474_sp2021_aufloesung": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 81, Kz 474: Auflösungsbetrag"
+    },
+    "z82_kz499_summe_aufloesungsbetraege": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 82, Kz 499: Summe Auflösungsbeträge (Summe der Zeilen 65, 69, 73, 77, 81; Übertrag in Zeile 37 der Anlage EÜR) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z83_kz500_fin_tev_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 83, Kz 500: Summe Anschaffungs-/Herstellungskosten/Einlagewerte"
+    },
+    "z84_kz501_fin_tev_bwb": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 84, Kz 501: Summe Buchwerte zu Beginn des Gewinnermittlungszeitraums"
+    },
+    "z85_kz502_fin_tev_zug": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 85, Kz 502: Summe Zugänge"
+    },
+    "z86_kz505_fin_tev_abg": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 86, Kz 505: Summe Abgänge (zu erfassen in Zeile 38 der Anlage EÜR)"
+    },
+    "z87_kz506_fin_tev_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 87, Kz 506: Summe Buchwerte am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z88_kz510_fin_andere_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 88, Kz 510: Summe Anschaffungs-/Herstellungskosten/Einlagewerte"
+    },
+    "z89_kz511_fin_andere_bwb": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 89, Kz 511: Summe Buchwerte zu Beginn des Gewinnermittlungszeitraums"
+    },
+    "z90_kz512_fin_andere_zug": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 90, Kz 512: Summe Zugänge"
+    },
+    "z91_kz515_fin_andere_abg": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 91, Kz 515: Summe Abgänge (zu erfassen in Zeile 38 der Anlage EÜR)"
+    },
+    "z92_kz516_fin_andere_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 92, Kz 516: Summe Buchwerte am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z93_kz600_uv_ahk": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 93, Kz 600: Summe Anschaffungs-/Herstellungskosten/Einlagewerte"
+    },
+    "z94_kz602_uv_zug": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 94, Kz 602: Summe Zugänge"
+    },
+    "z95_kz605_uv_abg": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 95, Kz 605: Summe Abgänge (zu erfassen in Zeile 27 der Anlage EÜR)"
+    },
+    "z96_kz606_uv_ende": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 96, Kz 606: Summe Buchwerte am Ende des Gewinnermittlungszeitraums [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    }
+  },
+  "required": [
+    "z01_name",
+    "z02_steuernummer"
+  ]
+}

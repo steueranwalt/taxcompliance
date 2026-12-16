@@ -1,0 +1,1053 @@
+{
+  "schema_version": "1.0",
+  "vz": 2025,
+  "formular_id": "anlage-euer",
+  "feldkatalog": "feldkatalog-anlage-euer-2025.json",
+  "stand": "2026-12-16",
+  "fragen": [
+    {
+      "id": "q_name",
+      "block": "Stammdaten des Betriebs",
+      "frage": "Wie lautet der vollständige Name (bei Gesellschaften/Körperschaften die Bezeichnung) und ggf. der Vorname des Betriebsinhabers?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z01_name",
+        "z02_vorname"
+      ],
+      "belege": [
+        "Gewerbeanmeldung",
+        "Steuerbescheid",
+        "Handelsregisterauszug (bei Gesellschaften)"
+      ]
+    },
+    {
+      "id": "q_steuernummer",
+      "block": "Stammdaten des Betriebs",
+      "frage": "Unter welcher (Betriebs-)Steuernummer und – falls vorhanden – Wirtschafts-Identifikationsnummer wird der Betrieb geführt?",
+      "erlaeuterung": "Die Wirtschafts-Identifikationsnummer ist nur anzugeben, wenn sie bereits vergeben wurde.",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z03_steuernummer",
+        "z05_kz101_wirtschafts_idnr"
+      ],
+      "belege": [
+        "Steuerbescheid",
+        "Schreiben des Finanzamts zur Steuernummer",
+        "Mitteilung des BZSt zur Wirtschafts-IdNr."
+      ]
+    },
+    {
+      "id": "q_art_rechtsform",
+      "block": "Stammdaten des Betriebs",
+      "frage": "Was ist der Schwerpunkt Ihrer betrieblichen Tätigkeit und in welcher Rechtsform führen Sie den Betrieb (z. B. Einzelgewerbetreibender, Freiberufler)?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z06_kz100_art_des_betriebs",
+        "z07_rechtsform"
+      ],
+      "belege": [
+        "Gewerbeanmeldung",
+        "Fragebogen zur steuerlichen Erfassung"
+      ]
+    },
+    {
+      "id": "q_einkunftsart",
+      "block": "Stammdaten des Betriebs",
+      "frage": "Handelt es sich um Land- und Forstwirtschaft, einen Gewerbebetrieb oder eine selbständige Tätigkeit (freier Beruf)?",
+      "antworttyp": "auswahl",
+      "auswahlwerte": [
+        "Land- und Forstwirtschaft",
+        "Gewerbebetrieb",
+        "Selbständige Arbeit"
+      ],
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z08_kz103_einkunftsart"
+      ],
+      "belege": [
+        "Fragebogen zur steuerlichen Erfassung",
+        "Steuerbescheid Vorjahr"
+      ],
+      "ableitung": "Land- und Forstwirtschaft = 1, Gewerbebetrieb = 2, Selbständige Arbeit = 3"
+    },
+    {
+      "id": "q_betriebsinhaber",
+      "block": "Stammdaten des Betriebs",
+      "frage": "Wem gehört der Betrieb (Sie allein, Ihr Ehegatte/Lebenspartner oder beide)?",
+      "erlaeuterung": "Grundsätzlich Wert 1; ein anderer Wert kommt nur bei zusammenveranlagten Ehegatten/Lebenspartnern in Betracht.",
+      "antworttyp": "auswahl",
+      "auswahlwerte": [
+        "Steuerpflichtige Person/Person A bzw. Gesellschaft/Körperschaft",
+        "Ehegatte/Lebenspartner/Person B",
+        "Beide Ehegatten/Lebenspartner"
+      ],
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z09_kz104_betriebsinhaber"
+      ],
+      "belege": [
+        "Gewerbeanmeldung",
+        "Fragebogen zur steuerlichen Erfassung"
+      ]
+    },
+    {
+      "id": "q_wirtschaftsjahr",
+      "block": "Stammdaten des Betriebs",
+      "frage": "Weicht Ihr Wirtschaftsjahr vom Kalenderjahr ab? Wenn ja: Beginn und Ende.",
+      "antworttyp": "datum",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei abweichendem Wirtschaftsjahr; bei Land- und Forstwirtschaft immer",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z04_kz131_abweichender_beginn",
+        "z04_kz132_abweichendes_ende"
+      ],
+      "belege": [
+        "Fragebogen zur steuerlichen Erfassung",
+        "Gesellschaftsvertrag"
+      ]
+    },
+    {
+      "id": "q_betrieb_beendet",
+      "block": "Stammdaten des Betriebs",
+      "frage": "Wurde der Betrieb 2025 beendet (verkauft, aufgegeben oder unentgeltlich übertragen)?",
+      "antworttyp": "auswahl",
+      "auswahlwerte": [
+        "Veräußert oder Aufgabe",
+        "Unentgeltliche Übertragung"
+      ],
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Betriebsbeendigung",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z10_kz111_betrieb_beendet"
+      ],
+      "belege": [
+        "Kaufvertrag",
+        "Aufgabeerklärung",
+        "Schenkungs-/Übertragungsvertrag"
+      ]
+    },
+    {
+      "id": "q_grundstuecke",
+      "block": "Stammdaten des Betriebs",
+      "frage": "Wurden 2025 Grundstücke oder grundstücksgleiche Rechte aus dem Betrieb entnommen oder verkauft?",
+      "antworttyp": "ja_nein",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z11_kz120_grundstuecke_entnommen_veraeussert"
+      ],
+      "belege": [
+        "Notarvertrag",
+        "Entnahmeerklärung"
+      ],
+      "ableitung": "Ja = 1, Nein = 2"
+    },
+    {
+      "id": "q_kleinunternehmer",
+      "block": "Betriebseinnahmen",
+      "frage": "Sind Sie Kleinunternehmer im Sinne des Umsatzsteuergesetzes (keine Umsatzsteuer ausgewiesen)? Wenn ja: Wie hoch waren die vereinnahmten Betriebseinnahmen 2025 insgesamt, und welcher Teil davon ist nicht steuerbar?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur Kleinunternehmer (§ 19 UStG)",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z12_kz111_kleinunternehmer",
+        "z13_kz119_davon_nicht_steuerbar"
+      ],
+      "belege": [
+        "Kontoauszüge",
+        "Kassenbuch",
+        "Ausgangsrechnungen",
+        "Einnahmenaufstellung"
+      ],
+      "ableitung": "Summe der tatsächlich zugeflossenen Einnahmen ohne Anlagenverkäufe, Entnahmen und Umsatzsteuererstattungen"
+    },
+    {
+      "id": "q_luf_ust",
+      "block": "Betriebseinnahmen",
+      "frage": "Wenden Sie als Land- oder Forstwirt die Durchschnittssatzbesteuerung (§ 24 UStG) an? Wenn ja: Wie hoch sind die Einnahmen brutto?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur Land- und Forstwirte",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z14_kz104_luf_durchschnittssatz"
+      ],
+      "belege": [
+        "Kontoauszüge",
+        "Verkaufsbelege",
+        "Abrechnungen Abnehmer"
+      ]
+    },
+    {
+      "id": "q_einnahmen_ust_pflichtig",
+      "block": "Betriebseinnahmen",
+      "frage": "Wie hoch waren die Einnahmen 2025, auf die Sie Umsatzsteuer berechnet haben (netto, ohne Umsatzsteuer)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur Regelbesteuerer",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z15_kz112_ust_pflichtige_einnahmen"
+      ],
+      "belege": [
+        "Ausgangsrechnungen",
+        "Kontoauszüge",
+        "Umsatzsteuer-Voranmeldungen/-Jahreserklärung"
+      ],
+      "ableitung": "Summe der zugeflossenen Nettoeinnahmen zum Regelsteuersatz/ermäßigten Steuersatz"
+    },
+    {
+      "id": "q_einnahmen_steuerfrei",
+      "block": "Betriebseinnahmen",
+      "frage": "Wie hoch waren Einnahmen ohne Umsatzsteuer (steuerfreie Umsätze, nicht steuerbare Einnahmen wie Zuschüsse oder Entschädigungen, Umsätze mit Umsatzsteuerschuld beim Kunden nach § 13b UStG)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur wenn solche Einnahmen vorliegen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z16_kz103_ust_freie_einnahmen"
+      ],
+      "belege": [
+        "Ausgangsrechnungen",
+        "Zuschussbescheide",
+        "Kontoauszüge"
+      ]
+    },
+    {
+      "id": "q_vereinnahmte_ust",
+      "block": "Betriebseinnahmen",
+      "frage": "Wie viel Umsatzsteuer haben Sie 2025 von Ihren Kunden vereinnahmt (inklusive Umsatzsteuer auf Eigenverbrauch/Entnahmen)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur Regelbesteuerer",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z17_kz140_vereinnahmte_ust"
+      ],
+      "belege": [
+        "Ausgangsrechnungen",
+        "Umsatzsteuer-Voranmeldungen"
+      ]
+    },
+    {
+      "id": "q_ust_erstattung",
+      "block": "Betriebseinnahmen",
+      "frage": "Wie viel Umsatzsteuer hat das Finanzamt Ihnen 2025 erstattet oder mit anderen Steuern verrechnet?",
+      "erlaeuterung": "Zahlungen kurz nach Jahresende/-beginn können abweichend zuzuordnen sein (10-Tage-Regel).",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur wenn Erstattungen/Verrechnungen erfolgt sind",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z18_kz141_erstattete_ust"
+      ],
+      "belege": [
+        "Kontoauszüge",
+        "Mitteilungen des Finanzamts",
+        "Steuerkonto"
+      ]
+    },
+    {
+      "id": "q_anlagenverkauf",
+      "block": "Betriebseinnahmen",
+      "frage": "Haben Sie 2025 Gegenstände des Anlagevermögens verkauft oder privat entnommen (z. B. Maschinen, Fahrzeug)? Zu welchem Preis (ohne Umsatzsteuer)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Verkauf/Entnahme",
+      "wiederholbar_je": "Wirtschaftsgut",
+      "speist_felder": [
+        "z19_kz102_veraeusserung_anlagevermoegen"
+      ],
+      "belege": [
+        "Kaufvertrag/Rechnung",
+        "Anlageverzeichnis"
+      ],
+      "ableitung": "Summe der Verkaufserlöse netto bzw. Teilwerte bei Entnahme"
+    },
+    {
+      "id": "q_private_kfz",
+      "block": "Betriebseinnahmen",
+      "frage": "Nutzen Sie ein Betriebsfahrzeug auch privat? Wenn ja: Fahrtenbuch oder 1-%-Regelung, Bruttolistenpreis und Anzahl der Monate.",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei privater Nutzung eines Betriebs-Kfz",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z20_kz106_private_kfz_nutzung"
+      ],
+      "belege": [
+        "Fahrtenbuch",
+        "Zulassungsbescheinigung",
+        "Kaufvertrag (Bruttolistenpreis)"
+      ],
+      "ableitung": "1-%-Regelung: Bruttolistenpreis × Monate × 1 %, ggf. Kostendeckelung; sonst Fahrtenbuch-Anteil an den Gesamtkosten"
+    },
+    {
+      "id": "q_sachentnahmen",
+      "block": "Betriebseinnahmen",
+      "frage": "Haben Sie Waren oder Leistungen des Betriebs privat verbraucht oder betriebliche Geräte/Mitarbeiter privat genutzt?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Sach-, Nutzungs- oder Leistungsentnahmen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z21_kz108_sonstige_entnahmen"
+      ],
+      "belege": [
+        "Warenentnahmeaufstellung",
+        "Aufzeichnungen zu Eigenverbrauch"
+      ]
+    },
+    {
+      "id": "q_pauschale",
+      "block": "Betriebsausgaben – Pauschalen und Warenbezug",
+      "frage": "Machen Sie eine Betriebsausgabenpauschale geltend (z. B. 30 %/25 % bei schriftstellerischer, wissenschaftlicher oder künstlerischer Tätigkeit, Kindertagespflege)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bestimmte Berufsgruppen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z24_kz195_pauschale_berufsgruppen"
+      ],
+      "belege": [
+        "Einnahmenaufstellung",
+        "BMF-Schreiben zur Pauschale",
+        "Betreuungsverträge (Kindertagespflege)"
+      ],
+      "ableitung": "Pauschale nach Vorgabe (Prozentsatz der Einnahmen mit Höchstbetrag bzw. Betrag je Kind/Monat)"
+    },
+    {
+      "id": "q_luf_pauschalen",
+      "block": "Betriebsausgaben – Pauschalen und Warenbezug",
+      "frage": "Haben Sie einen Weinbaubetrieb (Richtbeträge) oder einen Forstbetrieb (Betriebsausgabenpauschale)?",
+      "erlaeuterung": "Die Beträge werden aus der Anlage LuF übernommen.",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur Weinbau-/Forstbetriebe",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z25_weinbau_richtbetraege",
+        "z26_forst_pauschale"
+      ],
+      "belege": [
+        "Anlage LuF",
+        "Flächenaufstellung/Holzeinschlag"
+      ]
+    },
+    {
+      "id": "q_waren",
+      "block": "Betriebsausgaben – Pauschalen und Warenbezug",
+      "frage": "Wie viel haben Sie 2025 für Waren, Rohstoffe und Hilfsstoffe (inklusive Nebenkosten) bezahlt?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z27_kz100_waren_rohstoffe"
+      ],
+      "belege": [
+        "Eingangsrechnungen",
+        "Kontoauszüge",
+        "Kassenbelege"
+      ],
+      "ableitung": "Summe der abgeflossenen Zahlungen netto (Kleinunternehmer: brutto)"
+    },
+    {
+      "id": "q_fremdleistungen",
+      "block": "Betriebsausgaben – Pauschalen und Warenbezug",
+      "frage": "Wie viel haben Sie für Leistungen Dritter (Subunternehmer, freie Mitarbeiter, Provisionen) bezahlt?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z29_kz110_fremdleistungen"
+      ],
+      "belege": [
+        "Eingangsrechnungen",
+        "Honorarabrechnungen"
+      ]
+    },
+    {
+      "id": "q_personal",
+      "block": "Betriebsausgaben – Pauschalen und Warenbezug",
+      "frage": "Wie hoch waren die Ausgaben für Ihre Arbeitnehmer (Bruttolöhne, Lohnsteuer, Sozialversicherungsbeiträge)?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z30_kz120_personal"
+      ],
+      "belege": [
+        "Lohnjournal",
+        "Lohnsteuer-Anmeldungen",
+        "Beitragsnachweise"
+      ]
+    },
+    {
+      "id": "q_afa_aus_aveuer",
+      "block": "Betriebsausgaben – Abschreibungen und Anlagevermögen",
+      "frage": "Gibt es Anlagevermögen (Gebäude, Fahrzeuge, Maschinen, Büroausstattung, immaterielle Werte), für das Abschreibung/Sonderabschreibung anfällt oder das 2025 ausgeschieden ist?",
+      "antworttyp": "dokument",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Anlagevermögen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z31_kz136_afa_grundstuecke",
+        "z32_kz131_afa_immaterielle",
+        "z33_kz130_afa_bewegliche",
+        "z34_kz134_sonderabschreibungen",
+        "z37_kz137_aufloesung_sammelposten",
+        "z38_kz135_restbuchwerte_abgaenge"
+      ],
+      "belege": [
+        "Anlageverzeichnis (siehe Erhebungsliste Anlage AVEÜR)",
+        "AfA-Liste Vorjahr",
+        "Anschaffungsrechnungen"
+      ],
+      "ableitung": "Beträge werden aus der Anlage AVEÜR übernommen (Zeilen 22, 37, 63, 62+12, 82 sowie Abgänge)"
+    },
+    {
+      "id": "q_herabsetzung_7g",
+      "block": "Betriebsausgaben – Abschreibungen und Anlagevermögen",
+      "frage": "Wurden 2025 Investitionsabzugsbeträge nach § 7g in Anspruch genommen/aufgelöst, sodass Anschaffungskosten herabgesetzt werden?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Investitionsabzugsbetrag § 7g",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z35_kz138_herabsetzungsbetraege_7g"
+      ],
+      "belege": [
+        "Aufstellung zu § 7g (Erläuterungsblatt)",
+        "Anschaffungsrechnung"
+      ]
+    },
+    {
+      "id": "q_gwg",
+      "block": "Betriebsausgaben – Abschreibungen und Anlagevermögen",
+      "frage": "Wie hoch sind die Anschaffungskosten geringwertiger Wirtschaftsgüter, die Sie 2025 sofort als Aufwand erfasst haben (netto bis 800 EUR je Gegenstand)?",
+      "erlaeuterung": "Sammelposten-Fälle gehören in die Anlage AVEÜR.",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z36_kz132_gwg"
+      ],
+      "belege": [
+        "Rechnungen",
+        "GWG-Aufstellung"
+      ]
+    },
+    {
+      "id": "q_miete",
+      "block": "Betriebsausgaben – Raumkosten",
+      "frage": "Wie viel Miete/Pacht haben Sie 2025 für Geschäftsräume und betrieblich genutzte Grundstücke gezahlt?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z39_kz150_miete_pacht_geschaeftsraeume"
+      ],
+      "belege": [
+        "Mietvertrag",
+        "Kontoauszüge"
+      ]
+    },
+    {
+      "id": "q_doppelte_hh",
+      "block": "Betriebsausgaben – Raumkosten",
+      "frage": "Haben Sie Aufwendungen für eine doppelte Haushaltsführung (z. B. Zweitwohnung am Betriebsort)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei doppelter Haushaltsführung",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z40_kz152_doppelte_haushaltsfuehrung"
+      ],
+      "belege": [
+        "Mietvertrag Zweitwohnung",
+        "Zahlungsnachweise"
+      ]
+    },
+    {
+      "id": "q_grundstueck_sonst",
+      "block": "Betriebsausgaben – Raumkosten",
+      "frage": "Welche sonstigen Kosten hatten Sie für betrieblich genutzte Grundstücke (Nebenkosten, Strom, Reinigung, Instandhaltung; ohne Schuldzinsen und Abschreibung)? Wie viel davon war Instandhaltung?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z41_kz151_sonstige_grundstuecksaufwendungen",
+        "z42_kz153_davon_erhaltungsaufwendungen"
+      ],
+      "belege": [
+        "Nebenkostenabrechnung",
+        "Handwerkerrechnungen"
+      ]
+    },
+    {
+      "id": "q_telefon",
+      "block": "Betriebsausgaben – laufende Kosten",
+      "frage": "Wie hoch waren die betrieblichen Telefon-/Internetkosten?",
+      "erlaeuterung": "Bei gemischter Nutzung nur der betriebliche Anteil.",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z43_kz280_telekommunikation"
+      ],
+      "belege": [
+        "Telefon-/Internetrechnungen",
+        "Aufstellung betrieblicher Anteil"
+      ]
+    },
+    {
+      "id": "q_reisen",
+      "block": "Betriebsausgaben – laufende Kosten",
+      "frage": "Welche Übernachtungs- und Reisenebenkosten hatten Sie bei Geschäftsreisen?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z44_kz221_uebernachtung_reisenebenkosten"
+      ],
+      "belege": [
+        "Hotelrechnungen",
+        "Reisekostenaufstellung"
+      ]
+    },
+    {
+      "id": "q_fortbildung",
+      "block": "Betriebsausgaben – laufende Kosten",
+      "frage": "Welche Fortbildungskosten (ohne Reisekosten) hatten Sie?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z45_kz281_fortbildung"
+      ],
+      "belege": [
+        "Seminarrechnungen",
+        "Teilnahmebescheinigungen"
+      ]
+    },
+    {
+      "id": "q_beratung",
+      "block": "Betriebsausgaben – laufende Kosten",
+      "frage": "Wie hoch waren die Kosten für Rechts-, Steuerberatung und Buchführung?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z46_kz194_rechts_steuerberatung"
+      ],
+      "belege": [
+        "Rechnungen Steuerberater/Rechtsanwalt"
+      ]
+    },
+    {
+      "id": "q_miete_bewegliche",
+      "block": "Betriebsausgaben – laufende Kosten",
+      "frage": "Zahlen Sie Miete/Leasing für bewegliche Wirtschaftsgüter (ohne Kfz)?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z47_kz222_miete_leasing_bewegliche"
+      ],
+      "belege": [
+        "Miet-/Leasingverträge",
+        "Kontoauszüge"
+      ]
+    },
+    {
+      "id": "q_reparaturen",
+      "block": "Betriebsausgaben – laufende Kosten",
+      "frage": "Wie hoch waren Reparatur-, Wartungs- und Instandhaltungskosten (ohne Gebäude und Kfz)?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z48_kz225_erhaltungsaufwendungen"
+      ],
+      "belege": [
+        "Reparaturrechnungen"
+      ]
+    },
+    {
+      "id": "q_beitraege_vers",
+      "block": "Betriebsausgaben – laufende Kosten",
+      "frage": "Wie hoch waren betriebliche Beiträge, Gebühren, Abgaben und Versicherungen (ohne Gebäude und Kfz)?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z49_kz223_beitraege_versicherungen"
+      ],
+      "belege": [
+        "Versicherungspolicen/-beiträge",
+        "Beitragsbescheide (z. B. Kammer)"
+      ]
+    },
+    {
+      "id": "q_edv",
+      "block": "Betriebsausgaben – laufende Kosten",
+      "frage": "Wie hoch waren die laufenden EDV-Kosten (Software-Abos, Wartung, Beratung)?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z50_kz228_edv_kosten"
+      ],
+      "belege": [
+        "Rechnungen",
+        "Lizenzabrechnungen"
+      ]
+    },
+    {
+      "id": "q_arbeitsmittel",
+      "block": "Betriebsausgaben – laufende Kosten",
+      "frage": "Wie hoch waren Ausgaben für Arbeitsmittel (Bürobedarf, Porto, Fachliteratur)?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z51_kz229_arbeitsmittel"
+      ],
+      "belege": [
+        "Kassenbelege",
+        "Rechnungen"
+      ]
+    },
+    {
+      "id": "q_entsorgung_transport",
+      "block": "Betriebsausgaben – laufende Kosten",
+      "frage": "Wie hoch waren die Kosten für Abfallbeseitigung/Entsorgung und für Verpackung/Transport?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z52_kz226_abfall_entsorgung",
+        "z53_kz227_verpackung_transport"
+      ],
+      "belege": [
+        "Rechnungen Entsorger/Spedition"
+      ]
+    },
+    {
+      "id": "q_werbung",
+      "block": "Betriebsausgaben – laufende Kosten",
+      "frage": "Wie hoch waren die Werbekosten?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z54_kz224_werbekosten"
+      ],
+      "belege": [
+        "Rechnungen Werbung",
+        "Anzeigenbelege"
+      ]
+    },
+    {
+      "id": "q_schuldzinsen",
+      "block": "Betriebsausgaben – laufende Kosten",
+      "frage": "Welche Schuldzinsen haben Sie 2025 für betriebliche Darlehen/Kontokorrent gezahlt – getrennt nach Finanzierung von Anlagevermögen und übrigen Schuldzinsen?",
+      "erlaeuterung": "Übersteigen die übrigen Schuldzinsen 2.050 EUR, ist zusätzlich die Anlage SZ auszufüllen (Einzelunternehmen).",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z55_kz232_schuldzinsen_anlagevermoegen",
+        "z56_kz234_uebrige_schuldzinsen"
+      ],
+      "belege": [
+        "Darlehensverträge",
+        "Zinsbescheinigung der Bank",
+        "Kontoauszüge"
+      ]
+    },
+    {
+      "id": "q_vorsteuer",
+      "block": "Betriebsausgaben – laufende Kosten",
+      "frage": "Wie hoch waren die gezahlten, abziehbaren Vorsteuerbeträge 2025?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur Regelbesteuerer",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z57_kz185_vorsteuer"
+      ],
+      "belege": [
+        "Eingangsrechnungen",
+        "Umsatzsteuer-Voranmeldungen"
+      ]
+    },
+    {
+      "id": "q_ust_zahlungen",
+      "block": "Betriebsausgaben – laufende Kosten",
+      "frage": "Wie viel Umsatzsteuer haben Sie 2025 an das Finanzamt gezahlt (inklusive Verrechnungen)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur Regelbesteuerer",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z58_kz186_gezahlte_ust"
+      ],
+      "belege": [
+        "Kontoauszüge",
+        "Steuerkonto",
+        "Umsatzsteuer-Voranmeldungen"
+      ]
+    },
+    {
+      "id": "q_uebrige_ausgaben",
+      "block": "Betriebsausgaben – laufende Kosten",
+      "frage": "Gab es weitere betriebliche Ausgaben, die zu keiner anderen Frage passen (auch zurückgezahlte Corona-Hilfen)?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z60_kz183_uebrige_betriebsausgaben"
+      ],
+      "belege": [
+        "Rechnungen",
+        "Kontoauszüge",
+        "Rückzahlungsbescheide"
+      ]
+    },
+    {
+      "id": "q_geschenke",
+      "block": "Betriebsausgaben – beschränkt abziehbar",
+      "frage": "Haben Sie Geschenke an Geschäftspartner gemacht? Gesamtbetrag und Betrag der Geschenke je Empfänger über 50 EUR.",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Geschenken",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z62_kz164_geschenke_nicht_abziehbar",
+        "z62_kz174_geschenke_abziehbar"
+      ],
+      "belege": [
+        "Rechnungen",
+        "Empfängerliste"
+      ],
+      "ableitung": "Je Empfänger/Jahr bis zur Freigrenze abziehbar, darüber hinaus nicht abziehbar"
+    },
+    {
+      "id": "q_bewirtung",
+      "block": "Betriebsausgaben – beschränkt abziehbar",
+      "frage": "Welche Bewirtungsaufwendungen (Restaurant etc. mit Geschäftspartnern) hatten Sie?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Bewirtungen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z63_kz165_bewirtung_nicht_abziehbar",
+        "z63_kz175_bewirtung_abziehbar"
+      ],
+      "belege": [
+        "Bewirtungsbelege mit Anlass und Teilnehmern",
+        "Kreditkartenabrechnung"
+      ],
+      "ableitung": "Aufteilung nach Abzugsquote (70 % abziehbar / 30 % nicht abziehbar)"
+    },
+    {
+      "id": "q_vma",
+      "block": "Betriebsausgaben – beschränkt abziehbar",
+      "frage": "Hatten Sie beruflich bedingte Abwesenheiten (Verpflegungsmehraufwand)? Wie viele Tage mit mehr als 8 bzw. 24 Stunden Abwesenheit?",
+      "antworttyp": "zahl",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Geschäftsreisen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z64_kz171_verpflegungsmehraufwand"
+      ],
+      "belege": [
+        "Reisekostenaufstellung",
+        "Fahrtenbuch/Kalender"
+      ],
+      "ableitung": "Tage × gesetzliche Pauschale"
+    },
+    {
+      "id": "q_arbeitszimmer",
+      "block": "Betriebsausgaben – beschränkt abziehbar",
+      "frage": "Haben Sie ein häusliches Arbeitszimmer (Kosten, Fläche) oder nutzen Sie die Tagespauschale für die Tätigkeit in der häuslichen Wohnung (Anzahl Tage)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei häuslichem Arbeitszimmer/Tagespauschale",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z65_kz162_arbeitszimmer_nicht_abziehbar",
+        "z65_kz172_arbeitszimmer_abziehbar",
+        "z66_kz163_tagespauschale_haeusliche_wohnung"
+      ],
+      "belege": [
+        "Miet-/Kaufvertrag",
+        "Nebenkostenabrechnung",
+        "Grundriss/Flächenberechnung",
+        "Tageaufstellung"
+      ]
+    },
+    {
+      "id": "q_sonstige_beschraenkt",
+      "block": "Betriebsausgaben – beschränkt abziehbar",
+      "frage": "Gab es weitere nur beschränkt abziehbare Ausgaben?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur wenn vorhanden",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z67_kz168_sonstige_beschraenkt_nicht_abziehbar",
+        "z67_kz177_sonstige_beschraenkt_abziehbar"
+      ],
+      "belege": [
+        "Rechnungen"
+      ]
+    },
+    {
+      "id": "q_kfz_kosten",
+      "block": "Kfz-Kosten und Fahrtkosten",
+      "frage": "Welche Kfz-Kosten hatten Sie: Leasing, Steuern/Versicherung/Maut, sonstige Fahrtkosten (Treibstoff, Reparatur, ÖPNV, Flug), Kosten für privat gehaltene, betrieblich genutzte Fahrzeuge?",
+      "erlaeuterung": "AfA und Zinsen des Fahrzeugs stehen in anderen Zeilen.",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Fahrzeugnutzung",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z68_kz144_kfz_leasing",
+        "z69_kz145_kfz_steuern_versicherung_maut",
+        "z70_kz146_sonstige_fahrtkosten",
+        "z71_kz147_fahrtkosten_nutzungseinlage"
+      ],
+      "belege": [
+        "Leasingvertrag",
+        "Versicherungs-/Steuerbescheid",
+        "Tankbelege",
+        "Reparaturrechnungen",
+        "Fahrtenbuch"
+      ]
+    },
+    {
+      "id": "q_fahrten_wohnung",
+      "block": "Kfz-Kosten und Fahrtkosten",
+      "frage": "Wie oft und wie weit fahren Sie von der Wohnung zur ersten Betriebsstätte (einfache Entfernung, Tage) und wie viele Familienheimfahrten hatten Sie?",
+      "antworttyp": "zahl",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Fahrten Wohnung–Betriebsstätte/Familienheimfahrten",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z72_kz142_fahrten_wohnung_betriebsstaette",
+        "z73_kz176_entfernungspauschale",
+        "z74_kz139_nicht_abziehbare_betraege"
+      ],
+      "belege": [
+        "Fahrtenbuch",
+        "Aufstellung Fahrten",
+        "Entfernungsnachweis (Routenplaner)"
+      ],
+      "ableitung": "Tatsächliche/pauschale Kosten (Z. 72) minus Entfernungspauschale (Z. 73) bzw. nicht abziehbare Beträge (Z. 74)"
+    },
+    {
+      "id": "q_steuerfrei",
+      "block": "Gewinnkorrekturen",
+      "frage": "Hatten Sie steuerfreie Einnahmen (z. B. Übungsleiter-/Ehrenamtspauschale, Sanierungsgewinne) und dazu gehörende, nicht abziehbare Ausgaben?",
+      "erlaeuterung": "Steuerfreie Einnahmen sind zunächst als Betriebseinnahmen erfasst und werden hier wieder abgezogen.",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei steuerfreien Einnahmen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z78_kz240_steuerfrei_3_nr_26",
+        "z79_kz241_steuerfrei_3_estg",
+        "z80_kz242_steuerfrei_3a_estg",
+        "z81_kz243_nicht_abziehbar_3_nr_26",
+        "z82_kz244_nicht_abziehbar_3c_abs1",
+        "z83_kz245_nicht_abziehbar_3c_abs4"
+      ],
+      "belege": [
+        "Zahlungsnachweise",
+        "Bescheinigungen",
+        "Aufstellung Ausgaben im Zusammenhang"
+      ]
+    },
+    {
+      "id": "q_iab",
+      "block": "Gewinnkorrekturen",
+      "frage": "Haben Sie Investitionsabzugsbeträge (§ 7g EStG) abgezogen oder früher abgezogene (2022–2024) hinzuzurechnen?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Investitionsabzugsbeträgen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z84_kz180_iab_hinzurechnung_2022",
+        "z85_kz181_iab_hinzurechnung_2023",
+        "z86_kz182_iab_hinzurechnung_2024",
+        "z88_kz187_iab_abzug_7g_abs1"
+      ],
+      "belege": [
+        "Erläuterungsblatt zu § 7g",
+        "Vorjahres-Erklärungen",
+        "Anschaffungsrechnungen"
+      ]
+    },
+    {
+      "id": "q_6c",
+      "block": "Gewinnkorrekturen",
+      "frage": "Gibt es Gewinnzuschläge im Zusammenhang mit Rücklagen/Übertragungen stiller Reserven (§ 6c/§ 6b EStG)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei § 6b-Rücklagen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z87_kz123_gewinnzuschlag_6c"
+      ],
+      "belege": [
+        "Aufstellung Rücklagen"
+      ]
+    },
+    {
+      "id": "q_gewinnermittlungswechsel",
+      "block": "Gewinnkorrekturen",
+      "frage": "Haben Sie die Gewinnermittlungsart gewechselt (z. B. von Bilanz zu Einnahmenüberschussrechnung oder umgekehrt)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Wechsel der Gewinnermittlungsart",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z89_kz250_wechsel_gewinnermittlungsart"
+      ],
+      "belege": [
+        "Übergangsbilanz",
+        "Übergangsrechnung"
+      ]
+    },
+    {
+      "id": "q_beteiligungen",
+      "block": "Gewinnkorrekturen",
+      "frage": "Sind Sie an Personengesellschaften oder Kostenträgergemeinschaften beteiligt und haben daraus Gewinn-/Verlustanteile in den Betrieb eingebracht?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei solchen Beteiligungen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z91_kz255_ergebnisanteile_personengesellschaften"
+      ],
+      "belege": [
+        "Gewinnfeststellungsbescheid",
+        "Gesellschafterbeschluss"
+      ]
+    },
+    {
+      "id": "q_invstg_tev",
+      "block": "Gewinnkorrekturen",
+      "frage": "Sind in den Betriebseinnahmen Erträge aus Investmentfonds (steuerfrei nach InvStG) oder aus Beteiligungen an Kapitalgesellschaften (Teileinkünfteverfahren/§ 8b KStG) enthalten?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei solchen Erträgen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z93_kz263_invstg_gesamtbetrag",
+        "z93_kz264_invstg_korrekturbetrag",
+        "z94_kz261_tev_gesamtbetrag",
+        "z94_kz262_tev_korrekturbetrag"
+      ],
+      "belege": [
+        "Steuerbescheinigung/Jahressteuerbescheinigung der Bank",
+        "Ausschüttungsabrechnungen"
+      ],
+      "ableitung": "Gesamtbetrag laut Bescheinigung; Korrekturbetrag nach Teileinkünfte-/Steuerbefreiungsquote"
+    },
+    {
+      "id": "q_hinzurechnung_4a",
+      "block": "Gewinnkorrekturen",
+      "frage": "Haben Sie Schuldzinsen in Höhe von mehr als 2.050 EUR (ohne Anlagevermögen) und Überentnahmen? (Ergebnis aus Anlage SZ)",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur Einzelunternehmen mit Anlage SZ",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z96_kz271_hinzurechnungsbetrag_4a"
+      ],
+      "belege": [
+        "Anlage SZ des Vorjahres",
+        "Anlage SZ"
+      ],
+      "ableitung": "Übertrag aus Anlage SZ Zeile 30"
+    },
+    {
+      "id": "q_ruecklagen",
+      "block": "Rücklagen, Entnahmen und Einlagen",
+      "frage": "Wurden 2025 Rücklagen nach § 6b/6c EStG oder Ausgleichsposten nach § 4g EStG gebildet, auf andere Wirtschaftsgüter übertragen oder aufgelöst?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei § 6b/§ 4g-Fällen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z99_kz187_bildung_ruecklage_6c",
+        "z100_kz170_uebertragung_stille_reserven_6c",
+        "z101_kz191_bildung_ausgleichsposten_4g",
+        "z103_kz120_aufloesung_ruecklage_6c",
+        "z104_kz125_aufloesung_ausgleichsposten_4g"
+      ],
+      "belege": [
+        "Rücklagenspiegel",
+        "Erläuterungsblatt",
+        "Anschaffungsrechnung des Ersatzgutes"
+      ]
+    },
+    {
+      "id": "q_entnahmen_einlagen",
+      "block": "Rücklagen, Entnahmen und Einlagen",
+      "frage": "Wie viel haben Sie 2025 aus dem Betrieb für private Zwecke entnommen (Geld, Waren, Nutzungen) und wie viel privat in den Betrieb eingelegt?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur Einzelunternehmen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z106_kz122_entnahmen",
+        "z107_kz123_einlagen"
+      ],
+      "belege": [
+        "Privatkonto/Kontoauszüge",
+        "Aufzeichnungen zu Entnahmen/Einlagen"
+      ],
+      "ableitung": "Summe aller Privatentnahmen bzw. -einlagen des Jahres inkl. Sach-, Leistungs- und Nutzungsentnahmen/-einlagen"
+    }
+  ]
+}
