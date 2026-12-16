@@ -1,0 +1,4291 @@
+{
+  "stand": "2026-12-16",
+  "vz": 2025,
+  "eintraege": [
+    {
+      "id": "est1a",
+      "name": "Einkommensteuererklärung bei unbeschränkter Steuerpflicht",
+      "vordruck_ids": [
+        "ESt 1 A"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "erklaerung",
+      "wer_muss_abgeben": "Unbeschränkt Steuerpflichtige natürliche Personen (§ 1 Abs. 1 EStG), die zur Veranlagung verpflichtet sind oder sie beantragen (§ 25 Abs. 3, § 46 EStG); Zusammenveranlagung: gemeinsame Erklärung. Ansässigkeit im Inland; Schweiz-Bezug (Wohnsitz CH, Inlandseinkünfte) → ESt 1 C bzw. ggf. § 1 Abs. 3 EStG im Vordruck.",
+      "rechtsgrundlage": [
+        "§ 25 EStG",
+        "§ 46 EStG",
+        "§ 149 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC); Papier nur soweit keine Pflicht zur elektronischen Übermittlung besteht (§ 25 Abs. 4 EStG)",
+      "haeufigkeit_frist": "Jahreserklärung; Abgabefrist nach § 149 Abs. 2 AO (konkrete Daten nicht geführt, Fristenregister: DE/Verfahrensrecht/Fristenregister-AO-FGO.md)",
+      "zugehoerige_anlagen": [
+        "anlage-n",
+        "anlage-n-aus",
+        "anlage-n-dhf",
+        "anlage-s",
+        "anlage-g",
+        "anlage-l",
+        "anlage-v",
+        "anlage-kap",
+        "anlage-kap-bet",
+        "anlage-kap-inv",
+        "anlage-aus",
+        "anlage-so",
+        "anlage-r",
+        "anlage-r-aus",
+        "anlage-r-av-bav",
+        "anlage-av",
+        "anlage-kind",
+        "anlage-unterhalt",
+        "anlage-u",
+        "anlage-sonderausgaben",
+        "anlage-agb",
+        "anlage-haushaltsnahe",
+        "anlage-vorsorgeaufwand",
+        "anlage-wa-est",
+        "anlage-energetische-massnahmen",
+        "anlage-mobilitaetspraemie",
+        "anlage-34a",
+        "anlage-sonstiges",
+        "anlage-fw",
+        "anlage-n-gre",
+        "anlage-av13a",
+        "anlage-32c",
+        "anlage-34b",
+        "anlage-zinsschranke",
+        "anlage-v-fewo",
+        "anlage-v-sonstige"
+      ],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/EStG/2025/est1a/"
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „005 - Hauptvordruck ESt 1 A (2025)“ (ID 034037_25). Kanzleivorgabe: Mitwirkungs- und E-Mail-Felder leer lassen.",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034037_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__25.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__46.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__149.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "est1c",
+      "name": "Einkommensteuererklärung bei beschränkter Steuerpflicht",
+      "vordruck_ids": [
+        "ESt 1 C"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "erklaerung",
+      "wer_muss_abgeben": "Beschränkt Steuerpflichtige (§ 1 Abs. 4 EStG, inländische Einkünfte nach § 49 EStG), soweit Veranlagung durchzuführen ist (§ 50 EStG); u. a. Personen mit Wohnsitz im Ausland (inkl. Schweiz).",
+      "rechtsgrundlage": [
+        "§ 1 EStG",
+        "§ 49 EStG",
+        "§ 50 EStG",
+        "§ 25 EStG",
+        "§ 149 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC); Papier nur soweit keine Pflicht zur elektronischen Übermittlung besteht (§ 25 Abs. 4 EStG)",
+      "haeufigkeit_frist": "Jahreserklärung; Abgabefrist nach § 149 Abs. 2 AO (konkrete Daten nicht geführt, Fristenregister: DE/Verfahrensrecht/Fristenregister-AO-FGO.md)",
+      "zugehoerige_anlagen": [
+        "anlage-n",
+        "anlage-g",
+        "anlage-s",
+        "anlage-v",
+        "anlage-kap",
+        "anlage-so",
+        "anlage-sonderausgaben"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „011 - Hauptvordruck ESt 1 C (2025)“ (ID 034039_25). Abzugsbeschränkungen für beschränkt Steuerpflichtige (§ 50 EStG).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034039_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__1.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__49.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__50.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__25.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__149.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "est1b",
+      "name": "Gesonderte und einheitliche Feststellung von Grundlagen für die Einkommensbesteuerung",
+      "vordruck_ids": [
+        "ESt 1 B"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "feststellungserklaerung",
+      "wer_muss_abgeben": "Rechtsfähige Personenvereinigungen (GbR, OHG, KG), nachrangig deren Beteiligte; bei nicht rechtsfähigen Personenvereinigungen (Erbengemeinschaften, Bruchteilsgemeinschaften) jedes Mitglied/Gemeinschafter, bei Vermögensmassen der Geschäftsführer. Je Unternehmen/Gesellschaft/Gemeinschaft/Gegenstand der Einkunftserzielung eine Erklärung (ELSTER-Hilfe).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 182 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC); elektronische Übermittlungspflicht bei Gewinneinkünften",
+      "haeufigkeit_frist": "Jahreserklärung; Abgabefrist VZ 2025: 31.07.2026 (Land-/Forstwirte spätestens 7 Monate nach Ablauf des Wirtschaftsjahres 2025/2026); auf Antrag verlängerbar",
+      "zugehoerige_anlagen": [
+        "anlage-fb",
+        "anlage-fe-l",
+        "anlage-fe-g",
+        "anlage-fe-s",
+        "anlage-fe-kap",
+        "anlage-fe-kap-inv",
+        "anlage-fe-v",
+        "anlage-fe-v-objekt",
+        "anlage-fe-v-fewo",
+        "anlage-fe-v-sonstige",
+        "anlage-fe-so",
+        "anlage-fe-sonstiges",
+        "anlage-fe-steuerbeguenstigungen",
+        "anlage-fe-energetische-massnahmen",
+        "anlage-fe-zinsschranke",
+        "anlage-fe-34b",
+        "anlage-fe-l-aus",
+        "anlage-fe-g-aus",
+        "anlage-fe-s-aus",
+        "anlage-fe-v-aus",
+        "anlage-fe-so-aus",
+        "anlage-fe-k",
+        "anlage-fe-k-bet",
+        "anlage-fe-ot"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025. ELSTER führt auch Erklärungen nach §§ 10f, 10g EStG und § 35c EStG über ESt 1 B + FB + FE-Steuerbegünstigungen bzw. FE-Energetische Maßnahmen. ESt 1 B ist im Katalog nur ein Eintrag; Feld-Schema geplant.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__180.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__181.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__182.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "est1d",
+      "name": "Gesonderte Feststellung von Grundlagen für die Einkommensbesteuerung",
+      "vordruck_ids": [
+        "ESt 1 D"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "feststellungserklaerung",
+      "wer_muss_abgeben": "Einzelunternehmer mit Einkünften aus Land- und Forstwirtschaft, Gewerbebetrieb oder freiberuflicher Tätigkeit, die Wohnsitz und Betrieb in Bezirken verschiedener Finanzämter und Gemeinden haben oder innerhalb derselben Wohnsitzgemeinde Betriebe in Bezirken mehrerer Finanzämter unterhalten (ELSTER-Hilfe).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Jahreserklärung; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe); Verlängerung auf Antrag möglich",
+      "zugehoerige_anlagen": [
+        "anlage-fg-l",
+        "anlage-fg-g",
+        "anlage-fg-s",
+        "anlage-fg-sonstiges",
+        "anlage-fg-34b",
+        "anlage-fg-zinsschranke",
+        "anlage-fg-l-aus",
+        "anlage-fg-g-aus",
+        "anlage-fg-s-aus"
+      ],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/EStG/2025/est1d/"
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_95_2025 (Pflicht zur Abgabe, Anlagenübersicht). Kanzleivorgabe: Kästchen Zustellbevollmächtigter nie ankreuzen. Anlage FG entfällt ab VZ 2025 (siehe Eintrag anlage-fg).",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_95_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__180.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-n",
+      "name": "Anlage N – Einkünfte aus nichtselbständiger Arbeit",
+      "vordruck_ids": [
+        "Anlage N"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Arbeitnehmer/Versorgungsempfänger mit Lohneinkünften (je Person).",
+      "rechtsgrundlage": [
+        "§ 19 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „055 - Anlage N (2025) - für Einkünfte aus nichtselbständiger Arbeit“ (Vordruck 2025, ID 034027_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034027_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__19.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-n-aus",
+      "name": "Anlage N-AUS – Ausländische Einkünfte aus nichtselbständiger Arbeit",
+      "vordruck_ids": [
+        "Anlage N-AUS"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Arbeitnehmer mit ausländischen Einkünften aus nichtselbständiger Arbeit (Näheres laut Anleitung zum Vordruck, nicht im Katalog geführt).",
+      "rechtsgrundlage": [
+        "§ 19 EStG",
+        "§ 34c EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „057 - Anlage N-AUS (2025) - Ausländische Einkünfte aus nichtselbständiger Arbeit“ (Vordruck 2025, ID 034099_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034099_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__19.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__34c.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-n-dhf",
+      "name": "Anlage N-Doppelte Haushaltsführung – Mehraufwendungen für doppelte Haushaltsführung",
+      "vordruck_ids": [
+        "Anlage N-Doppelte Haushaltsführung"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Arbeitnehmer mit beruflich veranlasster doppelter Haushaltsführung.",
+      "rechtsgrundlage": [
+        "§ 9 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „056 - Anlage N-Doppelte Haushaltsführung (2025) – Mehraufwendungen für doppelte Haushaltsführung bei Einkünften aus nichtselbständiger Arbeit“ (Vordruck 2025, ID 034027d_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034027d_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__9.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-s",
+      "name": "Anlage S – Einkünfte aus selbständiger Arbeit",
+      "vordruck_ids": [
+        "Anlage S"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Freiberufler/selbständig Tätige.",
+      "rechtsgrundlage": [
+        "§ 18 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „064 - Anlage S (2025) - Einkünfte aus selbständiger Arbeit“ (Vordruck 2025, ID 034095_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034095_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__18.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-g",
+      "name": "Anlage G – Einkünfte aus Gewerbebetrieb",
+      "vordruck_ids": [
+        "Anlage G"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gewerbetreibende Einzelunternehmer und Mitunternehmer (Gewinnanteile).",
+      "rechtsgrundlage": [
+        "§ 15 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „031 - Anlage G (2025) - für Einkünfte aus Gewerbebetrieb“ (Vordruck 2025, ID 034094_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034094_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__15.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-l",
+      "name": "Anlage L – Einkünfte aus Land- und Forstwirtschaft",
+      "vordruck_ids": [
+        "Anlage L"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Land- und Forstwirte.",
+      "rechtsgrundlage": [
+        "§ 13 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „050 - Anlage L (2025) - für Einkünfte aus Land- und Forstwirtschaft“ (Vordruck 2025, ID 034026_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034026_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__13.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-v",
+      "name": "Anlage V – Einkünfte aus Vermietung und Verpachtung",
+      "vordruck_ids": [
+        "Anlage V"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Eigentümer/Vermieter vermieteter inländischer und ausländischer Objekte.",
+      "rechtsgrundlage": [
+        "§ 21 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/EStG/2025/anlage-v/"
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „080 - Anlage V (2025) - für Einkünfte aus Vermietung und Verpachtung“ (Vordruck 2025, ID 034032_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034032_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__21.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-kap",
+      "name": "Anlage KAP – Einkünfte aus Kapitalvermögen",
+      "vordruck_ids": [
+        "Anlage KAP"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Bezieher von Kapitalerträgen, soweit Veranlagung/Günstigerprüfung/fehlender Steuerabzug.",
+      "rechtsgrundlage": [
+        "§ 20 EStG",
+        "§ 32d EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „040 - Anlage KAP (2025) - für Einkünfte aus Kapitalvermögen / Anrechnung von Steuern“ (Vordruck 2025, ID 034024_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034024_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__20.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__32d.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-kap-bet",
+      "name": "Anlage KAP-BET – Einkünfte aus Kapitalvermögen aus Beteiligungen (gesonderte Feststellung)",
+      "vordruck_ids": [
+        "Anlage KAP-BET"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Beteiligte mit Kapitalerträgen aus Personengesellschaften/Gemeinschaften.",
+      "rechtsgrundlage": [
+        "§ 20 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „041 - Anlage KAP-BET (2025) - Einkünfte aus Kapitalvermögen / Anrechnung von Steuern lt. gesonderter und einheitlicher Feststellung (Beteiligungen)“ (Vordruck 2025, ID 035003_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=035003_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__20.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-kap-inv",
+      "name": "Anlage KAP-INV – Investmenterträge",
+      "vordruck_ids": [
+        "Anlage KAP-INV"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Anleger mit Investmenterträgen nach InvStG.",
+      "rechtsgrundlage": [
+        "§ 20 EStG",
+        "§ 16 InvStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „042 - Anlage KAP-INV (2025) – Investmenterträge, die nicht dem inländischen Steuerabzug unterlegen haben“ (Vordruck 2025, ID 035004_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=035004_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__20.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/invstg_2018/__16.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-aus",
+      "name": "Anlage AUS – Ausländische Einkünfte und Steuern",
+      "vordruck_ids": [
+        "Anlage AUS"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Steuerpflichtige mit ausländischen Einkünften (Anrechnung/Abzug ausländischer Steuern, Schweiz-Bezug).",
+      "rechtsgrundlage": [
+        "§ 34c EStG",
+        "§ 34d EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „019 - Anlage AUS (2025) – Ausländische Einkünfte und Steuern“ (Vordruck 2025, ID 034010_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034010_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__34c.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__34d.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-so",
+      "name": "Anlage SO – Sonstige Einkünfte",
+      "vordruck_ids": [
+        "Anlage SO"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Bezieher sonstiger Einkünfte (u. a. private Veräußerungsgeschäfte, Unterhaltsleistungen).",
+      "rechtsgrundlage": [
+        "§ 22 EStG",
+        "§ 23 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „065 - Anlage SO (2025) - für sonstige Einkünfte (ohne Renten und ohne Leistungen aus Altersvorsorgeverträgen)“ (Vordruck 2025, ID 034029_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034029_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__22.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__23.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-r",
+      "name": "Anlage R – Renten und andere Leistungen",
+      "vordruck_ids": [
+        "Anlage R"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Rentenbezieher (inländische Renten).",
+      "rechtsgrundlage": [
+        "§ 22 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „060 - Anlage R (2025) – Renten und andere Leistungen aus dem Inland (ohne Leistungen aus Altersvorsorgeverträgen und aus der betrieblichen Altersversorgung)“ (Vordruck 2025, ID 034028_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034028_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__22.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-r-aus",
+      "name": "Anlage R-AUS – Renten und andere Leistungen aus dem Ausland",
+      "vordruck_ids": [
+        "Anlage R-AUS"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Bezieher ausländischer Renten (u. a. Schweiz).",
+      "rechtsgrundlage": [
+        "§ 22 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „061 - Anlage R-AUS (2025) - Renten und andere Leistungen aus ausländischen Versicherungen / ausländischen Rentenverträgen / ausländischen betrieblichen Versorgungseinrichtungen“ (Vordruck 2025, ID 035011_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=035011_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__22.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-r-av-bav",
+      "name": "Anlage R-AV/bAV – Leistungen aus Altersvorsorgeverträgen und betrieblicher Altersversorgung",
+      "vordruck_ids": [
+        "Anlage R-AV/bAV"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Bezieher von Leistungen aus AV-Verträgen/bAV.",
+      "rechtsgrundlage": [
+        "§ 22 Nr. 5 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „062 - Anlage R-AV / bAV (2025) - Leistungen aus zertifizierten Altersvorsorgeverträgen und aus der inländischen betrieblichen Altersversorgung“ (Vordruck 2025, ID 035012_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=035012_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__22.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-av",
+      "name": "Anlage AV – Altersvorsorgebeiträge (Zulage/Sonderausgabenabzug)",
+      "vordruck_ids": [
+        "Anlage AV"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Personen mit Altersvorsorgeverträgen (Riester).",
+      "rechtsgrundlage": [
+        "§ 10a EStG",
+        "§ 79 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „020 - Anlage AV (2025) – Angaben zur steuerlichen Förderung von Altersvorsorgebeiträgen (sog. Riester-Verträge)“ (Vordruck 2025, ID 034011_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034011_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__10a.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__79.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-kind",
+      "name": "Anlage Kind – Angaben zu Kindern",
+      "vordruck_ids": [
+        "Anlage Kind"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Eltern mit Kindern (je Kind eine Anlage).",
+      "rechtsgrundlage": [
+        "§ 32 EStG",
+        "§ 62 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „045 - Anlage Kind (2025)“ (Vordruck 2025, ID 034025_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034025_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__32.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__62.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-unterhalt",
+      "name": "Anlage Unterhalt – Unterhaltsaufwendungen an bedürftige Personen",
+      "vordruck_ids": [
+        "Anlage Unterhalt"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Steuerpflichtige mit Unterhaltsleistungen nach § 33a Abs. 1 EStG.",
+      "rechtsgrundlage": [
+        "§ 33a EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „075 - Anlage Unterhalt (2025) - für Unterhaltsleistungen an bedürftige Personen“ (Vordruck 2025, ID 034031_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034031_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__33a.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-u",
+      "name": "Anlage U – Unterhaltsleistungen an den geschiedenen/dauernd getrennt lebenden Ehegatten (Realsplitting)",
+      "vordruck_ids": [
+        "Anlage U"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Steuerpflichtige, die Unterhalt an den geschiedenen/getrennt lebenden Ehegatten leisten.",
+      "rechtsgrundlage": [
+        "§ 10 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „070 - Anlage U (2025) - für Unterhaltsleistungen an den geschiedenen oder dauernd getrennt lebenden Ehegatten / Lebenspartner“ (Vordruck 2025, ID 034047_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034047_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__10.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-sonderausgaben",
+      "name": "Anlage Sonderausgaben – Sonderausgaben",
+      "vordruck_ids": [
+        "Anlage Sonderausgaben"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Steuerpflichtige mit Sonderausgaben (Spenden, Kirchensteuer, Ausbildungskosten u. a.).",
+      "rechtsgrundlage": [
+        "§ 10 EStG",
+        "§ 10b EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „013 - Anlage Sonderausgaben (2025) - Angaben zu Sonderausgaben wie Kirchensteuer, Zuwendungen (Spenden und Mitgliedsbeiträge), Berufsausbildungskosten und weitere Aufwendungen“ (Vordruck 2025, ID 035006_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=035006_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__10.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__10b.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-agb",
+      "name": "Anlage Außergewöhnliche Belastungen – Außergewöhnliche Belastungen",
+      "vordruck_ids": [
+        "Anlage Außergewöhnliche Belastungen"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Steuerpflichtige mit außergewöhnlichen Belastungen.",
+      "rechtsgrundlage": [
+        "§ 33 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „012 - Anlage Außergewöhnliche Belastungen (2025) - Außergewöhnliche Belastungen, Behinderten-Pauschbetrag, Hinterbliebenen-Pauschbetrag, Pflege-Pauschbetrag“ (Vordruck 2025, ID 035007_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=035007_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__33.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-haushaltsnahe",
+      "name": "Anlage Haushaltsnahe Aufwendungen – Haushaltsnahe Aufwendungen",
+      "vordruck_ids": [
+        "Anlage Haushaltsnahe Aufwendungen"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Steuerpflichtige mit haushaltsnahen Beschäftigungen/Dienstleistungen/Handwerkerleistungen.",
+      "rechtsgrundlage": [
+        "§ 35a EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „014 - Anlage Haushaltsnahe Aufwendungen (2025) – Haushaltsnahe Beschäftigungsverhältnisse, Dienstleistungen und Handwerkerleistungen“ (Vordruck 2025, ID 035009_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=035009_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__35a.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-vorsorgeaufwand",
+      "name": "Anlage Vorsorgeaufwand – Vorsorgeaufwendungen",
+      "vordruck_ids": [
+        "Anlage Vorsorgeaufwand"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Steuerpflichtige mit Vorsorgeaufwendungen (Kranken-/Pflege-/Rentenversicherung).",
+      "rechtsgrundlage": [
+        "§ 10 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „083 - Anlage Vorsorgeaufwand (2025) - Angaben zu Vorsorgeaufwendungen“ (Vordruck 2025, ID 034098_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034098_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__10.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-wa-est",
+      "name": "Anlage WA-ESt – Weitere Angaben zur Einkommensteuer",
+      "vordruck_ids": [
+        "Anlage WA-ESt"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Steuerpflichtige mit zusätzlich erklärungsrelevanten Angaben (Zusatzbogen).",
+      "rechtsgrundlage": [
+        "§ 25 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „017 - Anlage WA-ESt (2025) - Weitere Angaben und Anträge in Fällen mit Auslandsbezug“ (Vordruck 2025, ID 034138_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034138_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__25.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-energetische-massnahmen",
+      "name": "Anlage Energetische Maßnahmen – Steuerermäßigung für energetische Maßnahmen",
+      "vordruck_ids": [
+        "Anlage Energetische Maßnahmen"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Eigentümer selbst genutzter Wohnimmobilien mit energetischen Maßnahmen.",
+      "rechtsgrundlage": [
+        "§ 35c EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „015 - Anlage Energetische Maßnahmen (2025) - Aufwendungen für energetische Maßnahmen bei zu eigenen Wohnzwecken genutzten Gebäuden“ (Vordruck 2025, ID 035010_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=035010_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__35c.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-mobilitaetspraemie",
+      "name": "Anlage Mobilitätsprämie – Mobilitätsprämie",
+      "vordruck_ids": [
+        "Anlage Mobilitätsprämie"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Geringverdienende Fernpendler mit Verlust, die die Prämie beantragen (Existenz VZ 2025 prüfen).",
+      "rechtsgrundlage": [
+        "§ 101 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „135 - Anlage Mobilitätsprämie (2025) - Angaben zum Antrag auf Festsetzung der Mobilitätsprämie“ (Vordruck 2025, ID 035014_25). Rechtsgrundlage § 101 EStG nicht erneut geprüft.",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=035014_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__101.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-34a",
+      "name": "Anlage 34a – Begünstigung des nicht entnommenen Gewinns",
+      "vordruck_ids": [
+        "Anlage 34a"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gewinneinkünfte-Bezieher mit Antrag auf Thesaurierungsbegünstigung.",
+      "rechtsgrundlage": [
+        "§ 34a EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „115 Anlage 34a (2025) – Begünstigung des nicht entnommenen Gewinns (§ 34 a EStG)“ (Vordruck 2025, ID 034096_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034096_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__34a.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-euer",
+      "name": "Anlage EÜR – Einnahmenüberschussrechnung",
+      "vordruck_ids": [
+        "Anlage EÜR"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gewinnermittler nach § 4 Abs. 3 EStG (Gewerbe, Freiberuf, Land-/Forstwirtschaft), soweit keine Bilanzierung.",
+      "rechtsgrundlage": [
+        "§ 4 EStG",
+        "§ 60 EStDV"
+      ],
+      "abgabeweg": "ELSTER (ERiC); Übermittlungspflicht nach § 60 Abs. 4 EStDV (Härtefall: Papier)",
+      "haeufigkeit_frist": "Mit der ESt-/KSt-/Feststellungserklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "anlage-aveuer",
+        "anlage-sz",
+        "anlage-luf"
+      ],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/EStG/2025/anlage-euer/"
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: BMF-Schreiben vom 29.08.2025 „Standardisierte Einnahmenüberschussrechnung nach § 60 Absatz 4 EStDV; Anlage EÜR 2025“. Körperschaften übermitteln auf der Anlage EÜR nur die Betriebseinnahmen/-ausgaben bis Zeile 75 (Rest auf Anlage GK). Härtefall: Papiervordruck auf Antrag.",
+      "quellen": [
+        {
+          "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Einkommensteuer/2025-08-29-anlage-EUER-2025.pdf?__blob=publicationFile&v=3",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__4.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estdv_1955/__60.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-aveuer",
+      "name": "Anlage AVEÜR – Anlageverzeichnis zur EÜR",
+      "vordruck_ids": [
+        "Anlage AVEÜR"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Alle Gewinnermittler nach § 4 Abs. 3 EStG (Anlage AVEÜR ist notwendiger Bestandteil der EÜR).",
+      "rechtsgrundlage": [
+        "§ 4 EStG",
+        "§ 7 EStG"
+      ],
+      "abgabeweg": "Mit der Anlage EÜR (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der EÜR",
+      "zugehoerige_anlagen": [
+        "anlage-euer"
+      ],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/EStG/2025/anlage-aveuer/"
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt (BMF-Schreiben 29.08.2025): „notwendiger Bestandteil der Einnahmenüberschussrechnung“.",
+      "quellen": [
+        {
+          "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Einkommensteuer/2025-08-29-anlage-EUER-2025.pdf?__blob=publicationFile&v=3",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__4.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__7.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-sz",
+      "name": "Anlage SZ – Schuldzinsen zur EÜR",
+      "vordruck_ids": [
+        "Anlage SZ"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Einzelunternehmen, bei denen die im Wirtschaftsjahr angefallenen Schuldzinsen (ohne Schuldzinsen für Darlehen zur Finanzierung von AK/HK des Anlagevermögens) 2.050 Euro übersteigen.",
+      "rechtsgrundlage": [
+        "§ 4 EStG"
+      ],
+      "abgabeweg": "Mit der Anlage EÜR (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der EÜR",
+      "zugehoerige_anlagen": [
+        "anlage-euer"
+      ],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/EStG/2025/anlage-sz/"
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt (BMF-Schreiben 29.08.2025): Angaben der Anlage SZ sind bei Überschreiten von 2.050 Euro notwendiger Bestandteil der EÜR.",
+      "quellen": [
+        {
+          "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Einkommensteuer/2025-08-29-anlage-EUER-2025.pdf?__blob=publicationFile&v=3",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__4.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-13a",
+      "name": "Anlage 13a – Ermittlung des Gewinns aus Land- und Forstwirtschaft nach § 13a EStG",
+      "vordruck_ids": [
+        "Anlage 13a"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Land- und Forstwirte mit Gewinnermittlung nach Durchschnittssätzen.",
+      "rechtsgrundlage": [
+        "§ 13a EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "anlage-l"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „052 - Anlage 13a (2025) Gewinnermittlung nach Durchschnittssätzen“ (Vordruck 2025, ID 035002_25).",
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=035002_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__13a.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "e-bilanz",
+      "name": "E-Bilanz (Taxonomie-Datensatz nach § 5b EStG)",
+      "vordruck_ids": [],
+      "steuerart": "einkommensteuer",
+      "typ": "erklaerung",
+      "wer_muss_abgeben": "Bilanzierende Gewerbetreibende/Körperschaften: Bilanz und GuV elektronisch (§ 5b EStG).",
+      "rechtsgrundlage": [
+        "§ 5b EStG"
+      ],
+      "abgabeweg": "ERiC/ELSTER (XBRL-Datensatz, keine Formularmaske)",
+      "haeufigkeit_frist": "Mit der Steuererklärung; Frist § 149 AO",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": false,
+      "hinweis": "Nur Hinweis; kein Vordruck. Taxonomien siehe DE/elster-taxonomien-kataloge.md.",
+      "quellen": [
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__5b.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "gewst1a",
+      "name": "Gewerbesteuererklärung",
+      "vordruck_ids": [
+        "GewSt 1 A"
+      ],
+      "steuerart": "gewerbesteuer",
+      "typ": "erklaerung",
+      "wer_muss_abgeben": "Gewerbebetriebe im Inland (§ 2 GewStG), Erklärungspflicht nach § 14a GewStG.",
+      "rechtsgrundlage": [
+        "§ 14a GewStG",
+        "§ 2 GewStG",
+        "§ 149 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC); Papier nur Härtefall",
+      "haeufigkeit_frist": "Jahreserklärung; § 14a GewStG i. V. m. § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht. Anlagen (z. B. GewSt 1 A-Anlagen) nicht einzeln geführt.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gewstg/__14a.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gewstg/__2.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__149.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "gewst1d",
+      "name": "Erklärung für die Zerlegung des Gewerbesteuermessbetrages",
+      "vordruck_ids": [
+        "GewSt 1 D"
+      ],
+      "steuerart": "gewerbesteuer",
+      "typ": "erklaerung",
+      "wer_muss_abgeben": "Gewerbebetriebe mit Betriebsstätten in mehreren Gemeinden.",
+      "rechtsgrundlage": [
+        "§ 28 GewStG",
+        "§ 14a GewStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Jahreserklärung; Frist nach § 14a GewStG",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gewstg/__28.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/gewstg/__14a.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "kst1",
+      "name": "Körperschaftsteuererklärung",
+      "vordruck_ids": [
+        "KSt 1"
+      ],
+      "steuerart": "koerperschaftsteuer",
+      "typ": "erklaerung",
+      "wer_muss_abgeben": "Unbeschränkt und beschränkt steuerpflichtige Körperschaften, Personenvereinigungen und Vermögensmassen (§§ 1, 2 KStG), z. B. GmbH, AG, Genossenschaften, Auslandsgesellschaften mit Inlandsbezug.",
+      "rechtsgrundlage": [
+        "§ 31 KStG",
+        "§ 25 EStG",
+        "§ 149 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC); Papier nur Härtefall",
+      "haeufigkeit_frist": "Jahreserklärung; § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "kst-anlage-wa",
+        "kst-anlage-gk",
+        "kst-anlage-zve"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht. Anlagen: Existenz 2025 nicht gegen Vordruck geprüft.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/kstg_1977/__31.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__25.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__149.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "kst-anlage-wa",
+      "name": "Anlage WA zur KSt 1 – Weitere Angaben (Zusatzbogen)",
+      "vordruck_ids": [
+        "Anlage WA"
+      ],
+      "steuerart": "koerperschaftsteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Körperschaften je nach Sachverhalt.",
+      "rechtsgrundlage": [
+        "§ 31 KStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der KSt-Erklärung",
+      "zugehoerige_anlagen": [
+        "kst1"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": false,
+      "hinweis": "Anlage zum Hauptvordruck; Existenz/Bezeichnung für VZ 2025 nicht gegen den amtlichen Vordruck geprüft. Bezeichnung aus Auftragsvorgabe, nicht amtlich belegt.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/kstg_1977/__31.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "kst-anlage-gk",
+      "name": "Anlage GK zur KSt 1 – Gemeinnützige Körperschaften / Angaben zur Steuerbefreiung (Bezeichnung prüfen)",
+      "vordruck_ids": [
+        "Anlage GK"
+      ],
+      "steuerart": "koerperschaftsteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Körperschaften je nach Sachverhalt.",
+      "rechtsgrundlage": [
+        "§ 31 KStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der KSt-Erklärung",
+      "zugehoerige_anlagen": [
+        "kst1"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": false,
+      "hinweis": "Anlage zum Hauptvordruck; Existenz/Bezeichnung für VZ 2025 nicht gegen den amtlichen Vordruck geprüft. Bezeichnung aus Auftragsvorgabe, nicht amtlich belegt.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/kstg_1977/__31.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "kst-anlage-zve",
+      "name": "Anlage ZVE zur KSt 1 – Ermittlung des zu versteuernden Einkommens (Bezeichnung prüfen)",
+      "vordruck_ids": [
+        "Anlage ZVE"
+      ],
+      "steuerart": "koerperschaftsteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Körperschaften je nach Sachverhalt.",
+      "rechtsgrundlage": [
+        "§ 31 KStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der KSt-Erklärung",
+      "zugehoerige_anlagen": [
+        "kst1"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": false,
+      "hinweis": "Anlage zum Hauptvordruck; Existenz/Bezeichnung für VZ 2025 nicht gegen den amtlichen Vordruck geprüft. Bezeichnung aus Auftragsvorgabe, nicht amtlich belegt.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/kstg_1977/__31.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "kst-option-1a",
+      "name": "Antrag auf Option zur Körperschaftsbesteuerung / Rückoption",
+      "vordruck_ids": [
+        "–"
+      ],
+      "steuerart": "koerperschaftsteuer",
+      "typ": "antrag",
+      "wer_muss_abgeben": "Personenhandels-/Partnerschaftsgesellschaften, die zur Körperschaftsbesteuerung optieren oder zurückoptieren.",
+      "rechtsgrundlage": [
+        "§ 1a KStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Antragsfristen nach § 1a KStG",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/kstg_1977/__1a.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "kst-einlagenrueckgewaehr",
+      "name": "Antrag auf Feststellung der Einlagenrückgewähr",
+      "vordruck_ids": [
+        "–"
+      ],
+      "steuerart": "koerperschaftsteuer",
+      "typ": "antrag",
+      "wer_muss_abgeben": "Körperschaften mit Einlagenrückgewähr aus dem steuerlichen Einlagekonto (Nicht-EU-Gesellschaften u. a.).",
+      "rechtsgrundlage": [
+        "§ 27 KStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Nach § 27 Abs. 8 KStG",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht (Absatz im Vordruck prüfen).",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/kstg_1977/__27.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "kst1f",
+      "name": "Erklärung zur gesonderten Feststellung nach §§ 27, 28, 37, 38 KStG (KSt 1 F)",
+      "vordruck_ids": [
+        "KSt 1 F"
+      ],
+      "steuerart": "koerperschaftsteuer",
+      "typ": "feststellungserklaerung",
+      "wer_muss_abgeben": "Kapitalgesellschaften: Einlagekonto, Körperschaftsteuerguthaben/-erhöhung.",
+      "rechtsgrundlage": [
+        "§ 27 KStG",
+        "§ 28 KStG",
+        "§ 37 KStG",
+        "§ 38 KStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "§ 27 Abs. 2 KStG i. V. m. § 149 AO",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": false,
+      "hinweis": "Bezeichnung KSt 1 F aus Auftragsvorgabe; nicht in der ELSTER-Übersicht als eigener Eintrag gefunden.",
+      "quellen": [
+        {
+          "url": "https://www.gesetze-im-internet.de/kstg_1977/__27.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/kstg_1977/__28.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/kstg_1977/__37.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/kstg_1977/__38.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "ust2a",
+      "name": "Umsatzsteuererklärung (Jahreserklärung)",
+      "vordruck_ids": [
+        "USt 2 A"
+      ],
+      "steuerart": "umsatzsteuer",
+      "typ": "erklaerung",
+      "wer_muss_abgeben": "Unternehmer (§ 2 UStG) für das Kalenderjahr; Ausnahme bei Kleinunternehmern im Rahmen des § 19 UStG; ausländische Unternehmer mit Inlandsumsätzen.",
+      "rechtsgrundlage": [
+        "§ 18 UStG",
+        "§ 149 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC); Pflicht zur elektronischen Übermittlung (§ 18 Abs. 3 UStG)",
+      "haeufigkeit_frist": "Jahreserklärung; § 18 Abs. 3 UStG i. V. m. § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "anlage-un",
+        "anlage-fv-ust"
+      ],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/UStG/2025/ust2a/"
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: BMF-Schreiben vom 09.12.2024 (III C 3 - S 7344/19/10002 :007) „Muster der Umsatzsteuererklärung 2025“ (Original-URL dort 404; Archivkopie über Internet Archive). Anleitungen: USt 2 E (Hauptvordruck), USt 6 E (Anlage UN). Übermittlung nach amtlich vorgeschriebenem Datensatz authentifiziert (§ 18 Abs. 3 UStG, § 87a Abs. 6 AO).",
+      "quellen": [
+        {
+          "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/2024-12-09-muster-umsatzsteuererklaerung-2025.pdf",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://web.archive.org/web/20241212065405/https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/2024-12-09-muster-umsatzsteuererklaerung-2025.pdf?__blob=publicationFile&v=3",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__18.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__149.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-un",
+      "name": "Anlage UN zur USt 2 A",
+      "vordruck_ids": [
+        "Anlage UN"
+      ],
+      "steuerart": "umsatzsteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Nur im Ausland ansässige Unternehmer (laut Vordruckanleitung zur USt 2 A).",
+      "rechtsgrundlage": [
+        "§ 18 UStG"
+      ],
+      "abgabeweg": "Mit der USt 2 A (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der USt-Erklärung",
+      "zugehoerige_anlagen": [
+        "ust2a"
+      ],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/UStG/2025/anlage-un/"
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt (BMF-Schreiben 09.12.2024). Ab 2025 entfällt die Angabe anrechenbarer Sicherheitsleistungen (§ 18 Abs. 12 UStG a. F., JStG 2024). Anleitung: USt 6 E.",
+      "quellen": [
+        {
+          "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/2024-12-09-muster-umsatzsteuererklaerung-2025.pdf",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://web.archive.org/web/20241212065405/https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/2024-12-09-muster-umsatzsteuererklaerung-2025.pdf?__blob=publicationFile&v=3",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__18.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-fv-ust",
+      "name": "Anlage FV zur USt 2 A",
+      "vordruck_ids": [
+        "Anlage FV"
+      ],
+      "steuerart": "umsatzsteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Nur Fiskalvertreter im Sinne des § 22a UStG.",
+      "rechtsgrundlage": [
+        "§ 22a UStG",
+        "§ 18 UStG"
+      ],
+      "abgabeweg": "Mit der USt 2 A",
+      "haeufigkeit_frist": "Mit der USt-Erklärung",
+      "zugehoerige_anlagen": [
+        "ust2a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt (BMF-Schreiben 09.12.2024): „Die Anlage FV ist nur von Fiskalvertretern im Sinne des § 22a UStG zu übermitteln.“",
+      "quellen": [
+        {
+          "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/2024-12-09-muster-umsatzsteuererklaerung-2025.pdf",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://web.archive.org/web/20241212065405/https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/2024-12-09-muster-umsatzsteuererklaerung-2025.pdf?__blob=publicationFile&v=3",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__18.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__22a.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "ust-fahrzeugeinzelbesteuerung",
+      "name": "Umsatzsteuererklärung für die Fahrzeugeinzelbesteuerung",
+      "vordruck_ids": [],
+      "steuerart": "umsatzsteuer",
+      "typ": "erklaerung",
+      "wer_muss_abgeben": "Erwerber neuer Fahrzeuge im innergemeinschaftlichen Erwerb ohne Unternehmereigenschaft.",
+      "rechtsgrundlage": [
+        "§ 16 UStG",
+        "§ 18 UStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Nach § 18 Abs. 5a UStG",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__16.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__18.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "ust-verguetung-4a",
+      "name": "Antrag auf Umsatzsteuer-Vergütung nach § 4a UStG",
+      "vordruck_ids": [],
+      "steuerart": "umsatzsteuer",
+      "typ": "antrag",
+      "wer_muss_abgeben": "Steuerbegünstigte Körperschaften u. a. mit Vergütungsanspruch.",
+      "rechtsgrundlage": [
+        "§ 4a UStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Antragsfrist nach § 4a UStG",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__4a.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "ustva",
+      "name": "Umsatzsteuer-Voranmeldung",
+      "vordruck_ids": [
+        "USt 1 A"
+      ],
+      "steuerart": "umsatzsteuer",
+      "typ": "anmeldung",
+      "wer_muss_abgeben": "Unternehmer (§ 18 Abs. 1, 2 UStG); Voranmeldungszeitraum Monat/Quartal nach § 18 Abs. 2 UStG.",
+      "rechtsgrundlage": [
+        "§ 18 UStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC); Pflicht zur elektronischen Übermittlung",
+      "haeufigkeit_frist": "Voranmeldungszeitraum; Frist § 18 Abs. 1 UStG (10. Tag nach Ablauf), Dauerfristverlängerung § 46 UStDV",
+      "zugehoerige_anlagen": [
+        "ust-dauerfrist"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__18.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "ust-dauerfrist",
+      "name": "Dauerfristverlängerung / Sondervorauszahlung (monatlich bzw. vierteljährlich)",
+      "vordruck_ids": [
+        "USt 1 H"
+      ],
+      "steuerart": "umsatzsteuer",
+      "typ": "antrag",
+      "wer_muss_abgeben": "Unternehmer, die die Abgabefrist der UStVA um einen Monat verlängern wollen.",
+      "rechtsgrundlage": [
+        "§ 18 UStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Antrag; Fristen nach UStDV (§§ 46 ff.)",
+      "zugehoerige_anlagen": [
+        "ustva"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht; Vordruckkürzel USt 1 H nicht gegen Vordruck geprüft.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__18.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "zm",
+      "name": "Zusammenfassende Meldung",
+      "vordruck_ids": [],
+      "steuerart": "umsatzsteuer",
+      "typ": "anmeldung",
+      "wer_muss_abgeben": "Unternehmer mit innergemeinschaftlichen Lieferungen/Leistungen (§ 18a UStG).",
+      "rechtsgrundlage": [
+        "§ 18a UStG"
+      ],
+      "abgabeweg": "BZSt Online-Portal bzw. ELSTER",
+      "haeufigkeit_frist": "Meldezeitraum nach § 18a UStG",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__18a.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "ust-fahrzeuglieferung",
+      "name": "Meldung bei innergemeinschaftlichen Lieferungen neuer Fahrzeuge",
+      "vordruck_ids": [],
+      "steuerart": "umsatzsteuer",
+      "typ": "mitteilung",
+      "wer_muss_abgeben": "Lieferer neuer Fahrzeuge in das übrige Gemeinschaftsgebiet (§ 18c UStG).",
+      "rechtsgrundlage": [
+        "§ 18c UStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Frist nach § 18c UStG",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__18c.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "lst-anmeldung",
+      "name": "Lohnsteuer-Anmeldung",
+      "vordruck_ids": [],
+      "steuerart": "lohnsteuer",
+      "typ": "anmeldung",
+      "wer_muss_abgeben": "Arbeitgeber (§ 38 EStG).",
+      "rechtsgrundlage": [
+        "§ 41a EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC); Pflicht elektronisch",
+      "haeufigkeit_frist": "Anmeldezeitraum nach § 41a Abs. 2 EStG",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__41a.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "lstb",
+      "name": "Lohnsteuerbescheinigung",
+      "vordruck_ids": [],
+      "steuerart": "lohnsteuer",
+      "typ": "mitteilung",
+      "wer_muss_abgeben": "Arbeitgeber (§ 41b EStG).",
+      "rechtsgrundlage": [
+        "§ 41b EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Nach § 41b EStG; Übermittlungsweg und Versionsstände (bis 2025/ab 2026) siehe ELSTER-Übersicht",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht; siehe DE/elster/elsterlohn-lstb.md.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__41b.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "kapertst-anmeldung",
+      "name": "Kapitalertragsteuer-Anmeldung nach Einkommensteuergesetz",
+      "vordruck_ids": [],
+      "steuerart": "kapitalertragsteuer",
+      "typ": "anmeldung",
+      "wer_muss_abgeben": "Schuldner/Abzugsverpflichtete von Kapitalerträgen (§ 44 EStG).",
+      "rechtsgrundlage": [
+        "§ 44 EStG",
+        "§ 45a EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Nach § 44 Abs. 1 EStG (Abführung bis zum 10. des Folgemonats)",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__44.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__45a.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "kapertst-anmeldung-invstg",
+      "name": "Kapitalertragsteuer-Anmeldung nach Investmentsteuergesetz",
+      "vordruck_ids": [],
+      "steuerart": "kapitalertragsteuer",
+      "typ": "anmeldung",
+      "wer_muss_abgeben": "Abzugsverpflichtete bei Investmenterträgen.",
+      "rechtsgrundlage": [
+        "§ 50 InvStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Nach InvStG (Vorschrift im Vordruck prüfen)",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht („Kapitalertragsteuer-Anmeldung nach Investmentsteuergesetz“); Rechtsgrundlage nicht Satz für Satz geprüft.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/invstg_2018/__50.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "abzugsteuer-50a",
+      "name": "Anmeldung über den Steuerabzug nach § 50a EStG",
+      "vordruck_ids": [],
+      "steuerart": "abzugsteuer",
+      "typ": "anmeldung",
+      "wer_muss_abgeben": "Vergütungsschuldner bei beschränkt steuerpflichtigen Künstlern, Sportlern, Lizenzgebern u. a.; Anmeldung beim BZSt.",
+      "rechtsgrundlage": [
+        "§ 50a EStG",
+        "§ 73e EStDV"
+      ],
+      "abgabeweg": "BZSt Online-Portal (nicht ELSTER-Portal)",
+      "haeufigkeit_frist": "Vierteljährlich nach § 73e EStDV",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": false,
+      "hinweis": "Regelverfahren nicht in ELSTER-Übersicht, Weg nicht amtlich geprüft.",
+      "quellen": [
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__50a.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estdv_1955/__73e.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "abzugsteuer-50a-abs7",
+      "name": "Anmeldung über den Steuerabzug zur Sicherung des Steueranspruchs bei beschränkt Steuerpflichtigen (§ 50a Abs. 7 EStG)",
+      "vordruck_ids": [],
+      "steuerart": "abzugsteuer",
+      "typ": "anmeldung",
+      "wer_muss_abgeben": "Finanzamtlich angeordneter Sicherungsabzug gegenüber beschränkt Steuerpflichtigen.",
+      "rechtsgrundlage": [
+        "§ 50a EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Nach Anordnung des Finanzamts",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__50a.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "bauabzug-48a",
+      "name": "Anmeldung über den Steuerabzug bei Bauleistungen",
+      "vordruck_ids": [],
+      "steuerart": "abzugsteuer",
+      "typ": "anmeldung",
+      "wer_muss_abgeben": "Leistungsempfänger von Bauleistungen (Unternehmer/juristische Personen des öffentlichen Rechts).",
+      "rechtsgrundlage": [
+        "§ 48a EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Vierteljährlich nach § 48a Abs. 1 EStG",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht; Antrag auf Erstattung nach § 48c Abs. 2 EStG separat.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__48a.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "erbschaftsteuererklaerung",
+      "name": "Erbschaftsteuererklärung",
+      "vordruck_ids": [],
+      "steuerart": "erbschaft_schenkungsteuer",
+      "typ": "erklaerung",
+      "wer_muss_abgeben": "Erwerber von Todes wegen auf Aufforderung des Finanzamts; Anzeigepflicht § 30 ErbStG.",
+      "rechtsgrundlage": [
+        "§ 30 ErbStG",
+        "§ 31 ErbStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Anzeige binnen drei Monaten (§ 30 ErbStG); Erklärung nach Aufforderung (§ 31 ErbStG)",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht; Vordruckkürzel („Erb 1 …“) nicht belegt.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/erbstg_1974/__30.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/erbstg_1974/__31.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "schenkungsteuererklaerung",
+      "name": "Schenkungsteuererklärung",
+      "vordruck_ids": [],
+      "steuerart": "erbschaft_schenkungsteuer",
+      "typ": "erklaerung",
+      "wer_muss_abgeben": "Beschenkte/Schenker bei Schenkung unter Lebenden; Anzeigepflicht § 30 ErbStG.",
+      "rechtsgrundlage": [
+        "§ 30 ErbStG",
+        "§ 31 ErbStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Anzeige binnen drei Monaten (§ 30 ErbStG); Erklärung nach Aufforderung (§ 31 ErbStG)",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht; Vordruckkürzel nicht belegt.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/erbstg_1974/__30.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/erbstg_1974/__31.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "grundsteuer-bundesmodell",
+      "name": "Erklärung zur Feststellung der Grundsteuerwerte (Bundesmodell, andere Bundesländer)",
+      "vordruck_ids": [
+        "GW 1",
+        "GW 2"
+      ],
+      "steuerart": "grundsteuer",
+      "typ": "feststellungserklaerung",
+      "wer_muss_abgeben": "Eigentümer von Grundbesitz in Ländern mit Bundesmodell; Hauptfeststellung/Neuerklärung bei Änderungen.",
+      "rechtsgrundlage": [
+        "§ 228 BewG",
+        "§ 181 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC); Pflicht elektronisch",
+      "haeufigkeit_frist": "Hauptfeststellungszeitpunkte nach BewG; keine Fristdaten geführt",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": false,
+      "hinweis": "ELSTER führt „Grundsteuer für andere Bundesländer“; Vordruckkürzel GW 1/GW 2 aus Auftragsvorgabe, nicht belegt.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/bewg/__228.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__181.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "grundsteuer-landesmodelle",
+      "name": "Grundsteuererklärung nach Landesmodell (BW, BY, HH, HE, NI)",
+      "vordruck_ids": [],
+      "steuerart": "grundsteuer",
+      "typ": "feststellungserklaerung",
+      "wer_muss_abgeben": "Eigentümer von Grundbesitz in Baden-Württemberg, Bayern, Hamburg, Hessen, Niedersachsen.",
+      "rechtsgrundlage": [
+        "Landesgrundsteuergesetze der Länder"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Nach Landesrecht",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "ELSTER führt je Land einen eigenen Eintrag; Rechtsgrundlagen je Land nicht erfasst.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "grundsteuer-aenderungsanzeige",
+      "name": "Grundsteueränderungsanzeige (je Landesmodell bzw. Bundesmodell)",
+      "vordruck_ids": [],
+      "steuerart": "grundsteuer",
+      "typ": "mitteilung",
+      "wer_muss_abgeben": "Eigentümer bei Änderungen der Verhältnisse (Eigentum, Nutzung, Fläche).",
+      "rechtsgrundlage": [
+        "§ 228 BewG",
+        "§ 181 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Nach Landes-/Bundesrecht",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "ELSTER führt Änderungsanzeigen für BW, BY, HH, HE, NI und andere Länder.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/bewg/__228.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__181.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "bewg-feststellungen",
+      "name": "Feststellungen nach dem Bewertungsgesetz (Bedarfsbewertung u. a.)",
+      "vordruck_ids": [],
+      "steuerart": "bewertung",
+      "typ": "feststellungserklaerung",
+      "wer_muss_abgeben": "Erwerber/Beteiligte bei Erb-/Schenkungsfällen mit Grundbesitz, Betriebsvermögen, Anteilen (§ 151 BewG).",
+      "rechtsgrundlage": [
+        "§ 151 BewG"
+      ],
+      "abgabeweg": "nicht in ELSTER-Übersicht; Papier/Vordrucke der Länder",
+      "haeufigkeit_frist": "Nach Aufforderung des Finanzamts",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": false,
+      "hinweis": "Nicht belegt; Platzhalter für Ebene-1-Planung.",
+      "quellen": [
+        {
+          "url": "https://www.gesetze-im-internet.de/bewg/__151.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "astg-18",
+      "name": "Gesonderte und einheitliche Feststellung nach § 18 AStG",
+      "vordruck_ids": [],
+      "steuerart": "aussensteuer",
+      "typ": "feststellungserklaerung",
+      "wer_muss_abgeben": "Inländische Gesellschafter von Zwischengesellschaften/Auslandsgesellschaften (Hinzurechnungsbesteuerung).",
+      "rechtsgrundlage": [
+        "§ 18 AStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Nach § 18 AStG i. V. m. § 149 AO",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht; Vordruckkürzel („ASt 1 B“) nicht belegt.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/astg/__18.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "astg-6-mitteilung",
+      "name": "Mitteilung nach § 6 AStG (Wegzugsbesteuerung)",
+      "vordruck_ids": [],
+      "steuerart": "aussensteuer",
+      "typ": "mitteilung",
+      "wer_muss_abgeben": "Steuerpflichtige mit gestundeter Wegzugsteuer.",
+      "rechtsgrundlage": [
+        "§ 6 AStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Jährliche Bestätigung/Ereignismitteilung nach § 6 AStG",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/AStG/formulardaten-mitteilung-6-astg.md"
+      },
+      "verifiziert": false,
+      "hinweis": "Bezug auf Repo-Auswertung (BMF-Schreiben v. 12.12.2025); nicht erneut am Vordruck geprüft.",
+      "quellen": [
+        {
+          "url": "https://www.gesetze-im-internet.de/astg/__6.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "catalog://Steuerformulare/aussteu/wegzug/034514",
+          "stand": "2026-08-31"
+        }
+      ]
+    },
+    {
+      "id": "invstg-51",
+      "name": "Gesonderte und einheitliche Feststellung von Besteuerungsgrundlagen nach § 51 InvStG",
+      "vordruck_ids": [],
+      "steuerart": "investmentsteuer",
+      "typ": "feststellungserklaerung",
+      "wer_muss_abgeben": "Investmentfonds/Verwahrstellen und Feststellungsbeteiligte.",
+      "rechtsgrundlage": [
+        "§ 51 InvStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Nach § 51 InvStG",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht; siehe DE/elster/invstg51-feststellung-anhang.md.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/invstg_2018/__51.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "invstg-56-5",
+      "name": "Gesonderte Feststellung des Gewinns aus der fiktiven Veräußerung von Alt-Anteilen zum 31.12.2017",
+      "vordruck_ids": [
+        "InvSt VG"
+      ],
+      "steuerart": "investmentsteuer",
+      "typ": "feststellungserklaerung",
+      "wer_muss_abgeben": "Anleger mit Alt-Anteilen.",
+      "rechtsgrundlage": [
+        "§ 56 InvStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Nach § 56 Abs. 5 InvStG",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/invstg_2018/__56.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "erfassung-einzelunternehmen",
+      "name": "Fragebogen zur steuerlichen Erfassung für Einzelunternehmen",
+      "vordruck_ids": [],
+      "steuerart": "verfahren_erfassung",
+      "typ": "erfassung",
+      "wer_muss_abgeben": "Beginn einer gewerblichen/selbständigen/land- und forstwirtschaftlichen Tätigkeit bzw. Gründung; Auslandsgesellschaften mit Inlandsbezug.",
+      "rechtsgrundlage": [
+        "§ 138 AO"
+      ],
+      "abgabeweg": "ELSTER-Portal (Formular-UI); keine ERiC-Doku im Repo",
+      "haeufigkeit_frist": "Einmalig bei Eröffnung/Gründung; Frist nach § 138 Abs. 1 AO",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/AO/formulardaten-roherfassung.md"
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht; Feldkatalog/Pflichtlogik siehe DE/AO/formulardaten-roherfassung.md und DE/elster/erfassungsformulare.json.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__138.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "erfassung-kapg",
+      "name": "Fragebogen zur steuerlichen Erfassung: Kapitalgesellschaft bzw. Genossenschaft",
+      "vordruck_ids": [],
+      "steuerart": "verfahren_erfassung",
+      "typ": "erfassung",
+      "wer_muss_abgeben": "Beginn einer gewerblichen/selbständigen/land- und forstwirtschaftlichen Tätigkeit bzw. Gründung; Auslandsgesellschaften mit Inlandsbezug.",
+      "rechtsgrundlage": [
+        "§ 138 AO"
+      ],
+      "abgabeweg": "ELSTER-Portal (Formular-UI); keine ERiC-Doku im Repo",
+      "haeufigkeit_frist": "Einmalig bei Eröffnung/Gründung; Frist nach § 138 Abs. 1 AO",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/AO/formulardaten-roherfassung.md"
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht; Feldkatalog/Pflichtlogik siehe DE/AO/formulardaten-roherfassung.md und DE/elster/erfassungsformulare.json.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__138.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "erfassung-persg",
+      "name": "Fragebogen zur steuerlichen Erfassung: Personengesellschaft / -gemeinschaft",
+      "vordruck_ids": [],
+      "steuerart": "verfahren_erfassung",
+      "typ": "erfassung",
+      "wer_muss_abgeben": "Beginn einer gewerblichen/selbständigen/land- und forstwirtschaftlichen Tätigkeit bzw. Gründung; Auslandsgesellschaften mit Inlandsbezug.",
+      "rechtsgrundlage": [
+        "§ 138 AO"
+      ],
+      "abgabeweg": "ELSTER-Portal (Formular-UI); keine ERiC-Doku im Repo",
+      "haeufigkeit_frist": "Einmalig bei Eröffnung/Gründung; Frist nach § 138 Abs. 1 AO",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/AO/formulardaten-roherfassung.md"
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht; Feldkatalog/Pflichtlogik siehe DE/AO/formulardaten-roherfassung.md und DE/elster/erfassungsformulare.json.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__138.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "erfassung-auslandskoerperschaft",
+      "name": "Fragebogen zur steuerlichen Erfassung: Körperschaft nach ausländischem Recht",
+      "vordruck_ids": [],
+      "steuerart": "verfahren_erfassung",
+      "typ": "erfassung",
+      "wer_muss_abgeben": "Beginn einer gewerblichen/selbständigen/land- und forstwirtschaftlichen Tätigkeit bzw. Gründung; Auslandsgesellschaften mit Inlandsbezug.",
+      "rechtsgrundlage": [
+        "§ 138 AO"
+      ],
+      "abgabeweg": "ELSTER-Portal (Formular-UI); keine ERiC-Doku im Repo",
+      "haeufigkeit_frist": "Einmalig bei Eröffnung/Gründung; Frist nach § 138 Abs. 1 AO",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/AO/formulardaten-roherfassung.md"
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht; Feldkatalog/Pflichtlogik siehe DE/AO/formulardaten-roherfassung.md und DE/elster/erfassungsformulare.json.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__138.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "erfassung-verein",
+      "name": "Fragebogen zur steuerlichen Erfassung: Verein oder andere Körperschaft des privaten Rechts",
+      "vordruck_ids": [],
+      "steuerart": "verfahren_erfassung",
+      "typ": "erfassung",
+      "wer_muss_abgeben": "Beginn einer gewerblichen/selbständigen/land- und forstwirtschaftlichen Tätigkeit bzw. Gründung; Auslandsgesellschaften mit Inlandsbezug.",
+      "rechtsgrundlage": [
+        "§ 138 AO"
+      ],
+      "abgabeweg": "ELSTER-Portal (Formular-UI); keine ERiC-Doku im Repo",
+      "haeufigkeit_frist": "Einmalig bei Eröffnung/Gründung; Frist nach § 138 Abs. 1 AO",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht; im Repo (erfassungsformulare.json) noch nicht abgebildet.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__138.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "bzst2-138-ao",
+      "name": "Mitteilung über Sachverhalte mit Auslandsbezug (BZSt2)",
+      "vordruck_ids": [
+        "BZSt2"
+      ],
+      "steuerart": "verfahren_erfassung",
+      "typ": "mitteilung",
+      "wer_muss_abgeben": "Steuerpflichtige mit Auslandsbeteiligungen/-betrieben (§ 138 Abs. 2 AO).",
+      "rechtsgrundlage": [
+        "§ 138 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Frist nach § 138 Abs. 5 AO",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/AO/formulardaten-roherfassung.md"
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht; Feldkatalog in DE/AO/formulardaten-roherfassung.md.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__138.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "widnr-mitteilung",
+      "name": "Mitteilung der Wirtschafts-Identifikationsnummer (W-IdNr.), erneute Mitteilung",
+      "vordruck_ids": [
+        "W-IdNr."
+      ],
+      "steuerart": "verfahren_erfassung",
+      "typ": "mitteilung",
+      "wer_muss_abgeben": "Wirtschaftlich Tätige bei Mitteilung der W-IdNr.",
+      "rechtsgrundlage": [
+        "§ 139c AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Nach Aufforderung",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/AO/formulardaten-widnr-erneute-mitteilung.md"
+      },
+      "verifiziert": false,
+      "hinweis": "Bezug auf Repo-Auswertung (DE/AO/quellen/FRM_WIdNr_erneute_Mitteilung.xml); nicht in ELSTER-Übersicht geprüft.",
+      "quellen": [
+        {
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__139c.html",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "mindeststeuererklaerung",
+      "name": "Mindeststeuererklärung",
+      "vordruck_ids": [],
+      "steuerart": "sonstige",
+      "typ": "erklaerung",
+      "wer_muss_abgeben": "Gruppenträger/Geschäftseinheiten großer Unternehmensgruppen nach dem Mindeststeuergesetz.",
+      "rechtsgrundlage": [
+        "MinStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Nach MinStG",
+      "zugehoerige_anlagen": [],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "verifiziert": true,
+      "hinweis": "Bestätigt in ELSTER-Formularübersicht; Rechtsgrundlagen-Paragrafen nicht erfasst.",
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare",
+          "stand": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "anlage-sonstiges",
+      "name": "Anlage Sonstiges – Sonstige Angaben und Anträge",
+      "vordruck_ids": [
+        "Anlage Sonstiges"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Je nach Sachverhalt; Anwendungsbereich laut Anleitung zum Vordruck (nicht im Katalog geführt).",
+      "rechtsgrundlage": [],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=035008_25",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „016 - Anlage Sonstiges (2025) - Sonstige Angaben und Anträge“ (Vordruck 2025, ID 035008_25). Rechtsgrundlage/Anwendungsbereich nicht gegen die Anleitung geprüft."
+    },
+    {
+      "id": "anlage-fw",
+      "name": "Anlage FW – Förderung des Wohneigentums",
+      "vordruck_ids": [
+        "Anlage FW"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Je nach Sachverhalt; Anwendungsbereich laut Anleitung zum Vordruck (nicht im Katalog geführt).",
+      "rechtsgrundlage": [],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034022_25",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „030 - Anlage FW (2025) - zur Förderung des Wohneigentums“ (Vordruck 2025, ID 034022_25). Rechtsgrundlage/Anwendungsbereich nicht gegen die Anleitung geprüft."
+    },
+    {
+      "id": "anlage-n-gre",
+      "name": "Anlage N-Gre – Grenzgänger",
+      "vordruck_ids": [
+        "Anlage N-Gre"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Je nach Sachverhalt; Anwendungsbereich laut Anleitung zum Vordruck (nicht im Katalog geführt).",
+      "rechtsgrundlage": [],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034049_25",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „058 - Anlage N-Gre 2025 Grenzgänger“ (Vordruck 2025, ID 034049_25). Rechtsgrundlage/Anwendungsbereich nicht gegen die Anleitung geprüft."
+    },
+    {
+      "id": "anlage-av13a",
+      "name": "Anlage AV13a",
+      "vordruck_ids": [
+        "Anlage AV13a"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Je nach Sachverhalt; Anwendungsbereich laut Anleitung zum Vordruck (nicht im Katalog geführt).",
+      "rechtsgrundlage": [],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=035001_25",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „053 - Anlage AV13a (2025)“ (Vordruck 2025, ID 035001_25). Rechtsgrundlage/Anwendungsbereich nicht gegen die Anleitung geprüft."
+    },
+    {
+      "id": "anlage-32c",
+      "name": "Anlage 32c – Tarifermäßigung bei Einkünften aus Land- und Forstwirtschaft",
+      "vordruck_ids": [
+        "Anlage 32c"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Je nach Sachverhalt; Anwendungsbereich laut Anleitung zum Vordruck (nicht im Katalog geführt).",
+      "rechtsgrundlage": [
+        "§ 32c EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=035015_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__32c.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „051 - Anlage 32c (2025) – Tarifermäßigung bei Einkünften aus Land- und Forstwirtschaft“ (Vordruck 2025, ID 035015_25). Rechtsgrundlage/Anwendungsbereich nicht gegen die Anleitung geprüft."
+    },
+    {
+      "id": "anlage-34b",
+      "name": "Anlage 34b – Einkünfte aus außerordentlichen Holznutzungen",
+      "vordruck_ids": [
+        "Anlage 34b"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Je nach Sachverhalt; Anwendungsbereich laut Anleitung zum Vordruck (nicht im Katalog geführt).",
+      "rechtsgrundlage": [
+        "§ 34b EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=035005_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__34b.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „120 – Anlage 34b (2025) – Einkünfte aus außerordentlichen Holznutzungen nach § 34b EStG“ (Vordruck 2025, ID 035005_25). Rechtsgrundlage/Anwendungsbereich nicht gegen die Anleitung geprüft."
+    },
+    {
+      "id": "anlage-zinsschranke",
+      "name": "Anlage Zinsschranke",
+      "vordruck_ids": [
+        "Anlage Zinsschranke"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Je nach Sachverhalt; Anwendungsbereich laut Anleitung zum Vordruck (nicht im Katalog geführt).",
+      "rechtsgrundlage": [
+        "§ 4h EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034097_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__4h.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „125 - Anlage Zinsschranke (2025)“ (Vordruck 2025, ID 034097_25). Rechtsgrundlage/Anwendungsbereich nicht gegen die Anleitung geprüft. Auch Anlage FG-Zinsschranke (ESt 1 D) / FE-Zinsschranke (ESt 1 B) beachten."
+    },
+    {
+      "id": "anlage-v-fewo",
+      "name": "Anlage V-FeWo – Einkünfte aus Vermietung von Ferienwohnungen",
+      "vordruck_ids": [
+        "Anlage V-FeWo"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Eigentümer/Vermieter; Abgrenzung zur Anlage V laut Anleitung zum Vordruck.",
+      "rechtsgrundlage": [
+        "§ 21 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/EStG/2025/anlage-v-fewo/"
+      },
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034032f_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__21.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „081 - Anlage V-FeWo (2025)“ (Vordruck 2025, ID 034032f_25). Rechtsgrundlage nicht gegen die Anleitung geprüft."
+    },
+    {
+      "id": "anlage-v-sonstige",
+      "name": "Anlage V-Sonstige – Sonstige Einkünfte aus Vermietung und Verpachtung",
+      "vordruck_ids": [
+        "Anlage V-Sonstige"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Eigentümer/Vermieter; Abgrenzung zur Anlage V laut Anleitung zum Vordruck.",
+      "rechtsgrundlage": [
+        "§ 21 EStG"
+      ],
+      "abgabeweg": "Mit dem Hauptvordruck (ELSTER/ERiC)",
+      "haeufigkeit_frist": "Mit der ESt-Erklärung; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "est1a"
+      ],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/EStG/2025/anlage-v-sonstige/"
+      },
+      "quellen": [
+        {
+          "url": "https://www.formulare-bfinv.de/ffw/action/invoke.do?id=034032s_25",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__21.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt: FMS-Titel „082 - Anlage V - Sonstige (2025)“ (Vordruck 2025, ID 034032s_25). Rechtsgrundlage nicht gegen die Anleitung geprüft."
+    },
+    {
+      "id": "anlage-luf",
+      "name": "Anlage LuF (zur Anlage EÜR)",
+      "vordruck_ids": [
+        "Anlage LuF"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Land-/Forstwirte mit Gewinnermittlung nach § 4 Abs. 3 EStG, soweit Richtbeträge für Weinbaubetriebe bzw. pauschale Betriebsausgaben für Holznutzungen nach § 51 EStDV geltend gemacht werden.",
+      "rechtsgrundlage": [
+        "§ 4 EStG",
+        "§ 51 EStDV",
+        "§ 60 EStDV"
+      ],
+      "abgabeweg": "ELSTER (ERiC); Übermittlungspflicht nach § 60 Abs. 4 EStDV",
+      "haeufigkeit_frist": "Mit der EÜR; Frist § 149 Abs. 2 AO",
+      "zugehoerige_anlagen": [
+        "anlage-euer"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Einkommensteuer/2025-08-29-anlage-EUER-2025.pdf?__blob=publicationFile&v=3",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estdv_1955/__51.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch BMF-Schreiben vom 29.08.2025 (Anlage EÜR 2025): „In der Anlage LuF können die Richtbeträge für Weinbaubetriebe und pauschale Betriebsausgaben für Holznutzungen nach § 51 EStDV geltend gemacht werden.“ Daneben gibt es Sonder- und Ergänzungsrechnungen für Mitunternehmerschaften (nicht einzeln geführt)."
+    },
+    {
+      "id": "anlage-fb",
+      "name": "Anlage FB – Angaben zu den Feststellungsbeteiligten",
+      "vordruck_ids": [
+        "Anlage FB"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-l",
+      "name": "Anlage FE-L – Einkünfte aus Land- und Forstwirtschaft",
+      "vordruck_ids": [
+        "Anlage FE-L"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 13 EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__13.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-g",
+      "name": "Anlage FE-G – Einkünfte aus Gewerbebetrieb",
+      "vordruck_ids": [
+        "Anlage FE-G"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 15 EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__15.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-s",
+      "name": "Anlage FE-S – Einkünfte aus selbständiger Arbeit",
+      "vordruck_ids": [
+        "Anlage FE-S"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 18 EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__18.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-kap",
+      "name": "Anlage FE-KAP – Aufteilung Kapitalvermögen / Anrechnung von Steuern",
+      "vordruck_ids": [
+        "Anlage FE-KAP"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 20 EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__20.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-kap-inv",
+      "name": "Anlage FE-KAP-INV – Investmenterträge ohne inländischen Steuerabzug",
+      "vordruck_ids": [
+        "Anlage FE-KAP-INV"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 20 EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__20.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-v",
+      "name": "Anlage FE-V – Einkünfte aus Vermietung und Verpachtung",
+      "vordruck_ids": [
+        "Anlage FE-V"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 21 EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__21.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-v-objekt",
+      "name": "Anlage FE-V-Objekt",
+      "vordruck_ids": [
+        "Anlage FE-V-Objekt"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 21 EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__21.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-v-fewo",
+      "name": "Anlage FE-V-FeWo",
+      "vordruck_ids": [
+        "Anlage FE-V-FeWo"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 21 EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__21.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-v-sonstige",
+      "name": "Anlage FE-V-Sonstige",
+      "vordruck_ids": [
+        "Anlage FE-V-Sonstige"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 21 EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__21.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-so",
+      "name": "Anlage FE-SO – Sonstige Einkünfte",
+      "vordruck_ids": [
+        "Anlage FE-SO"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 22 EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__22.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-sonstiges",
+      "name": "Anlage FE-Sonstiges",
+      "vordruck_ids": [
+        "Anlage FE-Sonstiges"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-steuerbeguenstigungen",
+      "name": "Anlage FE-Steuerbegünstigungen (§§ 10f, 10g EStG)",
+      "vordruck_ids": [
+        "Anlage FE-Steuerbegünstigungen"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 10f EStG",
+        "§ 10g EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__10f.html",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__10g.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-energetische-massnahmen",
+      "name": "Anlage FE-Energetische Maßnahmen (§ 35c EStG)",
+      "vordruck_ids": [
+        "Anlage FE-Energetische Maßnahmen"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 35c EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__35c.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-zinsschranke",
+      "name": "Anlage FE-Zinsschranke",
+      "vordruck_ids": [
+        "Anlage FE-Zinsschranke"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 4h EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__4h.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-34b",
+      "name": "Anlage FE-34b – Einkünfte aus außerordentlichen Holznutzungen",
+      "vordruck_ids": [
+        "Anlage FE-34b"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 34b EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__34b.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-l-aus",
+      "name": "Anlage FE-L-AUS – Ausländische Einkünfte und Steuern Land- und Forstwirtschaft",
+      "vordruck_ids": [
+        "Anlage FE-L-AUS"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-g-aus",
+      "name": "Anlage FE-G-AUS – Ausländische Einkünfte und Steuern Gewerbebetrieb",
+      "vordruck_ids": [
+        "Anlage FE-G-AUS"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-s-aus",
+      "name": "Anlage FE-S-AUS – Ausländische Einkünfte und Steuern selbständige Arbeit",
+      "vordruck_ids": [
+        "Anlage FE-S-AUS"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-v-aus",
+      "name": "Anlage FE-V-AUS – Ausländische Einkünfte und Steuern Vermietung und Verpachtung",
+      "vordruck_ids": [
+        "Anlage FE-V-AUS"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-so-aus",
+      "name": "Anlage FE-SO-AUS – Ausländische Einkünfte und Steuern sonstige Einkünfte",
+      "vordruck_ids": [
+        "Anlage FE-SO-AUS"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-k",
+      "name": "Anlage FE-K (Körperschaften als Beteiligte)",
+      "vordruck_ids": [
+        "Anlage FE-K"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-k-bet",
+      "name": "Anlage FE-K-Bet (Körperschaften als Beteiligte)",
+      "vordruck_ids": [
+        "Anlage FE-K-Bet"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fe-ot",
+      "name": "Anlage FE-OT – Aufteilung bei Mitunternehmerschaften mit Organgesellschaften",
+      "vordruck_ids": [
+        "Anlage FE-OT"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Gesellschaften/Gemeinschaften bzw. Feststellungsbeteiligte im Rahmen der ESt 1 B (Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 181 AO",
+        "§ 14 KStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 B; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1b"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_2025",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_2025 (Anlagenübersicht ESt 1 B, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fg-l",
+      "name": "Anlage FG-L – Einkünfte aus Land- und Forstwirtschaft",
+      "vordruck_ids": [
+        "Anlage FG-L"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Einzelunternehmer im Rahmen der ESt 1 D (je Betrieb/Tätigkeit; Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 13 EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 D; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1d"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_95_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__13.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_95_2025 (Anlagenübersicht ESt 1 D, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fg-g",
+      "name": "Anlage FG-G – Einkünfte aus Gewerbebetrieb",
+      "vordruck_ids": [
+        "Anlage FG-G"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Einzelunternehmer im Rahmen der ESt 1 D (je Betrieb/Tätigkeit; Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 15 EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 D; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1d"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_95_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__15.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_95_2025 (Anlagenübersicht ESt 1 D, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fg-s",
+      "name": "Anlage FG-S – Einkünfte aus selbständiger Arbeit",
+      "vordruck_ids": [
+        "Anlage FG-S"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Einzelunternehmer im Rahmen der ESt 1 D (je Betrieb/Tätigkeit; Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 18 EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 D; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1d"
+      ],
+      "status": {
+        "wert": "schema_vorhanden",
+        "pfad": "DE/EStG/2025/anlage-fg-s/"
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_95_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__18.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_95_2025 (Anlagenübersicht ESt 1 D, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fg-sonstiges",
+      "name": "Anlage FG-Sonstiges – Spenden, De-minimis, § 7b EStG, anzurechnende Steuern, § 3a EStG, Familienstiftungen",
+      "vordruck_ids": [
+        "Anlage FG-Sonstiges"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Einzelunternehmer im Rahmen der ESt 1 D (je Betrieb/Tätigkeit; Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 D; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1d"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_95_2025",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_95_2025 (Anlagenübersicht ESt 1 D, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fg-34b",
+      "name": "Anlage FG-34b – Einkünfte aus außerordentlichen Holznutzungen",
+      "vordruck_ids": [
+        "Anlage FG-34b"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Einzelunternehmer im Rahmen der ESt 1 D (je Betrieb/Tätigkeit; Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 34b EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 D; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1d"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_95_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__34b.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_95_2025 (Anlagenübersicht ESt 1 D, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fg-zinsschranke",
+      "name": "Anlage FG-Zinsschranke – Betriebsausgabenabzug für Zinsaufwendungen",
+      "vordruck_ids": [
+        "Anlage FG-Zinsschranke"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Einzelunternehmer im Rahmen der ESt 1 D (je Betrieb/Tätigkeit; Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO",
+        "§ 4h EStG"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 D; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1d"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_95_2025",
+          "stand": "2026-12-16"
+        },
+        {
+          "url": "https://www.gesetze-im-internet.de/estg/__4h.html",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_95_2025 (Anlagenübersicht ESt 1 D, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fg-l-aus",
+      "name": "Anlage FG-L-AUS – Ausländische Einkünfte und Steuern Land- und Forstwirtschaft",
+      "vordruck_ids": [
+        "Anlage FG-L-AUS"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Einzelunternehmer im Rahmen der ESt 1 D (je Betrieb/Tätigkeit; Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 D; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1d"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_95_2025",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_95_2025 (Anlagenübersicht ESt 1 D, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fg-g-aus",
+      "name": "Anlage FG-G-AUS – Ausländische Einkünfte und Steuern Gewerbebetrieb",
+      "vordruck_ids": [
+        "Anlage FG-G-AUS"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Einzelunternehmer im Rahmen der ESt 1 D (je Betrieb/Tätigkeit; Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 D; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1d"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_95_2025",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_95_2025 (Anlagenübersicht ESt 1 D, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fg-s-aus",
+      "name": "Anlage FG-S-AUS – Ausländische Einkünfte und Steuern selbständige Arbeit",
+      "vordruck_ids": [
+        "Anlage FG-S-AUS"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Einzelunternehmer im Rahmen der ESt 1 D (je Betrieb/Tätigkeit; Voraussetzungen laut Anleitung zum Vordruck).",
+      "rechtsgrundlage": [
+        "§ 180 AO"
+      ],
+      "abgabeweg": "ELSTER (ERiC)",
+      "haeufigkeit_frist": "Mit der ESt 1 D; Abgabefrist VZ 2025: 31.07.2026 (ELSTER-Hilfe)",
+      "zugehoerige_anlagen": [
+        "est1d"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_95_2025",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Amtlich belegt durch ELSTER-Hilfe help_fein_95_2025 (Anlagenübersicht ESt 1 D, VZ 2025). Aufbau und Abgabepflicht der Anlage nicht einzeln gegen den Vordruck geprüft."
+    },
+    {
+      "id": "anlage-fg",
+      "name": "Anlage FG (bis VZ 2024) – ab VZ 2025 entfallen",
+      "vordruck_ids": [
+        "Anlage FG"
+      ],
+      "steuerart": "einkommensteuer",
+      "typ": "anlage",
+      "wer_muss_abgeben": "Bis VZ 2024: Einzelunternehmer im Rahmen der ESt 1 D. Ab VZ 2025 entfallen.",
+      "rechtsgrundlage": [
+        "§ 180 AO"
+      ],
+      "abgabeweg": "–",
+      "haeufigkeit_frist": "–",
+      "zugehoerige_anlagen": [
+        "est1d"
+      ],
+      "status": {
+        "wert": "geplant",
+        "pfad": null
+      },
+      "quellen": [
+        {
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_95_2025",
+          "stand": "2026-12-16"
+        }
+      ],
+      "verifiziert": true,
+      "hinweis": "Entfallen ab VZ 2025: Laut ELSTER-Hilfe (Gegenüberstellung bisher/neu) ersetzt durch FG-L, FG-G, FG-S, FG-Sonstiges, FG-34b, FG-Zinsschranke und FG-L/G/S-AUS. Kein Schema; nur Befund in DE/EStG/2025/anlage-fg/README.md. Auch „Anlage Corona-Hilfen“ ist entfallen."
+    }
+  ]
+}

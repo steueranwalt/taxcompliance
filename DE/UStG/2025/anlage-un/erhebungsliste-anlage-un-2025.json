@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "vz": 2025,
+  "formular_id": "anlage-un",
+  "feldkatalog": "feldkatalog-anlage-un-2025.json",
+  "stand": "2026-12-16",
+  "fragen": [
+    {
+      "id": "a_steuernummer",
+      "block": "A. Allgemeine Angaben",
+      "frage": "Wie lautet die dem im Ausland ansässigen Unternehmer zugeteilte deutsche Steuernummer (bzw. die Wirtschafts-Identifikationsnummer, falls bereits zugeteilt)?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "speist_felder": [
+        "z01_steuernummer",
+        "z02_wirtschafts_idnr"
+      ],
+      "belege": [
+        "Zuteilungsschreiben des zuständigen Finanzamts",
+        "Umsatzsteuer-Voranmeldung"
+      ],
+      "erlaeuterung": "Für im Ausland ansässige Unternehmer ist ein bestimmtes Finanzamt zentral zuständig; Auskunft beim BZSt."
+    },
+    {
+      "id": "a_bankverbindung",
+      "block": "A. Allgemeine Angaben",
+      "frage": "Auf welches Konto sollen Steuererstattungen überwiesen werden (IBAN; bei Konten außerhalb des EWR zusätzlich BIC; Name der Bank und Ort; bei Konten außerhalb SEPA die Kontonummer)?",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "wenn eine Erstattung zu erwarten ist; Erstattungen erfolgen nur unbar",
+      "speist_felder": [
+        "z03_iban",
+        "z04_bic",
+        "z05_name_geldinstitut",
+        "z06_kontonummer"
+      ],
+      "belege": [
+        "Kontoauszug / Bankbestätigung mit IBAN"
+      ]
+    },
+    {
+      "id": "a_kontoinhaber",
+      "block": "A. Allgemeine Angaben",
+      "frage": "Ist der Unternehmer selbst Kontoinhaber? Falls nicht: Name des Kontoinhabers.",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "wenn Bankverbindung angegeben",
+      "speist_felder": [
+        "z07_kontoinhaber_ist_unternehmer",
+        "z07_name_kontoinhaber"
+      ],
+      "belege": [
+        "Kontoauszug"
+      ]
+    },
+    {
+      "id": "a_bevollmaechtigter",
+      "block": "A. Allgemeine Angaben",
+      "frage": "Wurde ein Bevollmächtigter (§ 80 AO) für die steuerlichen Pflichten und/oder ein inländischer Empfangsbevollmächtigter (§ 123 AO) für die Zustellung von Schriftstücken bestellt?",
+      "antworttyp": "ja_nein",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "speist_felder": [
+        "z08_bevollmaechtigter_par80",
+        "z08_empfangsbevollmaechtigter_par123"
+      ],
+      "belege": [
+        "Vollmacht",
+        "Bestellung des Empfangsbevollmächtigten"
+      ],
+      "erlaeuterung": "Beide Möglichkeiten sind getrennt ankreuzbar."
+    },
+    {
+      "id": "a_bevollmaechtigter_daten",
+      "block": "A. Allgemeine Angaben",
+      "frage": "Wie lauten Name, Anschrift (Straße, Hausnummer, PLZ, Ort oder Postfach) und Telefonnummer des Bevollmächtigten bzw. Empfangsbevollmächtigten?",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "wenn ein Bevollmächtigter oder Empfangsbevollmächtigter bestellt ist",
+      "speist_felder": [
+        "z09_name_bevollmaechtigter",
+        "z10_strasse",
+        "z11_hausnummer",
+        "z11_hausnummerzusatz",
+        "z11_adressergaenzung",
+        "z12_plz",
+        "z12_ort",
+        "z13_plz_postfach",
+        "z13_postfach",
+        "z14_telefon"
+      ],
+      "belege": [
+        "Vollmacht"
+      ]
+    },
+    {
+      "id": "a_unterschrift_bevollmaechtigter",
+      "block": "A. Allgemeine Angaben",
+      "frage": "Wird die Umsatzsteuererklärung vom Bevollmächtigten unterschrieben (z. B. weil der Unternehmer längere Zeit abwesend ist; Voraussetzungen des § 150 Abs. 3 AO)?",
+      "antworttyp": "ja_nein",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn ein Bevollmächtigter bestellt ist",
+      "speist_felder": [
+        "z16_unterschrift_durch_bevollmaechtigten"
+      ],
+      "belege": [
+        "Vollmacht mit Unterschriftsermächtigung"
+      ]
+    },
+    {
+      "id": "b_vorsteuerverguetung",
+      "block": "B. Vorsteuer-Vergütungsverfahren",
+      "frage": "Wurde für 2025 die Vorsteuer-Vergütung in einem besonderen Verfahren beim Bundeszentralamt für Steuern (§ 18 Abs. 9 UStG, §§ 59–61a UStDV) beantragt?",
+      "antworttyp": "ja_nein",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "speist_felder": [
+        "z17_kz870_vorsteuerverguetung_bzst"
+      ],
+      "belege": [
+        "Vergütungsantrag / Bescheid des BZSt"
+      ],
+      "erlaeuterung": "Wenn Ja: Rechnungs- und Einfuhrbelege im Original beifügen; im Abschnitt I der USt 2 A nur nicht bereits vergütete Vorsteuer erklären."
+    },
+    {
+      "id": "c_befoerderungseinzelbesteuerung",
+      "block": "C. Anrechenbare Beträge",
+      "frage": "Wurde bei grenzüberschreitenden Personenbeförderungen Umsatzsteuer im Verfahren der Beförderungseinzelbesteuerung (§ 16 Abs. 5 UStG) an den Zoll gezahlt? Wie hoch war der Betrag insgesamt?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Beförderungseinzelbesteuerung",
+      "speist_felder": [
+        "z18_kz888_befoerderungseinzelbesteuerung"
+      ],
+      "belege": [
+        "Durchschriften der Umsatzsteuererklärungen (Vordruckmuster 2603) mit Steuerquittungen der Zolldienststellen"
+      ],
+      "erlaeuterung": "Betrag in Euro und Cent; Belege gesondert übermitteln. Der Betrag wird in Zeile 117 der USt 2 A übernommen."
+    },
+    {
+      "id": "d_fernverkaeufe",
+      "block": "D. Ergänzende Angaben zu Umsätzen",
+      "frage": "Haben Sie 2025 Waren aus dem übrigen EU-Gebiet an Privatkunden in Deutschland versandt, die im Inland besteuert werden (innergemeinschaftliche Fernverkäufe, § 3c UStG)? Netto-Umsätze (ohne die im OSS erklärten Umsätze).",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Fernverkäufen nach Deutschland, die nicht über § 18j UStG (OSS) erklärt werden",
+      "speist_felder": [
+        "z19_kz898_ig_fernverkaeufe_3c"
+      ],
+      "belege": [
+        "Ausgangsrechnungen",
+        "Versandnachweise",
+        "OSS-Erklärungen (zur Abgrenzung)"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro; Umsätze aus dem besonderen Besteuerungsverfahren (§ 18j UStG) nicht eintragen."
+    }
+  ]
+}

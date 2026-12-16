@@ -1,0 +1,451 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/steueranwalt/taxcompliance/DE/EStG/2025/est1a/est1a-2025.schema.json",
+  "title": "ESt 1 A 2025 – Datensatz zum Ausfüllen des Hauptvordrucks",
+  "description": "Ein Datensatz je Einkommensteuererklärung (Hauptvordruck ESt 1 A, VZ 2025). Properties entsprechen den Feld-IDs aus feldkatalog-est1a-2025.json. Zeilen / Kz gelten nur für VZ 2025. Betragsfelder in vollen EUR. Mitwirkungsfelder (Z. 39, 40): Kanzleivorgabe: leer lassen (Korrektur 13.12.2026). Keine Mandatsdaten.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "z01_est_erklaerung": {
+      "description": "Z. 1: Einkommensteuererklärung – Bedingung: Mindestens ein Kästchen in den Zeilen 1 bis 3 ankreuzen (je nach abzugebender Erklärung / beantragter Leistung)",
+      "type": "boolean"
+    },
+    "z01_arbeitnehmer_sparzulage": {
+      "description": "Z. 1: Festsetzung der Arbeitnehmer-Sparzulage – Laut Anleitung in Zeile 1 anzukreuzen, wenn der Antrag auf Arbeitnehmer-Sparzulage gestellt wird (siehe Zeile 34). – Bedingung: Mindestens ein Kästchen in den Zeilen 1 bis 3 ankreuzen (je nach abzugebender Erklärung / beantragter Leistung)",
+      "type": "boolean"
+    },
+    "z02_kirchensteuer_kapitalertraege": {
+      "description": "Z. 2: Erklärung zur Festsetzung der Kirchensteuer auf Kapitalerträge – Laut Anleitung in Zeile 2 anzukreuzen (z. B. bei Sperrvermerk zur Kirchensteuer auf Kapitalerträge). – Bedingung: Mindestens ein Kästchen in den Zeilen 1 bis 3 ankreuzen (je nach abzugebender Erklärung / beantragter Leistung)",
+      "type": "boolean"
+    },
+    "z02_verlustvortrag_feststellung": {
+      "description": "Z. 2: Erklärung zur Feststellung des verbleibenden Verlustvortrags – Bedingung: Mindestens ein Kästchen in den Zeilen 1 bis 3 ankreuzen (je nach abzugebender Erklärung / beantragter Leistung)",
+      "type": "boolean"
+    },
+    "z03_mobilitaetspraemie": {
+      "description": "Z. 3: Festsetzung der Mobilitätsprämie – Laut Anleitung zusätzlich Anlage Mobilitätsprämie ausfüllen und einreichen. – Bedingung: Mindestens ein Kästchen in den Zeilen 1 bis 3 ankreuzen (je nach abzugebender Erklärung / beantragter Leistung)",
+      "type": "boolean"
+    },
+    "z04_steuernummer": {
+      "description": "Z. 4: Steuernummer – Ziffernanzahl der Steuernummer ist im Vordruck nicht vorgegeben; Schema erlaubt 10 bis 13 Ziffern (nicht amtlich belegt). – Bedingung: Soweit bereits vergeben (bei erstmaliger Abgabe ggf. noch nicht vorhanden)",
+      "type": "string",
+      "pattern": "^[0-9]{10,13}$"
+    },
+    "z05_finanzamt": {
+      "description": "Z. 5: An das Finanzamt",
+      "type": "string"
+    },
+    "z06_bisheriges_finanzamt": {
+      "description": "Z. 6: Bei Wohnsitzwechsel: bisheriges Finanzamt – Bedingung: Nur bei Wohnsitzwechsel",
+      "type": "string"
+    },
+    "z07_telefon_rueckfragen": {
+      "description": "Z. 7: Telefonische Rückfragen tagsüber unter Nummer",
+      "type": "string"
+    },
+    "z08_idnr_a": {
+      "description": "Z. 8: Identifikationsnummer – Person: Steuerpflichtige Person / Ehemann / Person A. 11 Ziffern.",
+      "type": "string",
+      "pattern": "^[0-9]{11}$"
+    },
+    "z08_geburtsdatum_a": {
+      "description": "Z. 8: Geburtsdatum – Person: Steuerpflichtige Person / Ehemann / Person A.",
+      "type": "string",
+      "format": "date"
+    },
+    "z08_sterbedatum_a": {
+      "description": "Z. 8: im Sterbefall: Sterbedatum – Person: Steuerpflichtige Person / Ehemann / Person A. Laut Anleitung zusätzlich Aufstellung der Erben und ggf. Kopie des Erbscheins einreichen und in Zeile 37 eine „1“ eintragen. – Bedingung: Nur im Sterbefall",
+      "type": "string",
+      "format": "date"
+    },
+    "z09_name_a": {
+      "description": "Z. 9: Name – Person: Steuerpflichtige Person / Ehemann / Person A.",
+      "type": "string"
+    },
+    "z10_vorname_a": {
+      "description": "Z. 10: Vorname – Person: Steuerpflichtige Person / Ehemann / Person A.",
+      "type": "string"
+    },
+    "z11_titel_a": {
+      "description": "Z. 11: Titel, akademischer Grad – Person: Steuerpflichtige Person / Ehemann / Person A.",
+      "type": "string"
+    },
+    "z11_religion_a": {
+      "description": "Z. 11: Religion am 31.12.2025 – Person: Steuerpflichtige Person / Ehemann / Person A. Religionsschlüssel: Evangelisch = EV, Römisch-Katholisch = RK, nicht kirchensteuerpflichtig = VD, weitere laut Anleitung (u. a. AK, FA, FB, FG, FM, FS, IB, IL, IS, IW, JD, JH). Maßgebend ist der Schlüssel am 31.12.2025.",
+      "type": "string"
+    },
+    "z12_beruf_a": {
+      "description": "Z. 12: Ausgeübter Beruf – Person: Steuerpflichtige Person / Ehemann / Person A.",
+      "type": "string"
+    },
+    "z12_religionsaenderung_a": {
+      "description": "Z. 12: Änderung der Religion im Jahr 2025 – Person: Steuerpflichtige Person / Ehemann / Person A. – Bedingung: Nur wenn sich die Religionszugehörigkeit 2025 geändert hat",
+      "type": "string",
+      "enum": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "z13_strasse": {
+      "description": "Z. 13: Straße (derzeitige Adresse)",
+      "type": "string"
+    },
+    "z14_hausnummer": {
+      "description": "Z. 14: Hausnummer – Bedingung: Soweit vorhanden",
+      "type": "string"
+    },
+    "z14_hausnummerzusatz": {
+      "description": "Z. 14: Hausnummerzusatz – Bedingung: Soweit vorhanden",
+      "type": "string"
+    },
+    "z14_adressergaenzung": {
+      "description": "Z. 14: Adressergänzung",
+      "type": "string"
+    },
+    "z15_plz_inland": {
+      "description": "Z. 15: Postleitzahl (Inland) – Bedingung: Bei Anschrift im Inland (entweder Inland oder Ausland)",
+      "type": "string",
+      "pattern": "^[0-9]{5}$"
+    },
+    "z15_plz_ausland": {
+      "description": "Z. 15: Postleitzahl (Ausland) – Bedingung: Bei Anschrift im Ausland (entweder Inland oder Ausland)",
+      "type": "string"
+    },
+    "z16_wohnort": {
+      "description": "Z. 16: Wohnort",
+      "type": "string"
+    },
+    "z17_staat": {
+      "description": "Z. 17: Staat (falls Anschrift im Ausland) – Bedingung: Nur bei Anschrift im Ausland",
+      "type": "string"
+    },
+    "z18_verheiratet_seit": {
+      "description": "Z. 18: Verheiratet / Lebenspartnerschaft begründet seit dem – Bedingung: Nur bei verheirateten / verpartnerten Personen (Anleitung zu Zeile 18)",
+      "type": "string",
+      "format": "date"
+    },
+    "z18_verwitwet_seit": {
+      "description": "Z. 18: Verwitwet seit dem – Bedingung: Nur wenn die verheiratete / verpartnerte Person verstorben ist",
+      "type": "string",
+      "format": "date"
+    },
+    "z18_geschieden_seit": {
+      "description": "Z. 18: Geschieden / Lebenspartnerschaft aufgehoben seit dem – Bedingung: Nur bei Scheidung / Aufhebung; laut Anleitung zusätzlich Trennungsdatum im Feld „Dauernd getrennt lebend“ eintragen",
+      "type": "string",
+      "format": "date"
+    },
+    "z18_dauernd_getrennt_seit": {
+      "description": "Z. 18: Dauernd getrennt lebend (Tag der Trennung) – Bedingung: Nur bei dauernder Trennung (nicht bei nur vorübergehendem Getrenntleben)",
+      "type": "string",
+      "format": "date"
+    },
+    "z19_zusammenveranlagung": {
+      "description": "Z. 19: Zusammenveranlagung – Ohne Erklärung zur Veranlagungsart unterstellt das Finanzamt laut Anleitung Zusammenveranlagung. – Bedingung: Nur bei Ehegatten / Lebenspartnern, die 2025 im Inland zusammengelebt haben (Anleitung zu Zeile 19)",
+      "type": "boolean"
+    },
+    "z19_einzelveranlagung": {
+      "description": "Z. 19: Einzelveranlagung von Ehegatten / Lebenspartnern – Bei Einzelveranlagung gibt jede Person eine eigene Erklärung ab. – Bedingung: Nur bei Ehegatten / Lebenspartnern, die 2025 im Inland zusammengelebt haben (Anleitung zu Zeile 19)",
+      "type": "boolean"
+    },
+    "z19_guetergemeinschaft": {
+      "description": "Z. 19: Wir haben Gütergemeinschaft vereinbart – Bedingung: Nur bei Ehegatten / Lebenspartnern, die 2025 im Inland zusammengelebt haben (Anleitung zu Zeile 19)",
+      "type": "boolean"
+    },
+    "z20_idnr_b": {
+      "description": "Z. 20: Identifikationsnummer – Person: Ehefrau / Person B. 11 Ziffern. – Bedingung: Nur bei Zusammenveranlagung",
+      "type": "string",
+      "pattern": "^[0-9]{11}$"
+    },
+    "z20_geburtsdatum_b": {
+      "description": "Z. 20: Geburtsdatum – Person: Ehefrau / Person B. – Bedingung: Nur bei Zusammenveranlagung",
+      "type": "string",
+      "format": "date"
+    },
+    "z20_sterbedatum_b": {
+      "description": "Z. 20: im Sterbefall: Sterbedatum – Person: Ehefrau / Person B. Laut Anleitung zusätzlich Aufstellung der Erben und ggf. Kopie des Erbscheins einreichen und in Zeile 37 eine „1“ eintragen. – Bedingung: Nur im Sterbefall (und bei Zusammenveranlagung)",
+      "type": "string",
+      "format": "date"
+    },
+    "z21_name_b": {
+      "description": "Z. 21: Name – Person: Ehefrau / Person B. – Bedingung: Nur bei Zusammenveranlagung",
+      "type": "string"
+    },
+    "z22_vorname_b": {
+      "description": "Z. 22: Vorname – Person: Ehefrau / Person B. – Bedingung: Nur bei Zusammenveranlagung",
+      "type": "string"
+    },
+    "z23_titel_b": {
+      "description": "Z. 23: Titel, akademischer Grad – Person: Ehefrau / Person B. – Bedingung: Nur bei Zusammenveranlagung",
+      "type": "string"
+    },
+    "z23_religion_b": {
+      "description": "Z. 23: Religion am 31.12.2025 – Person: Ehefrau / Person B. Religionsschlüssel: Evangelisch = EV, Römisch-Katholisch = RK, nicht kirchensteuerpflichtig = VD, weitere laut Anleitung (u. a. AK, FA, FB, FG, FM, FS, IB, IL, IS, IW, JD, JH). Maßgebend ist der Schlüssel am 31.12.2025. – Bedingung: Nur bei Zusammenveranlagung",
+      "type": "string"
+    },
+    "z24_beruf_b": {
+      "description": "Z. 24: Ausgeübter Beruf – Person: Ehefrau / Person B. – Bedingung: Nur bei Zusammenveranlagung",
+      "type": "string"
+    },
+    "z24_religionsaenderung_b": {
+      "description": "Z. 24: Änderung der Religion im Jahr 2025 – Person: Ehefrau / Person B. – Bedingung: Nur wenn sich die Religionszugehörigkeit 2025 geändert hat",
+      "type": "string",
+      "enum": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "z25_strasse_b": {
+      "description": "Z. 25: Straße – Person: Ehefrau oder Person B. – Bedingung: Nur wenn die Anschrift von den Zeilen 13 bis 17 abweicht",
+      "type": "string"
+    },
+    "z26_hausnummer_b": {
+      "description": "Z. 26: Hausnummer – Person: Ehefrau oder Person B. – Bedingung: Nur wenn die Anschrift von den Zeilen 13 bis 17 abweicht",
+      "type": "string"
+    },
+    "z26_hausnummerzusatz_b": {
+      "description": "Z. 26: Hausnummerzusatz – Person: Ehefrau oder Person B. – Bedingung: Nur wenn die Anschrift von den Zeilen 13 bis 17 abweicht",
+      "type": "string"
+    },
+    "z26_adressergaenzung_b": {
+      "description": "Z. 26: Adressergänzung – Person: Ehefrau oder Person B. – Bedingung: Nur wenn die Anschrift von den Zeilen 13 bis 17 abweicht",
+      "type": "string"
+    },
+    "z27_plz_inland_b": {
+      "description": "Z. 27: Postleitzahl (Inland) – Person: Ehefrau oder Person B. – Bedingung: Nur wenn die Anschrift von den Zeilen 13 bis 17 abweicht (Inland)",
+      "type": "string",
+      "pattern": "^[0-9]{5}$"
+    },
+    "z27_plz_ausland_b": {
+      "description": "Z. 27: Postleitzahl (Ausland) – Person: Ehefrau oder Person B. – Bedingung: Nur wenn die Anschrift von den Zeilen 13 bis 17 abweicht (Ausland)",
+      "type": "string"
+    },
+    "z28_wohnort_b": {
+      "description": "Z. 28: Wohnort – Person: Ehefrau oder Person B. – Bedingung: Nur wenn die Anschrift von den Zeilen 13 bis 17 abweicht",
+      "type": "string"
+    },
+    "z29_staat_b": {
+      "description": "Z. 29: Staat (falls Anschrift im Ausland) – Person: Ehefrau oder Person B. – Bedingung: Nur wenn die abweichende Anschrift im Ausland liegt",
+      "type": "string"
+    },
+    "z30_iban_inland": {
+      "description": "Z. 30: IBAN (inländisches Geldinstitut) – Im Vordruck ist „DE“ vorgedruckt. – Bedingung: Entweder Zeile 30 oder Zeile 31 („Bankverbindung – Bitte stets angeben –“)",
+      "type": "string",
+      "pattern": "^DE[0-9]{20}$"
+    },
+    "z31_iban_ausland": {
+      "description": "Z. 31: IBAN (ausländisches Geldinstitut) – Bedingung: Entweder Zeile 30 oder Zeile 31 („Bankverbindung – Bitte stets angeben –“)",
+      "type": "string",
+      "pattern": "^[A-Z]{2}[0-9]{2}[A-Z0-9]{10,30}$"
+    },
+    "z32_bic_ausland": {
+      "description": "Z. 32: BIC zur IBAN des ausländischen Geldinstituts – Bedingung: Laut Anleitung zusätzlich bei Erstattungen in Länder außerhalb des EU- / EWR-Raums",
+      "type": "string",
+      "pattern": "^[A-Z0-9]{8}([A-Z0-9]{3})?$"
+    },
+    "z33_kontoinhaber_a": {
+      "description": "Z. 33: Kontoinhaber/-in: Steuerpflichtige Person / Ehemann / Person A – Bedingung: Kontoinhaber/-in angeben (Anleitung): Kästchen A, Kästchen B und / oder Name",
+      "type": "boolean"
+    },
+    "z33_kontoinhaber_b": {
+      "description": "Z. 33: Kontoinhaber/-in: Ehefrau / Person B – Bedingung: Kontoinhaber/-in angeben (Anleitung): Kästchen A, Kästchen B und / oder Name",
+      "type": "boolean"
+    },
+    "z33_kontoinhaber_name": {
+      "description": "Z. 33: oder: Name (im Fall der Abtretung bitte amtlichen Abtretungsvordruck einreichen) – Bedingung: Nur wenn der Kontoinhaber eine andere Person ist (z. B. Abtretung)",
+      "type": "string"
+    },
+    "z34_kz17_sparzulage_a": {
+      "description": "Z. 34, Kz 17: Für alle vom Anbieter und / oder Arbeitgeber übermittelten elektronischen Vermögensbildungsbescheinigungen wird die Festsetzung der Arbeitnehmer-Sparzulage beantragt. – Steuerpflichtige Person / Ehemann / Person A – 1 = Ja – Bedingung: Nur wenn der Antrag auf Festsetzung der Arbeitnehmer-Sparzulage gestellt wird",
+      "type": "boolean"
+    },
+    "z34_kz18_sparzulage_b": {
+      "description": "Z. 34, Kz 18: Für alle vom Anbieter und / oder Arbeitgeber übermittelten elektronischen Vermögensbildungsbescheinigungen wird die Festsetzung der Arbeitnehmer-Sparzulage beantragt. – Ehefrau / Person B – 1 = Ja – Bedingung: Nur wenn der Antrag auf Festsetzung der Arbeitnehmer-Sparzulage gestellt wird (und bei Person B)",
+      "type": "boolean"
+    },
+    "z35_kz120_ersatzleistungen_a": {
+      "description": "Z. 35, Kz 120: Einkommensersatzleistungen, die dem Progressionsvorbehalt unterliegen, z. B. Arbeitslosengeld, Elterngeld, Insolvenzgeld, Krankengeld, Mutterschaftsgeld, Verdienstausfallentschädigung (Infektionsschutzgesetz) – Steuerpflichtige Person / Ehemann / Person A – Ohne Beträge laut Zeile 20 der Anlage N. EUR, volle Euro. – Bedingung: e-Zeile: Daten liegen im Regelfall elektronisch vor; Eintrag nur nötig, wenn Leistungsbeträge nicht elektronisch übermittelt wurden oder abweichen (Anleitung zu Zeilen 35 und 36)",
+      "type": "integer"
+    },
+    "z35_kz121_ersatzleistungen_b": {
+      "description": "Z. 35, Kz 121: Einkommensersatzleistungen, die dem Progressionsvorbehalt unterliegen, z. B. Arbeitslosengeld, Elterngeld, Insolvenzgeld, Krankengeld, Mutterschaftsgeld, Verdienstausfallentschädigung (Infektionsschutzgesetz) – Ehefrau / Person B – Ohne Beträge laut Zeile 20 der Anlage N. EUR, volle Euro. – Bedingung: e-Zeile: Daten liegen im Regelfall elektronisch vor; Eintrag nur nötig, wenn Leistungsbeträge nicht elektronisch übermittelt wurden oder abweichen (Anleitung zu Zeilen 35 und 36)",
+      "type": "integer"
+    },
+    "z36_kz136_vergleichbar_a": {
+      "description": "Z. 36, Kz 136: Leistungen aus einem EU- / EWR-Staat oder der Schweiz, die mit Einkommensersatzleistungen i. S. d. Zeile 35 vergleichbar sind – Steuerpflichtige Person / Ehemann / Person A – Ohne Beträge laut Zeile 20 der Anlage N. EUR, volle Euro. – Bedingung: Nur bei vergleichbaren Leistungen aus einem EU- / EWR-Staat oder der Schweiz",
+      "type": "integer"
+    },
+    "z36_kz137_vergleichbar_b": {
+      "description": "Z. 36, Kz 137: Leistungen aus einem EU- / EWR-Staat oder der Schweiz, die mit Einkommensersatzleistungen i. S. d. Zeile 35 vergleichbar sind – Ehefrau / Person B – Ohne Beträge laut Zeile 20 der Anlage N. EUR, volle Euro. – Bedingung: Nur bei vergleichbaren Leistungen aus einem EU- / EWR-Staat oder der Schweiz",
+      "type": "integer"
+    },
+    "z37_kz500_ergaenzende_angaben": {
+      "description": "Z. 37, Kz 500: In dieser Steuererklärung – Laut Anleitung auch „1“ bei Sterbefall (Zeilen 8 / 20) und bei Empfangsvollmacht in Papierform. Der Vordruck nennt „Mehrfachauswahl“ nur für Wert 4. – Bedingung: Nur wenn einer der genannten Sachverhalte vorliegt; Sachverhalte dann in gesonderter Anlage „Ergänzende Angaben zur Steuererklärung“ erläutern",
+      "type": "string",
+      "enum": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "z39_mitwirkung_ja": {
+      "description": "Z. 39: Die Steuererklärung wurde unter Mitwirkung einer selbständig und eigenverantwortlich tätigen und zur Hilfeleistung in Steuersachen nach den §§ 3 und 4 des Steuerberatungsgesetzes befugten Person oder Vereinigung angefertigt. – Kanzleivorgabe: leer lassen (Korrektur 13.12.2026). 1 = Ja",
+      "type": "boolean"
+    },
+    "z40_mitgewirkt_hat": {
+      "description": "Z. 40: Bei der Anfertigung dieser Steuererklärung hat mitgewirkt: – Kanzleivorgabe: leer lassen (Korrektur 13.12.2026).",
+      "type": "string"
+    }
+  },
+  "required": [
+    "z05_finanzamt",
+    "z08_idnr_a",
+    "z08_geburtsdatum_a",
+    "z09_name_a",
+    "z10_vorname_a",
+    "z11_religion_a",
+    "z13_strasse",
+    "z16_wohnort"
+  ],
+  "allOf": [
+    {
+      "description": "Mindestens ein Kästchen in den Zeilen 1 bis 3.",
+      "anyOf": [
+        {
+          "required": [
+            "z01_est_erklaerung"
+          ],
+          "properties": {
+            "z01_est_erklaerung": {
+              "const": true
+            }
+          }
+        },
+        {
+          "required": [
+            "z01_arbeitnehmer_sparzulage"
+          ],
+          "properties": {
+            "z01_arbeitnehmer_sparzulage": {
+              "const": true
+            }
+          }
+        },
+        {
+          "required": [
+            "z02_kirchensteuer_kapitalertraege"
+          ],
+          "properties": {
+            "z02_kirchensteuer_kapitalertraege": {
+              "const": true
+            }
+          }
+        },
+        {
+          "required": [
+            "z02_verlustvortrag_feststellung"
+          ],
+          "properties": {
+            "z02_verlustvortrag_feststellung": {
+              "const": true
+            }
+          }
+        },
+        {
+          "required": [
+            "z03_mobilitaetspraemie"
+          ],
+          "properties": {
+            "z03_mobilitaetspraemie": {
+              "const": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "description": "Anschrift Person A: Postleitzahl Inland oder Ausland.",
+      "anyOf": [
+        {
+          "required": [
+            "z15_plz_inland"
+          ]
+        },
+        {
+          "required": [
+            "z15_plz_ausland"
+          ]
+        }
+      ]
+    },
+    {
+      "description": "Bankverbindung: IBAN inländisch oder ausländisch (Bitte stets angeben).",
+      "anyOf": [
+        {
+          "required": [
+            "z30_iban_inland"
+          ]
+        },
+        {
+          "required": [
+            "z31_iban_ausland"
+          ]
+        }
+      ]
+    },
+    {
+      "description": "Bei Zusammenveranlagung sind die Angaben zu Person B erforderlich.",
+      "if": {
+        "required": [
+          "z19_zusammenveranlagung"
+        ],
+        "properties": {
+          "z19_zusammenveranlagung": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "z20_idnr_b",
+          "z20_geburtsdatum_b",
+          "z21_name_b",
+          "z22_vorname_b",
+          "z23_religion_b"
+        ]
+      }
+    },
+    {
+      "description": "Bei Anschrift im Ausland: Staat.",
+      "if": {
+        "required": [
+          "z15_plz_ausland"
+        ]
+      },
+      "then": {
+        "required": [
+          "z17_staat"
+        ]
+      }
+    },
+    {
+      "description": "Zusammen- und Einzelveranlagung schließen sich aus.",
+      "not": {
+        "required": [
+          "z19_zusammenveranlagung",
+          "z19_einzelveranlagung"
+        ],
+        "properties": {
+          "z19_zusammenveranlagung": {
+            "const": true
+          },
+          "z19_einzelveranlagung": {
+            "const": true
+          }
+        }
+      }
+    }
+  ]
+}

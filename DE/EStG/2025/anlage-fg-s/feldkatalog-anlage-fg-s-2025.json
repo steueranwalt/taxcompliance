@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "vz": 2025,
+  "formular_id": "anlage-fg-s",
+  "vordruck": "Anlage FG-S",
+  "titel": "Einkünfte aus selbständiger Arbeit (Feststellung der Einkünfte)",
+  "steuerart": "Feststellung",
+  "stand": "2026-12-16",
+  "quellen": [
+    {
+      "id": "q_elster_hilfe",
+      "titel": "ELSTER-Hilfe: Anleitung zur Erklärung zur gesonderten Feststellung von Grundlagen für die Einkommensbesteuerung 2025",
+      "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fein_95_2025",
+      "stand": "VZ 2025 (Abgabefrist 31.07.2026)",
+      "abgerufen": "2026-12-16",
+      "art": "elster-hilfe"
+    },
+    {
+      "id": "q_elster_formular",
+      "titel": "ELSTER: Gesonderte Feststellung von Grundlagen für die Einkommensbesteuerung (ESt 1 D)",
+      "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fein95",
+      "stand": "VZ 2025",
+      "abgerufen": "2026-12-16",
+      "art": "elster-hilfe"
+    }
+  ],
+  "hinweise": [
+    "Teilweise Erfassung: der amtliche Vordruck 2025 (PDF) war nicht abrufbar; nur aus der ELSTER-Hilfe belegbare Angaben sind aufgenommen. Der Katalog ist NICHT vollständig.",
+    "Zeilenhinweise der ELSTER-Hilfe: Veräußerung Z. 12–14, § 6b Z. 22/23, stille Reserven Z. 24, § 34a Z. 34; alle weiteren Zeilen unbekannt.",
+    "Nachprüfung 2026-12-16: amtlicher Vordruck 2025 weder im FMS (ID-Scan 033000-036080) noch beim BMF/Internet-Archive auffindbar; Felder mit verifiziert=true sind nur aus der ELSTER-Hilfe 2025 belegt (Zeile+Inhalt)."
+  ],
+  "felder": [
+    {
+      "id": "nz_laufende_einkuenfte",
+      "abschnitt": "Laufende Einkünfte",
+      "zeile": null,
+      "kennzahl": null,
+      "bezeichnung": "Laufende Einkünfte (Gewinn) aus selbständiger Arbeit",
+      "datentyp": "betrag_eur",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "eric_pfad": null,
+      "verifiziert": false,
+      "quelle": "q_elster_hilfe",
+      "hinweis": "Vor Abzug ausländischer Steuern und vor Teilfreistellung nach §§ 20, 21 InvStG; Teileinkünfte zu 100 % (ELSTER-Hilfe). Zeilen/Kz und Feinaufteilung (Teileinkünfteverfahren, Teilfreistellung, Leistungsvergütungen) nicht belegt."
+    },
+    {
+      "id": "z12_14_veraeusserung_aufgabe",
+      "abschnitt": "Veräußerungsgewinn bei Veräußerung / Aufgabe",
+      "zeile": "12-14",
+      "kennzahl": null,
+      "bezeichnung": "Angaben zur Veräußerung / Aufgabe des ganzen Betriebs, eines Teilbetriebs oder eines Mitunternehmeranteils",
+      "datentyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Veräußerung oder Aufgabe",
+      "eric_pfad": null,
+      "verifiziert": true,
+      "quelle": "q_elster_hilfe",
+      "hinweis": "Zeile und Inhalt eindeutig in der ELSTER-Hilfe 2025 (help_fein_95_2025) belegt; amtlicher Vordruck nicht abrufbar, Wortlaut sinngemäß; Kz nicht belegt."
+    },
+    {
+      "id": "z22_veraeusserungsgewinne_6b",
+      "abschnitt": "Tarifbegünstigte Einkünfte / weitere Angaben",
+      "zeile": "22",
+      "kennzahl": null,
+      "bezeichnung": "Veräußerungsgewinne nach § 6b Abs. 1 oder Abs. 3 EStG (zu übertragen / überwachen)",
+      "datentyp": "betrag_eur",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei § 6b-Vorgängen; ohne den Teil nach § 6b Abs. 10 EStG",
+      "eric_pfad": null,
+      "verifiziert": true,
+      "quelle": "q_elster_hilfe",
+      "hinweis": "Zeile und Inhalt eindeutig in der ELSTER-Hilfe 2025 (help_fein_95_2025) belegt; amtlicher Vordruck nicht abrufbar, Wortlaut sinngemäß; Kz nicht belegt."
+    },
+    {
+      "id": "z23_veraeusserungsgewinne_6b_abs10",
+      "abschnitt": "Tarifbegünstigte Einkünfte / weitere Angaben",
+      "zeile": "23",
+      "kennzahl": null,
+      "bezeichnung": "Veräußerungsgewinne nach § 6b Abs. 10 EStG (zu übertragen / überwachen, auch bei Betriebsveräußerung/-aufgabe insgesamt)",
+      "datentyp": "betrag_eur",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei § 6b Abs. 10 EStG",
+      "eric_pfad": null,
+      "verifiziert": true,
+      "quelle": "q_elster_hilfe",
+      "hinweis": "Zeile und Inhalt eindeutig in der ELSTER-Hilfe 2025 (help_fein_95_2025) belegt; amtlicher Vordruck nicht abrufbar, Wortlaut sinngemäß; Kz nicht belegt."
+    },
+    {
+      "id": "z24_anteil_stille_reserven_rente",
+      "abschnitt": "Tarifbegünstigte Einkünfte / weitere Angaben",
+      "zeile": "24",
+      "kennzahl": null,
+      "bezeichnung": "Anteil an den nicht versteuerten stillen Reserven (Veräußerung Mitunternehmeranteil gegen Festpreis und Rente, Wahl nachträgliche Betriebseinnahmen)",
+      "datentyp": "betrag_eur",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Veräußerung eines Mitunternehmeranteils mit Festpreis und Leibrente/Zeitrente und entsprechender Wahl",
+      "eric_pfad": null,
+      "verifiziert": true,
+      "quelle": "q_elster_hilfe",
+      "hinweis": "Zeile und Inhalt eindeutig in der ELSTER-Hilfe 2025 (help_fein_95_2025) belegt; amtlicher Vordruck nicht abrufbar, Wortlaut sinngemäß; Kz nicht belegt."
+    },
+    {
+      "id": "z34_nachversteuerung_34a",
+      "abschnitt": "Nachversteuerung / Übertragung nach § 34a EStG",
+      "zeile": "34",
+      "kennzahl": null,
+      "bezeichnung": "Nachversteuerung / Übertragung des nachversteuerungspflichtigen Betrags nach § 34a EStG",
+      "datentyp": "betrag_eur",
+      "pflicht": "bedingt",
+      "bedingung": "Nur wenn Thesaurierungsbegünstigung nach § 34a EStG betroffen; bei mehreren Gründen einen einschlägigen Wert eintragen und im Hauptvordruck erläutern",
+      "eric_pfad": null,
+      "verifiziert": true,
+      "quelle": "q_elster_hilfe",
+      "hinweis": "Zeile und Inhalt eindeutig in der ELSTER-Hilfe 2025 (help_fein_95_2025) belegt; amtlicher Vordruck nicht abrufbar, Wortlaut sinngemäß; Kz nicht belegt."
+    }
+  ]
+}

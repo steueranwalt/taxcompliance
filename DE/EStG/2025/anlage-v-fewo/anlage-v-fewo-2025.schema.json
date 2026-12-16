@@ -1,0 +1,270 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/steueranwalt/taxcompliance/DE/EStG/2025/anlage-v-fewo/anlage-v-fewo-2025.schema.json",
+  "title": "Anlage V-FeWo 2025: Datensatz zum Ausfüllen",
+  "description": "Ein Datensatz für EINEN Vordruck Anlage V-FeWo (VZ 2025). Properties = Feld-IDs aus feldkatalog-anlage-v-fewo-2025.json plus das Kanzlei-Metadatum 'zuordnung' (kein Vordruckfeld).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "z01_name",
+    "z02_vorname",
+    "z03_steuernummer",
+    "zuordnung"
+  ],
+  "properties": {
+    "z01_name": {
+      "type": "string",
+      "description": "Z. 1, Kz –: Name"
+    },
+    "z02_vorname": {
+      "type": "string",
+      "description": "Z. 2, Kz –: Vorname"
+    },
+    "z03_steuernummer": {
+      "type": "string",
+      "pattern": "^[0-9]{10,13}$",
+      "description": "Z. 3, Kz –: Steuernummer"
+    },
+    "z03_lfd_nr_anlage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 3, Kz –: lfd. Nr. der Anlage. Bedingung: bei mehreren Anlagen V-FeWo"
+    },
+    "z04_lfd_nr_anlage_v": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 4, Kz –: zur Anlage V mit der laufenden Nummer. Bedingung: mindestens eine Ferienwohnung/kurzfristige Vermietung. Hinweis: Anleitung: «stets» die lfd. Nr. der zugehörigen Anlage V angeben"
+    },
+    "z05_aktenzeichen_grundsteuermessbescheid": {
+      "type": "string",
+      "description": "Z. 5, Kz –: Aktenzeichen laut Grundsteuermessbescheid (ohne Sonderzeichen) – bisher Einheitswert-Aktenzeichen –. Bedingung: mindestens eine Ferienwohnung/kurzfristige Vermietung. Hinweis: Anleitung: «stets» anzugeben"
+    },
+    "z06_bezeichnung": {
+      "type": "string",
+      "description": "Z. 6, Kz –: ggf. nähere Bezeichnung der Ferienwohnung / kurzfristigen Vermietung"
+    },
+    "z07_wohnflaeche_m2": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Z. 7, Kz –: Wohnfläche (in m²). Bedingung: mindestens eine Ferienwohnung/kurzfristige Vermietung. Hinweis: Anleitung: Fläche, die auf an wechselnde Feriengäste vermietete Fläche bzw. kurzfristig vermieteten Wohnraum entfällt; Zahlenformat nicht belegt"
+    },
+    "z08_selbstnutzung_2025": {
+      "type": "boolean",
+      "description": "Z. 8, Kz –: Wurde die Wohnung im Jahr 2025 auch selbst genutzt (hierzu zählt auch die unentgeltliche Überlassung an Dritte) und / oder war eine Selbstnutzung vorbehalten? (1 = Ja / 2 = Nein). Bedingung: mindestens eine Ferienwohnung/kurzfristige Vermietung"
+    },
+    "z09_tage_selbstnutzung": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 9, Kz –: Tage der Selbstnutzung (Anzahl). Bedingung: wenn die Wohnung selbst genutzt/unentgeltlich überlassen wurde oder Selbstnutzung vorbehalten war"
+    },
+    "z09_vermietungstage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 9, Kz –: Vermietungstage (Anzahl). Bedingung: wenn die Wohnung selbst genutzt/unentgeltlich überlassen wurde oder Selbstnutzung vorbehalten war"
+    },
+    "z09_leerstandstage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 9, Kz –: Leerstandstage (Anzahl). Bedingung: wenn die Wohnung selbst genutzt/unentgeltlich überlassen wurde oder Selbstnutzung vorbehalten war"
+    },
+    "z10_ortsuebliche_vermietungstage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 10, Kz –: Ortsübliche Vermietungstage (Anzahl) (Falls die Wohnung ausschließlich an wechselnde Feriengäste vermietet und in der übrigen Zeit hierfür bereit gehalten wurde). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "z11_vermittler_eigennutzung_ausgeschlossen": {
+      "type": "boolean",
+      "description": "Z. 11, Kz –: Wurde die Vermietung einem nicht nahe stehenden Vermittler (z. B. überregionaler Reiseveranstalter, Kurverwaltung) übertragen und ist eine Eigennutzung vertraglich für das gesamte Jahr ausgeschlossen? (1 = Ja / 2 = Nein). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "z12_naehe_selbst_genutzte_wohnung": {
+      "type": "boolean",
+      "description": "Z. 12, Kz –: Befindet sich die Ferienwohnung in Ihrem ansonsten selbst genutzten Zwei- oder Mehrfamilienhaus oder in unmittelbarer Nähe zur selbst genutzten Wohnung? (1 = Ja / 2 = Nein). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "z13_ort_mit_weiteren_selbst_genutzten_fewo": {
+      "type": "boolean",
+      "description": "Z. 13, Kz –: Befindet sich die Ferienwohnung in einem Ort, in dem sich eine oder weitere eigene Ferienwohnungen befinden, welche selbst genutzt wurden? (1 = Ja / 2 = Nein). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "z14_lfd_nr_anlage_v": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 14, Kz –: zur Anlage V mit der laufenden Nummer. Bedingung: für jede vorhandene Ferienwohnung/kurzfristig vermietete Wohnung. Hinweis: Anleitung: «stets» die lfd. Nr. der zugehörigen Anlage V angeben"
+    },
+    "z15_aktenzeichen_grundsteuermessbescheid": {
+      "type": "string",
+      "description": "Z. 15, Kz –: Aktenzeichen laut Grundsteuermessbescheid (ohne Sonderzeichen) – bisher Einheitswert-Aktenzeichen –. Bedingung: für jede vorhandene Ferienwohnung/kurzfristig vermietete Wohnung. Hinweis: Anleitung: «stets» anzugeben"
+    },
+    "z16_bezeichnung": {
+      "type": "string",
+      "description": "Z. 16, Kz –: ggf. nähere Bezeichnung der Ferienwohnung / kurzfristigen Vermietung"
+    },
+    "z17_wohnflaeche_m2": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Z. 17, Kz –: Wohnfläche (in m²). Bedingung: für jede vorhandene Ferienwohnung/kurzfristig vermietete Wohnung. Hinweis: Anleitung: Fläche, die auf an wechselnde Feriengäste vermietete Fläche bzw. kurzfristig vermieteten Wohnraum entfällt; Zahlenformat nicht belegt"
+    },
+    "z18_selbstnutzung_2025": {
+      "type": "boolean",
+      "description": "Z. 18, Kz –: Wurde die Wohnung im Jahr 2025 auch selbst genutzt (hierzu zählt auch die unentgeltliche Überlassung an Dritte) und / oder war eine Selbstnutzung vorbehalten? (1 = Ja / 2 = Nein). Bedingung: für jede vorhandene Ferienwohnung/kurzfristig vermietete Wohnung"
+    },
+    "z19_tage_selbstnutzung": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 19, Kz –: Tage der Selbstnutzung (Anzahl). Bedingung: wenn die Wohnung selbst genutzt/unentgeltlich überlassen wurde oder Selbstnutzung vorbehalten war"
+    },
+    "z19_vermietungstage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 19, Kz –: Vermietungstage (Anzahl). Bedingung: wenn die Wohnung selbst genutzt/unentgeltlich überlassen wurde oder Selbstnutzung vorbehalten war"
+    },
+    "z19_leerstandstage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 19, Kz –: Leerstandstage (Anzahl). Bedingung: wenn die Wohnung selbst genutzt/unentgeltlich überlassen wurde oder Selbstnutzung vorbehalten war"
+    },
+    "z20_ortsuebliche_vermietungstage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 20, Kz –: Ortsübliche Vermietungstage (Anzahl) (Falls die Wohnung ausschließlich an wechselnde Feriengäste vermietet und in der übrigen Zeit hierfür bereit gehalten wurde). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "z21_vermittler_eigennutzung_ausgeschlossen": {
+      "type": "boolean",
+      "description": "Z. 21, Kz –: Wurde die Vermietung einem nicht nahe stehenden Vermittler (z. B. überregionaler Reiseveranstalter, Kurverwaltung) übertragen und ist eine Eigennutzung vertraglich für das gesamte Jahr ausgeschlossen? (1 = Ja / 2 = Nein). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "z22_naehe_selbst_genutzte_wohnung": {
+      "type": "boolean",
+      "description": "Z. 22, Kz –: Befindet sich die Ferienwohnung in Ihrem ansonsten selbst genutzten Zwei- oder Mehrfamilienhaus oder in unmittelbarer Nähe zur selbst genutzten Wohnung? (1 = Ja / 2 = Nein). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "z23_ort_mit_weiteren_selbst_genutzten_fewo": {
+      "type": "boolean",
+      "description": "Z. 23, Kz –: Befindet sich die Ferienwohnung in einem Ort, in dem sich eine oder weitere eigene Ferienwohnungen befinden, welche selbst genutzt wurden? (1 = Ja / 2 = Nein). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "z24_lfd_nr_anlage_v": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 24, Kz –: zur Anlage V mit der laufenden Nummer. Bedingung: für jede vorhandene Ferienwohnung/kurzfristig vermietete Wohnung. Hinweis: Anleitung: «stets» die lfd. Nr. der zugehörigen Anlage V angeben"
+    },
+    "z25_aktenzeichen_grundsteuermessbescheid": {
+      "type": "string",
+      "description": "Z. 25, Kz –: Aktenzeichen laut Grundsteuermessbescheid (ohne Sonderzeichen) – bisher Einheitswert-Aktenzeichen –. Bedingung: für jede vorhandene Ferienwohnung/kurzfristig vermietete Wohnung. Hinweis: Anleitung: «stets» anzugeben"
+    },
+    "z26_bezeichnung": {
+      "type": "string",
+      "description": "Z. 26, Kz –: ggf. nähere Bezeichnung der Ferienwohnung / kurzfristigen Vermietung"
+    },
+    "z27_wohnflaeche_m2": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Z. 27, Kz –: Wohnfläche (in m²). Bedingung: für jede vorhandene Ferienwohnung/kurzfristig vermietete Wohnung. Hinweis: Anleitung: Fläche, die auf an wechselnde Feriengäste vermietete Fläche bzw. kurzfristig vermieteten Wohnraum entfällt; Zahlenformat nicht belegt"
+    },
+    "z28_selbstnutzung_2025": {
+      "type": "boolean",
+      "description": "Z. 28, Kz –: Wurde die Wohnung im Jahr 2025 auch selbst genutzt (hierzu zählt auch die unentgeltliche Überlassung an Dritte) und / oder war eine Selbstnutzung vorbehalten? (1 = Ja / 2 = Nein). Bedingung: für jede vorhandene Ferienwohnung/kurzfristig vermietete Wohnung"
+    },
+    "z29_tage_selbstnutzung": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 29, Kz –: Tage der Selbstnutzung (Anzahl). Bedingung: wenn die Wohnung selbst genutzt/unentgeltlich überlassen wurde oder Selbstnutzung vorbehalten war"
+    },
+    "z29_vermietungstage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 29, Kz –: Vermietungstage (Anzahl). Bedingung: wenn die Wohnung selbst genutzt/unentgeltlich überlassen wurde oder Selbstnutzung vorbehalten war"
+    },
+    "z29_leerstandstage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 29, Kz –: Leerstandstage (Anzahl). Bedingung: wenn die Wohnung selbst genutzt/unentgeltlich überlassen wurde oder Selbstnutzung vorbehalten war"
+    },
+    "z30_ortsuebliche_vermietungstage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 30, Kz –: Ortsübliche Vermietungstage (Anzahl) (Falls die Wohnung ausschließlich an wechselnde Feriengäste vermietet und in der übrigen Zeit hierfür bereit gehalten wurde). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "z31_vermittler_eigennutzung_ausgeschlossen": {
+      "type": "boolean",
+      "description": "Z. 31, Kz –: Wurde die Vermietung einem nicht nahe stehenden Vermittler (z. B. überregionaler Reiseveranstalter, Kurverwaltung) übertragen und ist eine Eigennutzung vertraglich für das gesamte Jahr ausgeschlossen? (1 = Ja / 2 = Nein). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "z32_naehe_selbst_genutzte_wohnung": {
+      "type": "boolean",
+      "description": "Z. 32, Kz –: Befindet sich die Ferienwohnung in Ihrem ansonsten selbst genutzten Zwei- oder Mehrfamilienhaus oder in unmittelbarer Nähe zur selbst genutzten Wohnung? (1 = Ja / 2 = Nein). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "z33_ort_mit_weiteren_selbst_genutzten_fewo": {
+      "type": "boolean",
+      "description": "Z. 33, Kz –: Befindet sich die Ferienwohnung in einem Ort, in dem sich eine oder weitere eigene Ferienwohnungen befinden, welche selbst genutzt wurden? (1 = Ja / 2 = Nein). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "z34_lfd_nr_anlage_v": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 34, Kz –: zur Anlage V mit der laufenden Nummer. Bedingung: für jede vorhandene Ferienwohnung/kurzfristig vermietete Wohnung. Hinweis: Anleitung: «stets» die lfd. Nr. der zugehörigen Anlage V angeben"
+    },
+    "z35_aktenzeichen_grundsteuermessbescheid": {
+      "type": "string",
+      "description": "Z. 35, Kz –: Aktenzeichen laut Grundsteuermessbescheid (ohne Sonderzeichen) – bisher Einheitswert-Aktenzeichen –. Bedingung: für jede vorhandene Ferienwohnung/kurzfristig vermietete Wohnung. Hinweis: Anleitung: «stets» anzugeben"
+    },
+    "z36_bezeichnung": {
+      "type": "string",
+      "description": "Z. 36, Kz –: ggf. nähere Bezeichnung der Ferienwohnung / kurzfristigen Vermietung"
+    },
+    "z37_wohnflaeche_m2": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Z. 37, Kz –: Wohnfläche (in m²). Bedingung: für jede vorhandene Ferienwohnung/kurzfristig vermietete Wohnung. Hinweis: Anleitung: Fläche, die auf an wechselnde Feriengäste vermietete Fläche bzw. kurzfristig vermieteten Wohnraum entfällt; Zahlenformat nicht belegt"
+    },
+    "z38_selbstnutzung_2025": {
+      "type": "boolean",
+      "description": "Z. 38, Kz –: Wurde die Wohnung im Jahr 2025 auch selbst genutzt (hierzu zählt auch die unentgeltliche Überlassung an Dritte) und / oder war eine Selbstnutzung vorbehalten? (1 = Ja / 2 = Nein). Bedingung: für jede vorhandene Ferienwohnung/kurzfristig vermietete Wohnung"
+    },
+    "z39_tage_selbstnutzung": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 39, Kz –: Tage der Selbstnutzung (Anzahl). Bedingung: wenn die Wohnung selbst genutzt/unentgeltlich überlassen wurde oder Selbstnutzung vorbehalten war"
+    },
+    "z39_vermietungstage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 39, Kz –: Vermietungstage (Anzahl). Bedingung: wenn die Wohnung selbst genutzt/unentgeltlich überlassen wurde oder Selbstnutzung vorbehalten war"
+    },
+    "z39_leerstandstage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 39, Kz –: Leerstandstage (Anzahl). Bedingung: wenn die Wohnung selbst genutzt/unentgeltlich überlassen wurde oder Selbstnutzung vorbehalten war"
+    },
+    "z40_ortsuebliche_vermietungstage": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Z. 40, Kz –: Ortsübliche Vermietungstage (Anzahl) (Falls die Wohnung ausschließlich an wechselnde Feriengäste vermietet und in der übrigen Zeit hierfür bereit gehalten wurde). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "z41_vermittler_eigennutzung_ausgeschlossen": {
+      "type": "boolean",
+      "description": "Z. 41, Kz –: Wurde die Vermietung einem nicht nahe stehenden Vermittler (z. B. überregionaler Reiseveranstalter, Kurverwaltung) übertragen und ist eine Eigennutzung vertraglich für das gesamte Jahr ausgeschlossen? (1 = Ja / 2 = Nein). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "z42_naehe_selbst_genutzte_wohnung": {
+      "type": "boolean",
+      "description": "Z. 42, Kz –: Befindet sich die Ferienwohnung in Ihrem ansonsten selbst genutzten Zwei- oder Mehrfamilienhaus oder in unmittelbarer Nähe zur selbst genutzten Wohnung? (1 = Ja / 2 = Nein). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "z43_ort_mit_weiteren_selbst_genutzten_fewo": {
+      "type": "boolean",
+      "description": "Z. 43, Kz –: Befindet sich die Ferienwohnung in einem Ort, in dem sich eine oder weitere eigene Ferienwohnungen befinden, welche selbst genutzt wurden? (1 = Ja / 2 = Nein). Bedingung: nur bei ausschließlicher Vermietung an wechselnde Feriengäste (keine Selbstnutzung)"
+    },
+    "zuordnung": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "identifikationsnummer",
+        "objekt_bezeichnung"
+      ],
+      "properties": {
+        "identifikationsnummer": {
+          "type": "string",
+          "pattern": "^[0-9]{11}$",
+          "description": "Steuerliche Identifikationsnummer (11 Ziffern) der Person (Person A), der die Einkünfte zugerechnet werden. In Beispielen nur fiktive Werte (z. B. 00000000000, «fiktiv»)."
+        },
+        "objekt_bezeichnung": {
+          "type": "string",
+          "description": "Freie Bezeichnung des Objekts bzw. der Beteiligung zur Unterscheidung mehrerer Anlagen."
+        }
+      },
+      "description": "Kanzlei-Metadatum, KEIN Vordruckfeld (nicht im Feldkatalog). Der Datensatz wird über diese Steuer-ID der Person zugeordnet. Die Anlage V-FeWo gehört zu einer Anlage V (laufende Nummer je Block); die Zuordnung erfolgt hier über die Steuer-ID."
+    }
+  }
+}

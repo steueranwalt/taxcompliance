@@ -1,0 +1,236 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/steueranwalt/taxcompliance/DE/schemas/erklaerung-feldkatalog.schema.json",
+  "title": "Feldkatalog einer deutschen Steuererklärung (je Vordruck und Veranlagungszeitraum)",
+  "description": "Gemeinsames Format für feldkatalog-<formular>-<vz>.json unter DE/EStG/<vz>/ und DE/UStG/<vz>/. Zeilen und Kennzahlen gelten nur für den angegebenen VZ. Nicht belegte Werte tragen verifiziert=false und werden im README unter 'unverifiziert' gelistet. Keine Mandats- oder Personendaten.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "vz",
+    "formular_id",
+    "vordruck",
+    "stand",
+    "quellen",
+    "felder"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "vz": {
+      "type": "integer",
+      "minimum": 2000,
+      "description": "Veranlagungszeitraum / Kalenderjahr des Vordrucks"
+    },
+    "formular_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Stabile ID, z. B. est1a, anlage-v, ust2a"
+    },
+    "vordruck": {
+      "type": "string",
+      "description": "Amtliche Bezeichnung, z. B. 'ESt 1 A', 'Anlage V', 'USt 2 A'"
+    },
+    "titel": {
+      "type": "string"
+    },
+    "steuerart": {
+      "type": "string",
+      "enum": [
+        "ESt",
+        "USt",
+        "GewSt",
+        "KSt",
+        "Feststellung",
+        "sonstige"
+      ]
+    },
+    "stand": {
+      "type": "string",
+      "format": "date",
+      "description": "Datum der Auswertung (YYYY-MM-DD)"
+    },
+    "quellen": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "titel",
+          "url",
+          "stand"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "titel": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "stand": {
+            "type": "string",
+            "description": "Stand/Version laut Quelle oder Abrufdatum"
+          },
+          "abgerufen": {
+            "type": "string",
+            "format": "date"
+          },
+          "art": {
+            "type": "string",
+            "enum": [
+              "vordruck",
+              "anleitung",
+              "elster-hilfe",
+              "bmf-schreiben",
+              "eric-doku",
+              "gesetz",
+              "sonstige"
+            ]
+          }
+        }
+      }
+    },
+    "hinweise": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "felder": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "abschnitt",
+          "zeile",
+          "kennzahl",
+          "bezeichnung",
+          "datentyp",
+          "pflicht",
+          "verifiziert",
+          "quelle"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$",
+            "description": "Stabile Feld-ID innerhalb des Formulars, z. B. z09_kz100_mieteinnahmen; dient als Property-Name im Formular-Schema"
+          },
+          "abschnitt": {
+            "type": "string"
+          },
+          "zeile": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Zeilennummer(n) im amtlichen Vordruck dieses VZ, z. B. '9' oder '31-33'; null wenn ohne Zeile"
+          },
+          "kennzahl": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Kennzahl laut Vordruck (ohne 'Kz'), null wenn keine"
+          },
+          "bezeichnung": {
+            "type": "string",
+            "description": "Feldbezeichnung wortgetreu wie im amtlichen Vordruck"
+          },
+          "datentyp": {
+            "type": "string",
+            "enum": [
+              "text",
+              "betrag_eur",
+              "betrag_eur_cent",
+              "ganzzahl",
+              "dezimal",
+              "prozent",
+              "datum",
+              "zeitraum",
+              "ja_nein",
+              "ankreuzfeld",
+              "auswahl",
+              "steuernummer",
+              "identifikationsnummer",
+              "iban",
+              "bic",
+              "staat",
+              "plz",
+              "anzahl"
+            ]
+          },
+          "auswahlwerte": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "wert",
+                "bezeichnung"
+              ],
+              "properties": {
+                "wert": {
+                  "type": "string"
+                },
+                "bezeichnung": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "pflicht": {
+            "type": "string",
+            "enum": [
+              "pflicht",
+              "optional",
+              "bedingt"
+            ]
+          },
+          "bedingung": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Bei pflicht=bedingt: wann das Feld auszufüllen ist"
+          },
+          "wiederholbar": {
+            "type": "boolean",
+            "description": "true, wenn das Feld je Objekt/Zeile/Person mehrfach vorkommt"
+          },
+          "berechnet": {
+            "type": "boolean",
+            "description": "true, wenn ELSTER den Wert errechnet (Summen-/Übertragsfelder)"
+          },
+          "eric_pfad": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Nur wenn aus öffentlich zugänglicher ERiC-/ELSTER-Doku belegt; sonst null"
+          },
+          "verifiziert": {
+            "type": "boolean",
+            "description": "false = Zeile, Kz oder Bezeichnung nicht am amtlichen Vordruck des VZ belegt"
+          },
+          "quelle": {
+            "type": "string",
+            "description": "id aus quellen[]"
+          },
+          "hinweis": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

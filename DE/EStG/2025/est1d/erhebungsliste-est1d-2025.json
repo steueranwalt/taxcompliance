@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "vz": 2025,
+  "formular_id": "est1d",
+  "feldkatalog": "feldkatalog-est1d-2025.json",
+  "stand": "2026-12-16",
+  "fragen": [
+    {
+      "id": "e_wid",
+      "block": "Betrieb",
+      "frage": "Wurde Ihrem Betrieb / Ihrer Tätigkeit bereits eine Wirtschafts-Identifikationsnummer (DE + 9 Ziffern) vom Bundeszentralamt für Steuern zugeteilt? Wenn ja, wie lautet sie?",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "speist_felder": [
+        "z03_wirtschafts_idnr"
+      ],
+      "belege": [
+        "Schreiben des BZSt zur W-IdNr"
+      ],
+      "bedingung": "Nur wenn zugeteilt",
+      "wiederholbar_je": "Betrieb"
+    },
+    {
+      "id": "e_betrieb",
+      "block": "Betrieb",
+      "frage": "Wie heißt Ihr Betrieb bzw. Ihre Tätigkeit, wo liegt er/sie (Anschrift) und um welche Art von Betrieb/Tätigkeit handelt es sich?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "speist_felder": [
+        "nz_betrieb_bezeichnung",
+        "nz_betrieb_anschrift",
+        "nz_betrieb_art"
+      ],
+      "belege": [
+        "Gewerbeanmeldung",
+        "Fragebogen zur steuerlichen Erfassung"
+      ],
+      "wiederholbar_je": "Betrieb"
+    },
+    {
+      "id": "e_wohnanschrift",
+      "block": "Person",
+      "frage": "Wie lautet Ihre private Wohnanschrift?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "speist_felder": [
+        "z13_23_wohnanschrift"
+      ],
+      "belege": [
+        "Meldebescheinigung (oder Personalausweis)"
+      ]
+    },
+    {
+      "id": "e_wohnsitz_fa",
+      "block": "Person",
+      "frage": "Welches Finanzamt ist für Ihren Wohnsitz zuständig und wie lauten Ihre dortige Steuernummer und Ihre steuerliche Identifikationsnummer?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "speist_felder": [
+        "z24_wohnsitzfinanzamt",
+        "z25_steuernummer_wohnsitz",
+        "z25_idnr"
+      ],
+      "belege": [
+        "letzter Einkommensteuerbescheid",
+        "Schreiben des Bundeszentralamts für Steuern zur IdNr"
+      ]
+    },
+    {
+      "id": "e_ergaenzend",
+      "block": "Ergänzende Angaben",
+      "frage": "Gibt es Besonderheiten, die Sie dem Finanzamt zusätzlich erläutern müssen (z. B. mehrere Gründe für Nachversteuerung nach § 34a EStG)? Bitte kurz beschreiben.",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "speist_felder": [
+        "z34_ergaenzende_angaben"
+      ],
+      "belege": [
+        "Bescheid über die Feststellung des nachversteuerungspflichtigen Betrags"
+      ],
+      "bedingung": "Nur bei mehreren § 34a-Gründen"
+    }
+  ]
+}

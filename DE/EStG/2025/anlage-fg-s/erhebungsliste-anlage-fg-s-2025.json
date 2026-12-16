@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "vz": 2025,
+  "formular_id": "anlage-fg-s",
+  "feldkatalog": "feldkatalog-anlage-fg-s-2025.json",
+  "stand": "2026-12-16",
+  "fragen": [
+    {
+      "id": "s_laufend",
+      "block": "Laufende Einkünfte",
+      "frage": "Wie hoch ist der Gewinn aus Ihrer selbständigen/freiberuflichen Tätigkeit 2025 (vor Abzug ausländischer Steuern)?",
+      "antworttyp": "betrag",
+      "pflicht": "pflicht",
+      "speist_felder": [
+        "nz_laufende_einkuenfte"
+      ],
+      "belege": [
+        "Einnahmenüberschussrechnung (EÜR) bzw. Bilanz mit Gewinn- und Verlustrechnung 2025"
+      ],
+      "wiederholbar_je": "Tätigkeit"
+    },
+    {
+      "id": "s_veraeusserung",
+      "block": "Veräußerung / Aufgabe",
+      "frage": "Haben Sie 2025 Ihren Betrieb, einen Teilbetrieb oder einen Mitunternehmeranteil veräußert oder aufgegeben? Wenn ja: Wann und mit welchem Ergebnis?",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "speist_felder": [
+        "z12_14_veraeusserung_aufgabe"
+      ],
+      "belege": [
+        "Kauf-/Übertragungsvertrag",
+        "Veräußerungsgewinnermittlung"
+      ],
+      "bedingung": "Nur bei Veräußerung/Aufgabe",
+      "wiederholbar_je": "Tätigkeit"
+    },
+    {
+      "id": "s_6b",
+      "block": "Besonderheiten",
+      "frage": "Haben Sie Gewinne aus dem Verkauf von Wirtschaftsgütern, die Sie auf neue Anschaffungen übertragen wollen (§ 6b EStG)? In welcher Höhe?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "speist_felder": [
+        "z22_veraeusserungsgewinne_6b",
+        "z23_veraeusserungsgewinne_6b_abs10"
+      ],
+      "belege": [
+        "Anlagenverzeichnis",
+        "6b-Rücklagenspiegel"
+      ],
+      "bedingung": "Nur bei § 6b-Vorgängen",
+      "wiederholbar_je": "Tätigkeit"
+    },
+    {
+      "id": "s_rente",
+      "block": "Besonderheiten",
+      "frage": "Haben Sie einen Mitunternehmeranteil gegen Festpreis und Rente verkauft und die Rente als nachträgliche Betriebseinnahme versteuern wollen? Wie hoch ist der Anteil an den stillen Reserven?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "speist_felder": [
+        "z24_anteil_stille_reserven_rente"
+      ],
+      "belege": [
+        "Anteilskaufvertrag mit Rentenvereinbarung"
+      ],
+      "bedingung": "Nur in diesem Sonderfall"
+    },
+    {
+      "id": "s_34a",
+      "block": "Thesaurierung",
+      "frage": "Haben Sie für nicht entnommene Gewinne die Begünstigung nach § 34a EStG genutzt und gibt es 2025 eine Nachversteuerung oder Übertragung? In welcher Höhe?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "speist_felder": [
+        "z34_nachversteuerung_34a"
+      ],
+      "belege": [
+        "Bescheid über die gesonderte Feststellung des nachversteuerungspflichtigen Betrags (Vorjahr)"
+      ],
+      "bedingung": "Nur bei § 34a EStG"
+    }
+  ]
+}
