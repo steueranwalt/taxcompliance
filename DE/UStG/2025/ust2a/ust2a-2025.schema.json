@@ -1,0 +1,739 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/steueranwalt/taxcompliance/DE/UStG/2025/ust2a/ust2a-2025.schema.json",
+  "title": "USt 2 A 2025 – Datensatz zum Ausfüllen",
+  "description": "Ein Datensatz zum Ausfüllen des Vordrucks USt 2 A, VZ 2025. Properties = Feld-IDs aus feldkatalog-ust2a-2025.json. Bedingte Pflichten stehen in den Beschreibungen, soweit nicht per if/then abgebildet. Berechnete Felder werden von ELSTER errechnet.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "z01_finanzamt": {
+      "description": "Z. 1, Kz –: An das Finanzamt",
+      "type": "string"
+    },
+    "z02_steuernummer": {
+      "description": "Z. 2, Kz –: Steuernummer",
+      "type": "string",
+      "pattern": "^[0-9]{10,13}$"
+    },
+    "z03_kz110_berichtigte_erklaerung": {
+      "description": "Z. 3, Kz 110: Berichtigte Steuererklärung",
+      "type": "boolean"
+    },
+    "z04_wirtschafts_idnr": {
+      "description": "Z. 4, Kz –: Wirtschafts-Identifikationsnummer",
+      "type": "string",
+      "pattern": "^(DE)?[0-9]+$"
+    },
+    "z05_name_unternehmer": {
+      "description": "Z. 5, Kz –: Name des Unternehmers",
+      "type": "string"
+    },
+    "z06_firmenname": {
+      "description": "Z. 6, Kz –: ggf. abweichender Firmenname",
+      "type": "string"
+    },
+    "z07_art_unternehmen": {
+      "description": "Z. 7, Kz –: Art des Unternehmens",
+      "type": "string"
+    },
+    "z08_strasse": {
+      "description": "Z. 8, Kz –: Straße",
+      "type": "string"
+    },
+    "z09_hausnummer": {
+      "description": "Z. 9, Kz –: Hausnummer",
+      "type": "string"
+    },
+    "z09_hausnummerzusatz": {
+      "description": "Z. 9, Kz –: Hausnummerzusatz",
+      "type": "string"
+    },
+    "z09_adressergaenzung": {
+      "description": "Z. 9, Kz –: Adressergänzung",
+      "type": "string"
+    },
+    "z10_plz": {
+      "description": "Z. 10, Kz –: Postleitzahl [Bedingung: Anschrift: Postleitzahl und Ort (Zeile 10) oder Postfach (Zeile 11)]",
+      "type": "string"
+    },
+    "z10_ort": {
+      "description": "Z. 10, Kz –: Ort [Bedingung: Anschrift: Postleitzahl und Ort (Zeile 10) oder Postfach (Zeile 11)]",
+      "type": "string"
+    },
+    "z11_plz_postfach": {
+      "description": "Z. 11, Kz –: Postleitzahl",
+      "type": "string"
+    },
+    "z11_postfach": {
+      "description": "Z. 11, Kz –: Postfach",
+      "type": "string"
+    },
+    "z12_telefon": {
+      "description": "Z. 12, Kz –: Telefon",
+      "type": "string"
+    },
+    "z13_email": {
+      "description": "Z. 13, Kz –: E-Mail-Adresse [Kanzleivorgabe: leer lassen (Korrektur 13.12.2026)]",
+      "type": "string"
+    },
+    "z14_kz125_im_ausland_ansaessig": {
+      "description": "Z. 14, Kz 125: Im Ausland ansässiger Unternehmer",
+      "type": "boolean"
+    },
+    "z15_kz126_fiskalvertreter": {
+      "description": "Z. 15, Kz 126: Fiskalvertreter",
+      "type": "boolean"
+    },
+    "z16_kz136_wechsel_kleinunternehmer": {
+      "description": "Z. 16, Kz 136: Datum des Wechsels [Bedingung: nur bei Wechsel von der Kleinunternehmer-Regelung zur Regelbesteuerung (Überschreiten 25.000 € bei Gründung bzw. 100.000 € oder Verzicht nach § 19 Abs. 3 UStG, dann 01.01.2025)]",
+      "type": "string",
+      "format": "date"
+    },
+    "z17_zeitraum_1": {
+      "description": "Z. 17, Kz –: 1. Zeitraum [Bedingung: falls nicht vom 1. Januar bis zum 31. Dezember 2025]",
+      "type": "object",
+      "properties": {
+        "von": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^2025-"
+        },
+        "bis": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^2025-"
+        }
+      },
+      "required": [
+        "von",
+        "bis"
+      ],
+      "additionalProperties": false
+    },
+    "z18_zeitraum_2": {
+      "description": "Z. 18, Kz –: 2. Zeitraum [Bedingung: falls nicht vom 1. Januar bis zum 31. Dezember 2025 und zweiter Zeitraum vorhanden]",
+      "type": "object",
+      "properties": {
+        "von": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^2025-"
+        },
+        "bis": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^2025-"
+        }
+      },
+      "required": [
+        "von",
+        "bis"
+      ],
+      "additionalProperties": false
+    },
+    "z19_kz133_steuer_berechnet_nach": {
+      "description": "Z. 19, Kz 133: Die Steuer wurde berechnet nach Werte: 1 = vereinbarten Entgelten (§ 16 Absatz 1 Satz 1 UStG); 2 = vereinnahmten Entgelten (§ 20 UStG); 3 = vereinnahmten Entgelten nur für einzelne Unternehmensteile (§ 20 Satz 1 Nummer 2 in Verbindung mit Satz 2 oder § 20 Satz 1 Nummer 3 UStG)",
+      "type": "string",
+      "enum": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "z20_kz129_verrechnung_erstattung": {
+      "description": "Z. 20, Kz 129: Verrechnung des Erstattungsbetrages erwünscht / Erstattungsbetrag ist abgetreten",
+      "type": "boolean"
+    },
+    "z21_kz123_ergaenzende_angaben": {
+      "description": "Z. 21, Kz 123: Über die Angaben in der Steuererklärung hinaus sind weitere oder abweichende Angaben oder Sachverhalte zu berücksichtigen.",
+      "type": "boolean"
+    },
+    "z22_kz177_bmg_19": {
+      "description": "Z. 22, Kz 177: Lieferungen und sonstige Leistungen zu 19 % – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z22_steuer_19": {
+      "description": "Z. 22, Kz –: Lieferungen und sonstige Leistungen zu 19 % – Steuer [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z23_kz178_bmg_wa_1b_19": {
+      "description": "Z. 23, Kz 178: Unentgeltliche Wertabgaben: Lieferungen nach § 3 Absatz 1b UStG zu 19 % – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z23_steuer_wa_1b_19": {
+      "description": "Z. 23, Kz –: Unentgeltliche Wertabgaben: Lieferungen nach § 3 Absatz 1b UStG zu 19 % – Steuer [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z24_kz179_bmg_wa_9a_19": {
+      "description": "Z. 24, Kz 179: Unentgeltliche Wertabgaben: Sonstige Leistungen nach § 3 Absatz 9a UStG zu 19 % – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z24_steuer_wa_9a_19": {
+      "description": "Z. 24, Kz –: Unentgeltliche Wertabgaben: Sonstige Leistungen nach § 3 Absatz 9a UStG zu 19 % – Steuer [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z25_kz275_bmg_7": {
+      "description": "Z. 25, Kz 275: Umsätze zum ermäßigten Steuersatz von 7 %: Lieferungen und sonstige Leistungen zu 7 % – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z25_steuer_7": {
+      "description": "Z. 25, Kz –: Umsätze zum ermäßigten Steuersatz von 7 %: Lieferungen und sonstige Leistungen zu 7 % – Steuer [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z26_kz195_bmg_wa_1b_7": {
+      "description": "Z. 26, Kz 195: Unentgeltliche Wertabgaben: Lieferungen nach § 3 Absatz 1b UStG zu 7 % – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z26_steuer_wa_1b_7": {
+      "description": "Z. 26, Kz –: Unentgeltliche Wertabgaben: Lieferungen nach § 3 Absatz 1b UStG zu 7 % – Steuer [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z27_kz196_bmg_wa_9a_7": {
+      "description": "Z. 27, Kz 196: Unentgeltliche Wertabgaben: Sonstige Leistungen nach § 3 Absatz 9a UStG zu 7 % – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z27_steuer_wa_9a_7": {
+      "description": "Z. 27, Kz –: Unentgeltliche Wertabgaben: Sonstige Leistungen nach § 3 Absatz 9a UStG zu 7 % – Steuer [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z28_kz157_bmg_0": {
+      "description": "Z. 28, Kz 157: Umsätze zum ermäßigten Steuersatz von 0 %: Lieferungen und sonstige Leistungen zu 0 % – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z29_kz158_bmg_wa_1b_0": {
+      "description": "Z. 29, Kz 158: Unentgeltliche Wertabgaben: Lieferungen nach § 3 Absatz 1b UStG zu 0 % – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z30_kz159_bmg_wa_9a_0": {
+      "description": "Z. 30, Kz 159: Unentgeltliche Wertabgaben: Sonstige Leistungen nach § 3 Absatz 9a UStG zu 0 % – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z31_kz155_bmg_andere_steuersaetze": {
+      "description": "Z. 31, Kz 155: Umsätze zu anderen Steuersätzen – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z31_kz156_steuer_andere_steuersaetze": {
+      "description": "Z. 31, Kz 156: Umsätze zu anderen Steuersätzen – Steuer",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z32_kz777_lieferungen_eu_mit_ustid": {
+      "description": "Z. 32, Kz 777: Lieferungen in das übrige Gemeinschaftsgebiet an Abnehmer mit Umsatzsteuer-Identifikationsnummer",
+      "type": "integer"
+    },
+    "z33_kz346_bmg_par24_steuerpflichtig": {
+      "description": "Z. 33, Kz 346: Steuerpflichtige Umsätze (einschließlich unentgeltlicher Wertabgaben), für die eine Steuer nach § 24 UStG zu entrichten ist (Sägewerkserzeugnisse, Getränke und alkoholische Flüssigkeiten, z. B. Wein) – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z33_kz347_steuer_par24": {
+      "description": "Z. 33, Kz 347: Steuerpflichtige Umsätze (einschließlich unentgeltlicher Wertabgaben), für die eine Steuer nach § 24 UStG zu entrichten ist (Sägewerkserzeugnisse, Getränke und alkoholische Flüssigkeiten, z. B. Wein) – Steuer",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z34_kz361_par24_ohne_steuer": {
+      "description": "Z. 34, Kz 361: Übrige steuerpflichtige Umsätze land- und forstwirtschaftlicher Betriebe, für die keine Steuer zu entrichten ist",
+      "type": "integer"
+    },
+    "z35_kz317_nachsteuer_wechsel_besteuerungsform": {
+      "description": "Z. 35, Kz 317: Steuer (Nachsteuer) auf vereinnahmte Anzahlungen infolge des Wechsels der Besteuerungsform",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z36_kz319_nachsteuer_steuersatzaenderung": {
+      "description": "Z. 36, Kz 319: Nachsteuer auf versteuerte Anzahlungen und ähnlichem wegen Steuersatzänderung",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z37_summe_steuer_abschnitt_b": {
+      "description": "Z. 37, Kz –: Summe der Steuer (zu übertragen in Zeile 103) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z38_kz741_igl_ustid": {
+      "description": "Z. 38, Kz 741: an Abnehmer mit Umsatzsteuer-Identifikationsnummer",
+      "type": "integer"
+    },
+    "z39_kz744_igl_neue_fahrzeuge_ohne_ustid": {
+      "description": "Z. 39, Kz 744: neuer Fahrzeuge an Abnehmer ohne Umsatzsteuer-Identifikationsnummer",
+      "type": "integer"
+    },
+    "z40_kz749_igl_neue_fahrzeuge_ausserhalb_unternehmen": {
+      "description": "Z. 40, Kz 749: neuer Fahrzeuge außerhalb eines Unternehmens (§ 2a UStG)",
+      "type": "integer"
+    },
+    "z41_kz752_ausfuhrlieferungen": {
+      "description": "Z. 41, Kz 752: Ausfuhrlieferungen (§ 4 Nummer 1 Buchstabe a UStG)",
+      "type": "integer"
+    },
+    "z42_paragraph_weitere_steuerfreie": {
+      "description": "Z. 42, Kz –: Umsätze nach § ___ UStG (Paragraph) [Bedingung: wenn weitere steuerfreie Umsätze mit Vorsteuerabzug in Zeile 42 erklärt werden]",
+      "type": "string"
+    },
+    "z42_bmg_weitere_steuerfreie": {
+      "description": "Z. 42, Kz –: Umsätze nach § ___ UStG",
+      "type": "integer"
+    },
+    "z43_bmg_offshore_nato": {
+      "description": "Z. 43, Kz –: Umsätze im Sinne des Offshore-Steuerabkommens, des Zusatzabkommens zum NATO-Truppenstatut und des Ergänzungsabkommens zum Protokoll über die NATO-Hauptquartiere",
+      "type": "integer"
+    },
+    "z44_bmg_reiseleistungen_par25": {
+      "description": "Z. 44, Kz –: Reiseleistungen nach § 25 Absatz 2 UStG",
+      "type": "integer"
+    },
+    "z45_kz237_summe_z42_bis_44": {
+      "description": "Z. 45, Kz 237: Summe der Zeilen 42 bis 44 [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "integer"
+    },
+    "z46_kz286_par4_nr12_vermietung": {
+      "description": "Z. 46, Kz 286: nach § 4 Nummer 12 UStG (Vermietung und Verpachtung von Grundstücken)",
+      "type": "integer"
+    },
+    "z47_nummer_par4_sonstige": {
+      "description": "Z. 47, Kz –: nach § 4 Nummer ___ UStG (Nummer) [Bedingung: wenn Kz 287 ausgefüllt wird]",
+      "type": "string"
+    },
+    "z47_kz287_par4_sonstige": {
+      "description": "Z. 47, Kz 287: nach § 4 Nummer ___ UStG",
+      "type": "integer"
+    },
+    "z48_kz236_par19_abs1": {
+      "description": "Z. 48, Kz 236: nach § 19 Absatz 1 UStG",
+      "type": "integer"
+    },
+    "z49_paragraph_sonstige_steuerfrei": {
+      "description": "Z. 49, Kz –: nach § ___ UStG (Paragraph) [Bedingung: wenn Kz 240 ausgefüllt wird]",
+      "type": "string"
+    },
+    "z49_kz240_sonstige_steuerfrei": {
+      "description": "Z. 49, Kz 240: nach § ___ UStG",
+      "type": "integer"
+    },
+    "z50_kz791_steuerfrei_ig_erwerbe_4b_25c": {
+      "description": "Z. 50, Kz 791: Steuerfreie innergemeinschaftliche Erwerbe von bestimmten Gegenständen und Anlagegold nach §§ 4b und 25c UStG",
+      "type": "integer"
+    },
+    "z51_kz781_bmg_ig_erwerbe_19": {
+      "description": "Z. 51, Kz 781: zum Steuersatz von 19 % – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z51_steuer_ig_erwerbe_19": {
+      "description": "Z. 51, Kz –: zum Steuersatz von 19 % – Steuer [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z52_kz793_bmg_ig_erwerbe_7": {
+      "description": "Z. 52, Kz 793: zum Steuersatz von 7 % – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z52_steuer_ig_erwerbe_7": {
+      "description": "Z. 52, Kz –: zum Steuersatz von 7 % – Steuer [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z53_kz780_bmg_ig_erwerbe_0": {
+      "description": "Z. 53, Kz 780: zum Steuersatz von 0 %",
+      "type": "integer"
+    },
+    "z54_kz798_bmg_ig_erwerbe_andere": {
+      "description": "Z. 54, Kz 798: zu anderen Steuersätzen – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z54_kz799_steuer_ig_erwerbe_andere": {
+      "description": "Z. 54, Kz 799: zu anderen Steuersätzen – Steuer",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z55_kz794_bmg_ig_erwerb_neue_fahrzeuge": {
+      "description": "Z. 55, Kz 794: neuer Fahrzeuge (§ 1b Absatz 2 und 3 UStG) von Lieferern ohne Umsatzsteuer-Identifikationsnummer zum allgemeinen Steuersatz – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z55_kz796_steuer_ig_erwerb_neue_fahrzeuge": {
+      "description": "Z. 55, Kz 796: neuer Fahrzeuge (§ 1b Absatz 2 und 3 UStG) von Lieferern ohne Umsatzsteuer-Identifikationsnummer zum allgemeinen Steuersatz – Steuer",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z56_summe_steuer_abschnitt_d": {
+      "description": "Z. 56, Kz –: Summe der Steuer (zu übertragen in Zeile 104) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z57_kz852_bmg_auslagerung": {
+      "description": "Z. 57, Kz 852: Lieferungen, die der Auslagerung vorangegangen sind (§ 4 Nummer 4a Satz 1 Buchstabe a Satz 2 UStG) – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z57_kz853_steuer_auslagerung": {
+      "description": "Z. 57, Kz 853: Lieferungen, die der Auslagerung vorangegangen sind (§ 4 Nummer 4a Satz 1 Buchstabe a Satz 2 UStG) – Steuer",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z58_summe_steuer_abschnitt_e": {
+      "description": "Z. 58, Kz –: Summe der Steuer (zu übertragen in Zeile 105) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z59_kz742_lieferungen_erster_abnehmer": {
+      "description": "Z. 59, Kz 742: Lieferungen des ersten Abnehmers",
+      "type": "integer"
+    },
+    "z60_kz751_bmg_letzter_abnehmer_19": {
+      "description": "Z. 60, Kz 751: zum Steuersatz von 19 % – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z60_steuer_letzter_abnehmer_19": {
+      "description": "Z. 60, Kz –: zum Steuersatz von 19 % – Steuer [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z61_kz746_bmg_letzter_abnehmer_7": {
+      "description": "Z. 61, Kz 746: zum Steuersatz von 7 % – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z61_steuer_letzter_abnehmer_7": {
+      "description": "Z. 61, Kz –: zum Steuersatz von 7 % – Steuer [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z62_kz750_bmg_letzter_abnehmer_0": {
+      "description": "Z. 62, Kz 750: zum Steuersatz von 0 %",
+      "type": "integer"
+    },
+    "z63_kz747_bmg_letzter_abnehmer_andere": {
+      "description": "Z. 63, Kz 747: zu anderen Steuersätzen – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z63_kz748_steuer_letzter_abnehmer_andere": {
+      "description": "Z. 63, Kz 748: zu anderen Steuersätzen – Steuer",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z64_summe_steuer_abschnitt_f": {
+      "description": "Z. 64, Kz –: Summe der Steuer (zu übertragen in Zeile 106) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z65_kz846_bmg_13b_eu_leistungen": {
+      "description": "Z. 65, Kz 846: Sonstige Leistungen nach § 3a Absatz 2 UStG eines im übrigen Gemeinschaftsgebiet ansässigen Unternehmers (§ 13b Absatz 1 UStG) – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z65_kz847_steuer_13b_eu_leistungen": {
+      "description": "Z. 65, Kz 847: Sonstige Leistungen nach § 3a Absatz 2 UStG eines im übrigen Gemeinschaftsgebiet ansässigen Unternehmers (§ 13b Absatz 1 UStG) – Steuer",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z66_kz873_bmg_13b_grest": {
+      "description": "Z. 66, Kz 873: Umsätze, die unter das GrEStG fallen (§ 13b Absatz 2 Nummer 3 UStG) – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z66_kz874_steuer_13b_grest": {
+      "description": "Z. 66, Kz 874: Umsätze, die unter das GrEStG fallen (§ 13b Absatz 2 Nummer 3 UStG) – Steuer",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z67_kz877_bmg_13b_andere": {
+      "description": "Z. 67, Kz 877: Andere Leistungen (§ 13b Absatz 2 Nummer 1, 2, 4 bis 12 UStG) – Bemessungsgrundlage ohne Umsatzsteuer",
+      "type": "integer"
+    },
+    "z67_kz878_steuer_13b_andere": {
+      "description": "Z. 67, Kz 878: Andere Leistungen (§ 13b Absatz 2 Nummer 1, 2, 4 bis 12 UStG) – Steuer",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z68_summe_steuer_abschnitt_g": {
+      "description": "Z. 68, Kz –: Summe der Steuer (zu übertragen in Zeile 107) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z69_verzicht_steuerbefreiung_par9": {
+      "description": "Z. 69, Kz –: Umsätze, die auf Grund eines Verzichts auf Steuerbefreiung (§ 9 UStG) als steuerpflichtig behandelt worden sind (in Abschnitt B enthalten)",
+      "type": "integer"
+    },
+    "z70_kz209_13b_abs5_leistender": {
+      "description": "Z. 70, Kz 209: Steuerpflichtige Umsätze des leistenden Unternehmers, für die der Leistungsempfänger die Steuer nach § 13b Absatz 5 UStG schuldet",
+      "type": "integer"
+    },
+    "z71_kz213_tkrf_ossu_in_b_oder_c": {
+      "description": "Z. 71, Kz 213: Telekommunikations-, Rundfunk- und Fernsehdienstleistungen sowie auf elektronischem Weg erbrachte sonstige Leistungen an im übrigen Gemeinschaftsgebiet ansässige Nichtunternehmer sowie innergemeinschaftliche Fernverkäufe in das übrige Gemeinschaftsgebiet unter der Voraussetzung des § 3a Absatz 5 Sätze 3 und 4 UStG und § 3c Absatz 4 Sätze 1 und 2 UStG (in Abschnitt B oder C enthalten)",
+      "type": "integer"
+    },
+    "z72_kz214_tkrf_ossu_andere_eu_staaten": {
+      "description": "Z. 72, Kz 214: Telekommunikations-, Rundfunk- und Fernsehdienstleistungen sowie auf elektronischem Weg erbrachte sonstige Leistungen an im übrigen Gemeinschaftsgebiet ansässige Nichtunternehmer sowie innergemeinschaftliche Fernverkäufe in das übrige Gemeinschaftsgebiet unter der Voraussetzung des § 3a Absatz 5 Sätze 3 und 4 UStG und § 3c Absatz 4 Sätze 1 und 2 UStG (in anderen EU-Mitgliedstaaten zu versteuern)",
+      "type": "integer"
+    },
+    "z73_kz211_geschaeftsveraeusserung": {
+      "description": "Z. 73, Kz 211: Nicht steuerbare Geschäftsveräußerung im Ganzen gemäß § 1 Absatz 1a UStG",
+      "type": "integer"
+    },
+    "z74_kz721_nicht_steuerbar_18b_nr2": {
+      "description": "Z. 74, Kz 721: Nicht steuerbare sonstige Leistungen gemäß § 18b Satz 1 Nummer 2 UStG",
+      "type": "integer"
+    },
+    "z75_kz205_uebrige_nicht_steuerbare": {
+      "description": "Z. 75, Kz 205: Übrige nicht steuerbare Umsätze (Leistungsort nicht im Inland)",
+      "type": "integer"
+    },
+    "z76_kz204_in_z72_74_75_vorsteuerausschluss": {
+      "description": "Z. 76, Kz 204: In den Zeilen 72, 74 und 75 enthaltene Umsätze, die nach § 15 Absatz 2 und 3 UStG den Vorsteuerabzug ausschließen",
+      "type": "integer"
+    },
+    "z77_kz212_luftverkehr_streckenanteil": {
+      "description": "Z. 77, Kz 212: Auf den inländischen Streckenanteil entfallende Umsätze grenzüberschreitender Personenbeförderungen im Luftverkehr (§ 26 Absatz 3 UStG)",
+      "type": "integer"
+    },
+    "z78_kz650_minderung_bmg_uneinbringlich": {
+      "description": "Z. 78, Kz 650: Minderung der Bemessungsgrundlage nach § 17 Absatz 1 Satz 1 in Verbindung mit Absatz 2 Nummer 1 Satz 1 UStG für uneinbringliche Forderungsentgelte (in Abschnitt B enthalten)",
+      "type": "integer"
+    },
+    "z79_kz320_vorsteuer_rechnungen": {
+      "description": "Z. 79, Kz 320: Vorsteuerbeträge aus Rechnungen von anderen Unternehmern (§ 15 Absatz 1 Satz 1 Nummer 1 UStG)",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z80_kz761_vorsteuer_ig_erwerbe": {
+      "description": "Z. 80, Kz 761: Vorsteuerbeträge aus innergemeinschaftlichen Erwerben von Gegenständen (§ 15 Absatz 1 Satz 1 Nummer 3 UStG)",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z81_kz762_einfuhrumsatzsteuer": {
+      "description": "Z. 81, Kz 762: Entstandene Einfuhrumsatzsteuer (§ 15 Absatz 1 Satz 1 Nummer 2 UStG)",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z82_kz466_vorsteuer_auslagerer": {
+      "description": "Z. 82, Kz 466: Vorsteuerabzug für die Steuer, die der Abnehmer als Auslagerer nach § 13a Absatz 1 Nummer 6 UStG schuldet (§ 15 Absatz 1 Satz 1 Nummer 5 UStG)",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z83_kz467_vorsteuer_13b": {
+      "description": "Z. 83, Kz 467: Vorsteuerbeträge aus Leistungen im Sinne des § 13b UStG (§ 15 Absatz 1 Satz 1 Nummer 4 UStG)",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z84_kz334_vorsteuer_durchschnitt_23a": {
+      "description": "Z. 84, Kz 334: Vorsteuerbeträge nach dem Durchschnittssatz für bestimmte Körperschaften, Personenvereinigungen und Vermögensmassen (§ 23a UStG)",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z85_kz759_vorsteuer_igl_neue_fahrzeuge_kleinunternehmer": {
+      "description": "Z. 85, Kz 759: Vorsteuerabzug für innergemeinschaftliche Lieferungen neuer Fahrzeuge außerhalb eines Unternehmens (§ 2a UStG) sowie von Kleinunternehmern im Sinne des § 19 Absatz 1 UStG (§ 15 Absatz 4a UStG)",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z86_kz760_vorsteuer_dreiecksgeschaefte": {
+      "description": "Z. 86, Kz 760: Vorsteuerbeträge aus innergemeinschaftlichen Dreiecksgeschäften (§ 25b Absatz 5 UStG)",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z87_summe_vorsteuerbetraege": {
+      "description": "Z. 87, Kz –: Summe der Vorsteuerbeträge (zu übertragen in Zeile 109) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z88_kz637_minderung_vorsteuer_17": {
+      "description": "Z. 88, Kz 637: Minderung der abziehbaren Vorsteuerbeträge nach § 17 Absatz 1 Satz 2 in Verbindung mit Absatz 2 Nummer 1 Satz 1 UStG (in den Zeilen 79, 84 und 85 enthalten)",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z89_kz370_grundstuecke_erstmals_verwendet": {
+      "description": "Z. 89, Kz 370: Sind im Kalenderjahr 2025 Grundstücke, Grundstücksteile, Gebäude oder Gebäudeteile, für die Vorsteuer abgezogen worden ist, erstmals tatsächlich verwendet worden?",
+      "type": "boolean"
+    },
+    "z90_kz371_aenderung_grundstuecke_10_jahre": {
+      "description": "Z. 90, Kz 371: 1. Grundstücken, Grundstücksteilen, Gebäuden oder Gebäudeteilen, die innerhalb der letzten 10 Jahre erstmals tatsächlich und nicht nur einmalig zur Ausführung von Umsätzen verwendet worden sind?",
+      "type": "boolean"
+    },
+    "z91_kz372_aenderung_andere_wg_5_jahre": {
+      "description": "Z. 91, Kz 372: 2. anderen Wirtschaftsgütern und sonstigen Leistungen, die innerhalb der letzten 5 Jahre erstmals tatsächlich und nicht nur einmalig zur Ausführung von Umsätzen verwendet worden sind?",
+      "type": "boolean"
+    },
+    "z92_kz369_aenderung_einmalig_verwendet": {
+      "description": "Z. 92, Kz 369: 3. Wirtschaftsgütern und sonstigen Leistungen, die nur einmalig zur Ausführung von Umsätzen verwendet worden sind?",
+      "type": "boolean"
+    },
+    "z93_veraeusserung": {
+      "description": "Z. 93, Kz –: Veräußerung [Bedingung: wenn eine der Fragen Zeile 90 bis 92 mit Ja beantwortet wurde]",
+      "type": "boolean"
+    },
+    "z93_lieferung_3_abs_1b": {
+      "description": "Z. 93, Kz –: Lieferung im Sinne des § 3 Absatz 1b UStG [Bedingung: wenn eine der Fragen Zeile 90 bis 92 mit Ja beantwortet wurde]",
+      "type": "boolean"
+    },
+    "z93_wechsel_besteuerungsform_15a_abs7": {
+      "description": "Z. 93, Kz –: Wechsel der Besteuerungsform, § 15a Absatz 7 UStG [Bedingung: wenn eine der Fragen Zeile 90 bis 92 mit Ja beantwortet wurde]",
+      "type": "boolean"
+    },
+    "z94_wechsel_besteuerungsform_kleinunternehmer": {
+      "description": "Z. 94, Kz –: Wechsel der Besteuerungsform im Rahmen der Kleinunternehmer-Regelung [Bedingung: wenn eine der Fragen Zeile 90 bis 92 mit Ja beantwortet wurde]",
+      "type": "boolean"
+    },
+    "z95_nutzungsaenderung": {
+      "description": "Z. 95, Kz –: Nutzungsänderung, und zwar [Bedingung: wenn eine der Fragen Zeile 90 bis 92 mit Ja beantwortet wurde]",
+      "type": "boolean"
+    },
+    "z96_uebergang_steuerpfl_steuerfrei_vermietung": {
+      "description": "Z. 96, Kz –: Übergang von steuerpflichtiger zu steuerfreier Vermietung oder umgekehrt beziehungsweise Änderung des Verwendungsschlüssels bei gemischt genutzten Grundstücken (insbesondere bei Mieterwechsel). [Bedingung: bei Nutzungsänderung (Zeile 95)]",
+      "type": "boolean"
+    },
+    "z97_steuerfreie_vermietung_eigengewerblich_nato": {
+      "description": "Z. 97, Kz –: steuerfreie Vermietung bisher eigengewerblich genutzter Räume oder umgekehrt; Übergang von einer Vermietung für NATO- oder ähnliche Zwecke zu einer nach § 4 Nummer 12 UStG steuerfreien Vermietung. [Bedingung: bei Nutzungsänderung (Zeile 95)]",
+      "type": "boolean"
+    },
+    "z98_sonstige_nutzungsaenderung_freitext": {
+      "description": "Z. 98, Kz –: (ohne aufgedruckte Bezeichnung) [Bedingung: bei Nutzungsänderung (Zeile 95), sonstiger Fall]",
+      "type": "string"
+    },
+    "z99_nachtraeglich_abziehbar_grundstuecke": {
+      "description": "Z. 99, Kz –: zu 1. (z. B. Grundstücke, § 15a Absatz 1 Satz 2 UStG) – nachträglich abziehbar",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z99_zurueckzuzahlen_grundstuecke": {
+      "description": "Z. 99, Kz –: zu 1. (z. B. Grundstücke, § 15a Absatz 1 Satz 2 UStG) – zurückzuzahlen",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z100_nachtraeglich_abziehbar_andere_wg": {
+      "description": "Z. 100, Kz –: zu 2. (z. B. andere Wirtschaftsgüter, § 15a Absatz 1 Satz 1 UStG) – nachträglich abziehbar",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z100_zurueckzuzahlen_andere_wg": {
+      "description": "Z. 100, Kz –: zu 2. (z. B. andere Wirtschaftsgüter, § 15a Absatz 1 Satz 1 UStG) – zurückzuzahlen",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z101_nachtraeglich_abziehbar_einmalig": {
+      "description": "Z. 101, Kz –: zu 3. (z. B. Wirtschaftsgüter, § 15a Absatz 2 UStG) – nachträglich abziehbar",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z101_zurueckzuzahlen_einmalig": {
+      "description": "Z. 101, Kz –: zu 3. (z. B. Wirtschaftsgüter, § 15a Absatz 2 UStG) – zurückzuzahlen",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z102_kz357_summe_nachtraeglich_abziehbar": {
+      "description": "Z. 102, Kz 357: Summe – nachträglich abziehbar (zu übertragen in Zeile 110) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z102_kz359_summe_zurueckzuzahlen": {
+      "description": "Z. 102, Kz 359: Summe – zurückzuzahlen (zu übertragen in Zeile 112) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z103_ust_abschnitt_b": {
+      "description": "Z. 103, Kz –: Umsatzsteuer auf steuerpflichtige Lieferungen, sonstige Leistungen und unentgeltliche Wertabgaben (aus Zeile 37) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z104_ust_ig_erwerbe": {
+      "description": "Z. 104, Kz –: Umsatzsteuer auf innergemeinschaftliche Erwerbe (aus Zeile 56) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z105_ust_auslagerer": {
+      "description": "Z. 105, Kz –: Umsatzsteuer, die vom Auslagerer oder Lagerhalter geschuldet wird (§ 13a Absatz 1 Nummer 6 UStG) (aus Zeile 58) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z106_ust_letzter_abnehmer_dreieck": {
+      "description": "Z. 106, Kz –: Umsatzsteuer, die vom letzten Abnehmer im innergemeinschaftlichen Dreiecksgeschäft geschuldet wird (§ 25b Absatz 2 UStG) (aus Zeile 64) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z107_ust_13b": {
+      "description": "Z. 107, Kz –: Umsatzsteuer, die vom Leistungsempfänger nach § 13b UStG geschuldet wird (aus Zeile 68) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z108_zwischensumme": {
+      "description": "Z. 108, Kz –: Zwischensumme [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z109_abziehbare_vorsteuer": {
+      "description": "Z. 109, Kz –: Abziehbare Vorsteuerbeträge (aus Zeile 87) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z110_vorsteuer_15a_nachtraeglich": {
+      "description": "Z. 110, Kz –: Vorsteuerbeträge, die auf Grund des § 15a UStG nachträglich abziehbar sind (aus Zeile 102) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z111_verbleibender_betrag": {
+      "description": "Z. 111, Kz –: Verbleibender Betrag [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z112_vorsteuer_15a_zurueckzuzahlen": {
+      "description": "Z. 112, Kz –: Vorsteuerbeträge, die auf Grund des § 15a UStG zurückzuzahlen sind (aus Zeile 102) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z113_kz318_14c_und_6a_abs4": {
+      "description": "Z. 113, Kz 318: In Rechnungen unrichtig oder unberechtigt ausgewiesene Steuerbeträge (§ 14c UStG) sowie Steuerbeträge, die nach § 6a Absatz 4 Satz 2 UStG geschuldet werden",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z114_kz331_17_abs1_satz7": {
+      "description": "Z. 114, Kz 331: Steuerbeträge, die nach § 17 Absatz 1 Satz 7 UStG geschuldet werden",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z115_kz391_fruehere_zeitraeume_kleinunternehmer": {
+      "description": "Z. 115, Kz 391: Steuer- und Vorsteuerbeträge, die auf frühere Besteuerungszeiträume entfallen (nur für Kleinunternehmer, die § 19 Absatz 1 UStG anwenden) [Bedingung: nur für Kleinunternehmer, die § 19 Absatz 1 UStG anwenden]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z116_ust_ueberschuss": {
+      "description": "Z. 116, Kz –: Umsatzsteuer / Überschuss - bitte dem Betrag ein Minuszeichen voranstellen - [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z117_anrechenbare_betraege_anlage_un": {
+      "description": "Z. 117, Kz –: Anrechenbare Beträge (aus Zeile 18 der Anlage UN) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z118_kz816_verbleibende_ust": {
+      "description": "Z. 118, Kz 816: Verbleibende Umsatzsteuer / Verbleibender Überschuss - bitte dem Betrag ein Minuszeichen voranstellen - (bitte in jedem Fall ausfüllen) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z119_vorauszahlungssoll_2025": {
+      "description": "Z. 119, Kz –: Vorauszahlungssoll 2025 (einschließlich Sondervorauszahlung)",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z120_kz820_abschlusszahlung_erstattung": {
+      "description": "Z. 120, Kz 820: Noch an die Finanzkasse zu entrichten - Abschlusszahlung - Erstattungsanspruch - bitte dem Betrag ein Minuszeichen voranstellen - (bitte in jedem Fall ausfüllen) [berechnet: wird von ELSTER errechnet, nur zur Vollständigkeit]",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z121_mitwirkung_angefertigt": {
+      "description": "Z. 121, Kz –: Die Steuererklärung wurde unter Mitwirkung einer selbständig und eigenverantwortlich tätigen und zur Hilfeleistung in Steuersachen nach §§ 3 und 4 des Steuerberatungsgesetzes befugten Person oder Vereinigung angefertigt. [Kanzleivorgabe: leer lassen (Korrektur 13.12.2026)]",
+      "type": "boolean"
+    },
+    "z122_mitwirkende_person_zeile1": {
+      "description": "Z. 122, Kz –: Bei der Anfertigung dieser Steuererklärung einschließlich der Anlagen hat mitgewirkt: [Kanzleivorgabe: leer lassen (Korrektur 13.12.2026)]",
+      "type": "string"
+    },
+    "z123_mitwirkende_person_zeile2": {
+      "description": "Z. 123, Kz –: (ohne aufgedruckte Bezeichnung; zweite Eintragungszeile zu Zeile 122) [Kanzleivorgabe: leer lassen (Korrektur 13.12.2026)]",
+      "type": "string"
+    }
+  },
+  "required": [
+    "z02_steuernummer",
+    "z05_name_unternehmer",
+    "z19_kz133_steuer_berechnet_nach"
+  ]
+}

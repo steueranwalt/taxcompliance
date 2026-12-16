@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/steueranwalt/taxcompliance/DE/UStG/2025/anlage-un/anlage-un-2025.schema.json",
+  "title": "Anlage UN 2025 – Datensatz zum Ausfüllen",
+  "description": "Ein Datensatz zum Ausfüllen des Vordrucks Anlage UN, VZ 2025. Properties = Feld-IDs aus feldkatalog-anlage-un-2025.json. Bedingte Pflichten stehen in den Beschreibungen, soweit nicht per if/then abgebildet. Berechnete Felder werden von ELSTER errechnet.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "z01_steuernummer": {
+      "description": "Z. 1, Kz –: Steuernummer",
+      "type": "string",
+      "pattern": "^[0-9]{10,13}$"
+    },
+    "z02_wirtschafts_idnr": {
+      "description": "Z. 2, Kz –: Wirtschafts-Identifikationsnummer",
+      "type": "string",
+      "pattern": "^(DE)?[0-9]+$"
+    },
+    "z03_iban": {
+      "description": "Z. 3, Kz –: IBAN [Bedingung: Steuererstattungen nur unbar; IBAN für Erstattungen im SEPA-Raum]",
+      "type": "string",
+      "pattern": "^[A-Z]{2}[0-9]{2}[A-Z0-9]{11,30}$"
+    },
+    "z04_bic": {
+      "description": "Z. 4, Kz –: BIC (nur bei Bankverbindungen außerhalb des Europäischen Wirtschaftsraums) [Bedingung: nur bei Bankverbindungen außerhalb des Europäischen Wirtschaftsraums]",
+      "type": "string",
+      "pattern": "^[A-Z0-9]{8}([A-Z0-9]{3})?$"
+    },
+    "z05_name_geldinstitut": {
+      "description": "Z. 5, Kz –: Name des Geldinstituts (Zweigstelle) und Ort",
+      "type": "string"
+    },
+    "z06_kontonummer": {
+      "description": "Z. 6, Kz –: Kontonummer (nur bei Bankverbindungen außerhalb des Europäischen Zahlungsverkehrsraums - SEPA) [Bedingung: nur bei Bankverbindungen außerhalb des SEPA-Raums]",
+      "type": "string"
+    },
+    "z07_kontoinhaber_ist_unternehmer": {
+      "description": "Z. 7, Kz –: Kontoinhaber ist der Unternehmer laut Zeile 5 auf Vordruck USt2A",
+      "type": "boolean"
+    },
+    "z07_name_kontoinhaber": {
+      "description": "Z. 7, Kz –: Name des Kontoinhabers [Bedingung: wenn der Kontoinhaber nicht der Unternehmer laut Zeile 5 USt 2 A ist]",
+      "type": "string"
+    },
+    "z08_bevollmaechtigter_par80": {
+      "description": "Z. 8, Kz –: Zur Wahrnehmung der steuerlichen Pflichten und Rechte als Bevollmächtigter (§ 80 AO) ist bestellt:",
+      "type": "boolean"
+    },
+    "z08_empfangsbevollmaechtigter_par123": {
+      "description": "Z. 8, Kz –: Zum Empfang von Schriftstücken als Empfangsbevollmächtigter (§ 123 AO) ist bestellt:",
+      "type": "boolean"
+    },
+    "z09_name_bevollmaechtigter": {
+      "description": "Z. 9, Kz –: Name [Bedingung: wenn Zeile 8 angekreuzt]",
+      "type": "string"
+    },
+    "z10_strasse": {
+      "description": "Z. 10, Kz –: Straße [Bedingung: wenn Zeile 8 angekreuzt]",
+      "type": "string"
+    },
+    "z11_hausnummer": {
+      "description": "Z. 11, Kz –: Hausnummer [Bedingung: wenn Zeile 8 angekreuzt]",
+      "type": "string"
+    },
+    "z11_hausnummerzusatz": {
+      "description": "Z. 11, Kz –: Hausnummerzusatz",
+      "type": "string"
+    },
+    "z11_adressergaenzung": {
+      "description": "Z. 11, Kz –: Adressergänzung",
+      "type": "string"
+    },
+    "z12_plz": {
+      "description": "Z. 12, Kz –: Postleitzahl [Bedingung: wenn Zeile 8 angekreuzt (Anschrift oder Postfach)]",
+      "type": "string"
+    },
+    "z12_ort": {
+      "description": "Z. 12, Kz –: Ort [Bedingung: wenn Zeile 8 angekreuzt (Anschrift oder Postfach)]",
+      "type": "string"
+    },
+    "z13_plz_postfach": {
+      "description": "Z. 13, Kz –: Postleitzahl",
+      "type": "string"
+    },
+    "z13_postfach": {
+      "description": "Z. 13, Kz –: Postfach",
+      "type": "string"
+    },
+    "z14_telefon": {
+      "description": "Z. 14, Kz –: Telefon",
+      "type": "string"
+    },
+    "z15_email": {
+      "description": "Z. 15, Kz –: E-Mail-Adresse [Kanzleivorgabe: leer lassen (Korrektur 13.12.2026)]",
+      "type": "string"
+    },
+    "z16_unterschrift_durch_bevollmaechtigten": {
+      "description": "Z. 16, Kz –: Die Umsatzsteuererklärung wurde vom Bevollmächtigten unterschrieben. Die Voraussetzungen des § 150 Absatz 3 AO liegen vor. [Bedingung: nur wenn ein Bevollmächtigter bestellt ist (Zeile 8)]",
+      "type": "boolean"
+    },
+    "z17_kz870_vorsteuerverguetung_bzst": {
+      "description": "Z. 17, Kz 870: Ist für das Kalenderjahr 2025 die Vergütung von Vorsteuern in einem besonderen Verfahren (§ 18 Absatz 9 UStG, §§ 59 bis 61a UStDV) beantragt worden? Werte: 1 = Ja; 2 = Nein",
+      "type": "string",
+      "enum": [
+        "1",
+        "2"
+      ]
+    },
+    "z18_kz888_befoerderungseinzelbesteuerung": {
+      "description": "Z. 18, Kz 888: Bei der Beförderungseinzelbesteuerung entrichtete Umsatzsteuer (§ 18 Absatz 5b Satz 2 UStG) – Belege bitte gesondert übermitteln – (zu übertragen in Zeile 118 der Umsatzsteuererklärung)",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z19_kz898_ig_fernverkaeufe_3c": {
+      "description": "Z. 19, Kz 898: Innergemeinschaftliche Fernverkäufe aus dem übrigen Gemeinschaftsgebiet (§ 3c UStG)",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "z01_steuernummer",
+    "z17_kz870_vorsteuerverguetung_bzst"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "z07_kontoinhaber_ist_unternehmer": {
+            "const": false
+          }
+        },
+        "required": [
+          "z07_kontoinhaber_ist_unternehmer"
+        ]
+      },
+      "then": {
+        "required": [
+          "z07_name_kontoinhaber"
+        ]
+      }
+    },
+    {
+      "if": {
+        "anyOf": [
+          {
+            "properties": {
+              "z08_bevollmaechtigter_par80": {
+                "const": true
+              }
+            },
+            "required": [
+              "z08_bevollmaechtigter_par80"
+            ]
+          },
+          {
+            "properties": {
+              "z08_empfangsbevollmaechtigter_par123": {
+                "const": true
+              }
+            },
+            "required": [
+              "z08_empfangsbevollmaechtigter_par123"
+            ]
+          }
+        ]
+      },
+      "then": {
+        "required": [
+          "z09_name_bevollmaechtigter"
+        ]
+      }
+    }
+  ]
+}
