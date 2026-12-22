@@ -132,3 +132,8 @@ Steuerung der maschinenlesbaren Schicht (Phase 0 ff.). Keine zweite juristische 
 | [`STATUS.md`](docs/implementation/STATUS.md) | Fortschritt |
 
 Maschinenlesbare Schicht (Phase 1): [`schema/lkg/`](schema/lkg/README.md), Instanzen unter [`data/lkg/examples/`](data/lkg/examples/valid-ao-171.json), Validator [`tools/lkg-validate/`](tools/lkg-validate/package.json).
+
+## Verrechnungspreise (`TP/`)
+
+- [`TP/README.md`](TP/README.md): Abgrenzung der Ablagen (Technik, Fachwissen, Qualitätsstandard)
+- [FAR-Gestaltungsfall: Fachwissen für das Gutachten](TP/far-gestaltungsfall-fachwissen.md): Rollen-/Scope-Treue, DEMPE, Methodenwahl, Durchlaufkosten, Residualgewinn, Dokumentation und Fristen
