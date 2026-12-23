@@ -137,3 +137,4 @@ Maschinenlesbare Schicht (Phase 1): [`schema/lkg/`](schema/lkg/README.md), Insta
 
 - [`TP/README.md`](TP/README.md): Abgrenzung der Ablagen (Technik, Fachwissen, Qualitätsstandard)
 - [FAR-Gestaltungsfall: Fachwissen für das Gutachten](TP/far-gestaltungsfall-fachwissen.md): Rollen-/Scope-Treue, DEMPE, Methodenwahl, Durchlaufkosten, Residualgewinn, Dokumentation und Fristen
+- [FAR Stufe 1: Fachmodell, Pflichtdaten und Datenbeschaffung](TP/far-stufe1-fachmodell-und-datenbeschaffung.md): Sechs-Ebenen-Sachverhalt, Soll-Prozess, FAR-Inventar E0 bis E4, Revisionsbedingungen, Pflichtdaten-Katalog, zweistufige FiBu-Datenbeschaffung, Mandatssite mit fünf SharePoint-Listen

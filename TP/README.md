@@ -13,6 +13,7 @@ Abgrenzung der drei Ablagen (Beschluss vom 22.12.2026):
 ## Inhalt
 
 - [`far-gestaltungsfall-fachwissen.md`](far-gestaltungsfall-fachwissen.md): Fachregeln für Gestaltungsfälle mit Hauptleistungen, Randthemen, DEMPE, Methodenwahl, Durchlaufkosten, Residualgewinn, Dokumentationspflichten und Fristen.
+- [`far-stufe1-fachmodell-und-datenbeschaffung.md`](far-stufe1-fachmodell-und-datenbeschaffung.md): Sechs-Ebenen-Sachverhalt (`oitax-facts-1.0`), vierzehnstufiger Soll-Prozess, quantifiziertes FAR-Inventar (E0 bis E4), Revisionsbedingungen für die Methodenwahl, sechsteiliger Pflichtdaten-Katalog, zweistufige FiBu-Datenbeschaffung, CH-Hub-Mandatssite mit fünf SharePoint-Listen.
 
 ## Hinweise
 
