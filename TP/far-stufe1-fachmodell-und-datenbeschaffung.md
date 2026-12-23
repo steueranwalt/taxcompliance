@@ -1,6 +1,6 @@
 # FAR Stufe 1: Fachmodell, Pflichtdaten und Datenbeschaffung
 
-Dieses Dokument ergänzt `far-gestaltungsfall-fachwissen.md` um das Fachmodell, das die technische Pipeline (Repo `steuerkanzlei`) und der Qualitätsstandard (Repo `qm`) voraussetzen. Es beantwortet die Frage: Welches Fachwissen ist auf einen Sachverhalt, ein FAR-Inventar und die Datenbeschaffung anzuwenden? Stand: 23.12.2026 (T-156, Umsetzung T-155 Stufe 1).
+Dieses Dokument ergänzt `far-gestaltungsfall-fachwissen.md` um das Fachmodell, das die technische Pipeline (Repo `steuerkanzlei`) und der Qualitätsstandard (Repo `qm`) voraussetzen. Es beantwortet die Frage: Welches Fachwissen ist auf einen Sachverhalt, ein FAR-Inventar und die Datenbeschaffung anzuwenden? Stand: 23.12.2026 (T-156, Umsetzung T-155 Stufe 1; abgeglichen und gehärtet in T-158). Standards: Redaktionsstandard `2026-12-20.1`, Projektstart-Standard `2026-12-20.1`, Sachverhalt `oitax-facts-1.0`, Validator-Gate `t154-gate-1.0`.
 
 Alle Beispiele sind synthetisch: Alpha AG (CH, Principal), Beta GmbH (DE, Routine-Dienstleister), Mandat 90001-1. Normverweise sind Arbeitsverweise; wo eine Fundstelle nicht geprüft ist, steht `[nicht verifiziert]`.
 
@@ -37,6 +37,22 @@ Der Soll-Prozess beschreibt den durchgängigen operativen Ablauf eines Principal
 12. Zahlungsfluss und Verbuchung in beiden Finanzbuchhaltungen
 13. Jährliche Soll-Ist-Abweichungsanalyse und Year-End-Adjustment, falls vertraglich vorgesehen
 14. Laufende Nachweis- und Dokumentationsablage (§ 90 Abs. 3 AO, GAufzV, Schweizer Belegpflichten)
+
+### Abbildung auf den 8-Phasen-Ablauf (Arbeitskonvention T-158)
+
+Der Soll-Prozess beschreibt den Ablauf beim Mandanten; die acht Phasen des Mandatsprozesses (Repo `qm`, Phase 0 bis 7, mit 3A und 3B) beschreiben die Bearbeitung des Mandats. Die Tabelle zeigt, in welchen Phasen ein Schritt fachlich bearbeitet wird. Jeder Schritt kommt in mindestens einer Phase vor.
+
+| Schritt | Phasen | Schritt | Phasen |
+|---|---|---|---|
+| 1 | 1, 2, 4, 5 | 8 | 1, 2, 4, 5 |
+| 2 | 1, 2, 4, 5 | 9 | 1, 2, 4, 5 |
+| 3 | 1, 2, 4, 5 | 10 | 1, 3A, 4, 5 |
+| 4 | 1, 2, 3B, 4, 5 | 11 | 1, 3A, 4, 5 |
+| 5 | 1, 2, 4, 5 | 12 | 1, 3A, 3B, 4, 5 |
+| 6 | 1, 2, 3B, 4, 5 | 13 | 1, 3A, 4, 5, 7 |
+| 7 | 1, 2, 4, 5 | 14 | 1, 3B, 4, 5, 7 |
+
+Phase 0 bearbeitet keinen Schritt (der Scope legt fest, welche Schritte relevant sind). Phase 6 prüft nur die vom Delta betroffenen Schritte. Phase 1 erfasst alle 14 Schritte im Sachverhalt, Phase 2 ordnet die Schritte 1 bis 9 den Funktionen und Risiken zu, Phase 3A bearbeitet die Schritte 10 bis 13 (Kostenbasis, Abrechnung, Abweichungsanalyse), Phase 3B die Schritte 4, 6, 12 und 14 (Abschlussvollmacht und Betriebsstätte, IC-Vertrag, Verbuchung, Dokumentation).
 
 Beispiel (synthetisch): Schliesst die Beta GmbH in Schritt 4 Endkundenverträge im eigenen Namen ab, ist das Routine-Profil nicht mehr haltbar. Das ist ein Revisionstrigger nach Abschnitt 4.
 
@@ -76,12 +92,12 @@ Beispiel (synthetisch): Für die Beta GmbH als Routine-Dienstleisterin der Alpha
 
 | Nr. | Teil | Inhalt |
 |---|---|---|
-| 1 | Mandats- und Auftragsstammdaten | Mandats- und Projektnummer, MOCO-Instanz (HH oder ZH), Arbeitsphase (`konzept`, `policy`, `dokumentation`, `bp`), verknüpfte Artefaktversionen, sachliches Gestaltungsziel, Varianten-Scope inklusive Betriebsstätten-Prüfoption |
+| 1 | Mandats- und Auftragsstammdaten | Mandats- und Projektnummer, MOCO-Instanz (HH oder ZH), Arbeitsphase (`konzept`, `policy`, `dokumentation`, `bp`), betroffene Rechtsordnungen (ISO-3166-Alpha-2 oder `EU`, nicht nur `CH` und `DE`), verknüpfte Artefaktversionen, sachliches Gestaltungsziel, Varianten-Scope inklusive Betriebsstätten-Prüfoption |
 | 2 | Konzern-, Schwellenwert- und Finanzdaten | Umsätze und konzerninterne Transaktionsvolumina für die Dokumentationspflichten (§ 90 Abs. 3 AO, § 6 GAufzV), Eigenkapital und Liquidität je Gesellschaft, segmentierte Kostenbasis mit Markierung potenzieller Durchlaufkosten |
 | 3 | Rollen, Substanz und Governance | Ist und Soll getrennt und ohne Doppelrollen je Leistungsbeziehung, FTE, Einsatztage, Aussendienst-Anteil, Kompetenzmatrix nach Ist-Nachweis und Soll vor Gründung |
 | 4 | Verbindlicher IC-Transaktionskatalog | Vollständige Liste mit Status und Bearbeitungstiefe, Register für interne Drittrechnungen und Vergleichsbelege, Abgrenzung Endkundenvertrag und IC-Leistung |
 | 5 | Historische Ist-FAR und DEMPE- und IP-Register | Inhaberschaft, historische und geplante DEMPE-Beiträge, Entscheidungsstatus (`offen`, `pruefungsbeduerftig`, `beschlossen`) für Funktionsverlagerung und Exit Tax (§ 1 Abs. 3b und 3c AStG) |
-| 6 | Strikte Ablagetrennung auf der Mandatssite | Primärbelege in `Handakte/`, bereinigter Sachverhalt und JSON-Datenmodell in `Arbeitspapiere/01_Sachverhalt/`, FAR- und Fachwürdigungs-JSON in `Arbeitspapiere/02_Fachwuerdigung/`, Gutachten-Entwürfe in `Arbeitspapiere/03_Gutachten/`, unabhängige Gegenprüfung in `Arbeitspapiere/04_Audit/` |
+| 6 | Strikte Ablagetrennung auf der Mandatssite | Steuerungsdateien (Register, Arbeitsaufträge `WP-NNN.md`) in `Arbeitspapiere/00_Projektsteuerung/`, Primärbelege in `Handakte/`, bereinigter Sachverhalt und JSON-Datenmodell in `Arbeitspapiere/01_Sachverhalt/`, FAR- und Fachwürdigungs-JSON in `Arbeitspapiere/02_Fachwuerdigung/`, Gutachten-Entwürfe in `Arbeitspapiere/03_Gutachten/`, unabhängige Gegenprüfung in `Arbeitspapiere/04_Audit/` |
 
 ## 6. Zweistufige Datenbeschaffung (Finanzdaten)
 
@@ -103,5 +119,9 @@ Jede TP-Mandatssite nutzt die einheitliche Grundstruktur des CH-Hubs: `Handakte`
 | 3. DEMPE & IP | Immaterielle Werte, § 1 Abs. 3b und 3c AStG | `AssetID`, `Bezeichnung`, `Typ`, `Zustand`, `RechtlicherInhaberID`, `D_EntwicklungPct`, `E_VerbesserungPct`, `M_ErhaltungPct`, `P_SchutzPct`, `E_VerwertungPct`, `Entscheidungsstatus`, `Evidenzgrad`, `Quelle` |
 | 4. Governance & Nachweise | Entscheidungsmatrix Ist und Soll | `GovID`, `Entscheidungsbereich`, `Zustand`, `EntscheiderEntityID`, `FunktionPerson`, `Nachweistyp` (Protokoll, Vertrag, Vollmacht, fehlend), `Evidenzgrad`, `VorGruendungErforderlich`, `Quelle` |
 | 5. CUP & Vergleichsbelege | Interne Drittpreise und Benchmark-Anker | `CupID`, `TransaktionID`, `Belegtyp` (Drittrechnung, Angebot, Vertrag), `Vergleichbarkeit` (hoch, mittel, eingeschraenkt), `PreisOderMarge`, `Waehrung`, `Anpassungsbedarf`, `DatumBeleg`, `AblagepfadHandakte`, `Quelle` |
+
+Fach-Agents und ihre Rollenkennungen in den Arbeitspaketen (`work_packages.json`): `sachverhalt`, `tp_far`, `betriebsstaette`, `funktionsverlagerung`, `quellensteuer`, `fibu`, `gutachten`, `auditor`. Erwartete Ausgangsformate eines Arbeitspakets: `json`, `yaml`, `md`, `docx`, `xlsx`, `pdf`, `zip`. Der Ablagestatus eines Dokuments lautet einheitlich `nur_entwurf`, `gespeichert_unverifiziert` oder `gespeichert_sha256_verifiziert` (nur dieser Wert gilt als belegt vorhanden).
+
+Exportdateien von Gutachten tragen den Namen `<Mandatsnummer-Projektnummer> <Bezeichnung> JJJJ-MM-TT.<ext>` (ohne Nummer `<Bezeichnung> JJJJ-MM-TT.<ext>`, keine Unterstriche, ISO-Datum am Ende), z. B. `90001-1 Überprüfung Verrechnungspreise 2026-12-23.docx`.
 
 Die Listen enthalten operative Mandatsdaten und gehören ausschliesslich in die jeweilige Mandatssite. In dieses Repository gehört nur das generische Fachmodell, nie Mandatsinhalt.
