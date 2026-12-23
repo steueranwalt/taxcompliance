@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "vz": 2025,
+  "formular_id": "anlage-sz",
+  "feldkatalog": "feldkatalog-anlage-sz-2025.json",
+  "stand": "2026-12-16",
+  "fragen": [
+    {
+      "id": "q_stamm",
+      "block": "Stammdaten",
+      "frage": "Wie lautet Ihr Name und Vorname, die (Betriebs-)Steuernummer und – falls vorhanden – die Wirtschafts-Identifikationsnummer? (wie in der Anlage EÜR)",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z01_name",
+        "z02_vorname",
+        "z03_steuernummer",
+        "z04_wirtschafts_idnr"
+      ],
+      "belege": [
+        "Steuerbescheid",
+        "Anlage EÜR"
+      ]
+    },
+    {
+      "id": "q_schwelle",
+      "block": "Notwendigkeit der Anlage SZ",
+      "frage": "Haben Sie 2025 betriebliche Schuldzinsen (ohne Zinsen für Darlehen zur Anschaffung/Herstellung von Anlagevermögen) von mehr als 2.050 EUR gezahlt?",
+      "erlaeuterung": "Nur wenn ja, ist die Anlage SZ auszufüllen. Die Frage steuert den Gesprächsverlauf und speist kein Feld unmittelbar.",
+      "antworttyp": "ja_nein",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [],
+      "belege": [
+        "Zinsbescheinigungen der Bank",
+        "Kontoauszüge",
+        "Darlehensverträge",
+        "Anlage EÜR Zeile 56"
+      ],
+      "ableitung": "Entscheidung über Erhebung der übrigen Fragen; Zeile 26 wird aus Anlage EÜR Z. 56 übertragen"
+    },
+    {
+      "id": "q_vorjahr",
+      "block": "Vorjahreswerte",
+      "frage": "Liegt die Anlage SZ des Vorjahres (VZ 2024) vor? Bitte nennen Sie die Werte aus den Zeilen 17 (kumulierte Über-/Unterentnahmen), 20 (kumulierte Entnahmen) und 23 (kumulierte Einlagen).",
+      "erlaeuterung": "Wurde im Vorjahr keine Anlage SZ übermittelt, müssen die Werte aus früheren Jahren ermittelt werden.",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur wenn Anlage SZ nach Schwelle erforderlich",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z16_kz315_ueber_unterentnahme_vorjahre",
+        "z19_kz325_entnahmen_vorjahre",
+        "z22_kz335_einlagen_vorjahre"
+      ],
+      "belege": [
+        "Anlage SZ des Vorjahres",
+        "Einkommensteuererklärung des Vorjahres"
+      ],
+      "ableitung": "Direkte Übernahme der Vorjahreswerte (Z. 17 → Z. 16, Z. 20 → Z. 19, Z. 23 → Z. 22)"
+    },
+    {
+      "id": "q_steuerfreie_gewinne",
+      "block": "Gewinnkorrekturen für § 4 Abs. 4a EStG",
+      "frage": "Hatten Sie 2025 steuerfreie Gewinne, die nicht in der Anlage EÜR enthalten sind (z. B. steuerfreie Veräußerungsgewinne)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur wenn vorhanden",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z07_kz151_steuerfreie_gewinne"
+      ],
+      "belege": [
+        "Veräußerungsverträge",
+        "Bescheide/Bescheinigungen"
+      ]
+    },
+    {
+      "id": "q_nicht_abziehbare_ba",
+      "block": "Gewinnkorrekturen für § 4 Abs. 4a EStG",
+      "frage": "Welche nicht abziehbaren Betriebsausgaben (z. B. Geschenke, Bewirtung, Fahrten Wohnung–Betrieb) sind in Ihrer Anlage EÜR enthalten?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur wenn nicht abziehbare Betriebsausgaben vorhanden",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z08_kz152_nicht_abziehbare_betriebsausgaben"
+      ],
+      "belege": [
+        "Anlage EÜR (Zeilen 62–67, 72–74)"
+      ],
+      "ableitung": "Aus Anlage EÜR: Zeilen 62 bis 67 (nicht abziehbar), Zeile 72 abzüglich Zeile 73, ggf. Zeile 74"
+    },
+    {
+      "id": "q_beteiligungsergebnisse",
+      "block": "Gewinnkorrekturen für § 4 Abs. 4a EStG",
+      "frage": "Haben Sie Gewinn-/Verlustanteile aus vermögensverwaltenden Personengesellschaften oder Ergebnisanteile aus Kostenträgergemeinschaften im Betrieb erfasst?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei solchen Beteiligungen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z09_kz153_beteiligungsergebnisse"
+      ],
+      "belege": [
+        "Feststellungsbescheid der Gesellschaft",
+        "Anlage EÜR Zeile 91"
+      ]
+    },
+    {
+      "id": "q_wechsel_veraeusserung",
+      "block": "Gewinnkorrekturen für § 4 Abs. 4a EStG",
+      "frage": "Haben Sie den Betrieb (teilweise) veräußert/aufgegeben oder die Gewinnermittlungsart gewechselt? Welcher Gewinn bzw. Verlust entstand, welche Hinzu-/Abrechnungen?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Veräußerung/Aufgabe/Wechsel der Gewinnermittlungsart",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z10_kz154_veraeusserungsgewinn_wechsel"
+      ],
+      "belege": [
+        "Veräußerungs-/Aufgabeabrechnung",
+        "Übergangsrechnung",
+        "Anlage EÜR Zeile 89"
+      ]
+    },
+    {
+      "id": "q_korrektur_schuldzinsen",
+      "block": "Schuldzinsen",
+      "frage": "Sind in anderen Zeilen als „Übrige Schuldzinsen“ (Z. 56 der Anlage EÜR) weitere abziehbare übrige Schuldzinsen enthalten, oder wurden Zinsen z. B. wegen Teilabzugsverbot gekürzt?",
+      "erlaeuterung": "Die übrigen Schuldzinsen selbst werden aus der Anlage EÜR (Zeile 56) übernommen.",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur wenn Korrekturen erforderlich sind",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z27_kz405_korrekturbetrag_schuldzinsen"
+      ],
+      "belege": [
+        "Zinsbescheinigungen",
+        "Darlehensverträge",
+        "Berechnung zum Teilabzugsverbot"
+      ]
+    }
+  ]
+}

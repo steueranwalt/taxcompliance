@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "vz": 2025,
+  "formular_id": "anlage-v-sonstige",
+  "feldkatalog": "feldkatalog-anlage-v-sonstige-2025.json",
+  "stand": "2026-12-16",
+  "fragen": [
+    {
+      "id": "vs_person",
+      "block": "Kopf",
+      "frage": "Wie lauten Name, Vorname und Steuernummer der Person, für die die Anlage V-Sonstige erstellt wird?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z01_name",
+        "z02_vorname",
+        "z03_steuernummer"
+      ],
+      "belege": [
+        "Stammdaten der Kanzlei",
+        "Steuerbescheid"
+      ]
+    },
+    {
+      "id": "vs_beteiligungen_a",
+      "block": "Beteiligungen (laut Feststellungsbescheid)",
+      "frage": "Sind Sie an Grundstücksgemeinschaften (z. B. Erbengemeinschaft), geschlossenen Immobilienfonds oder Bauherren-/Erwerbsgemeinschaften beteiligt? Bitte je Beteiligung: Bezeichnung, zuständiges Finanzamt, Steuernummer der Feststellung und Ihren Anteil an den Einkünften.",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "erlaeuterung": "Maßgeblich sind die im Feststellungsbescheid festgestellten Einkünfte des Beteiligten, nicht die eigene Berechnung. Weitere Gemeinschaften in gesonderter Aufstellung.",
+      "bedingung": "bei Beteiligungen (Person A)",
+      "wiederholbar_je": "Beteiligung",
+      "speist_felder": [
+        "z04_bezeichnung_gbr1_person_a",
+        "z05_finanzamt_gbr1_person_a",
+        "z06_steuernummer_gbr1_person_a",
+        "z06_kz856_einkuenfte_gbr1_person_a",
+        "z07_bezeichnung_gbr2_person_a",
+        "z08_finanzamt_gbr2_person_a",
+        "z09_steuernummer_gbr2_person_a",
+        "z09_kz858_einkuenfte_gbr2_person_a",
+        "z10_kz854_einkuenfte_weitere_gbr_person_a",
+        "z11_bezeichnung_fonds_person_a",
+        "z12_finanzamt_fonds_person_a",
+        "z13_steuernummer_fonds_person_a",
+        "z13_kz874_einkuenfte_fonds_person_a",
+        "z14_bezeichnung_bauherren_person_a",
+        "z15_finanzamt_bauherren_person_a",
+        "z16_steuernummer_bauherren_person_a",
+        "z16_kz876_einkuenfte_bauherren_person_a"
+      ],
+      "belege": [
+        "Feststellungsbescheid/Mitteilung über die gesonderte und einheitliche Feststellung",
+        "Mitteilung der Gemeinschaft/des Fonds"
+      ]
+    },
+    {
+      "id": "vs_beteiligungen_b",
+      "block": "Beteiligungen (laut Feststellungsbescheid)",
+      "frage": "Dieselben Angaben für die zweite Person bei Zusammenveranlagung (Person B).",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "bei Beteiligungen von Person B",
+      "wiederholbar_je": "Beteiligung",
+      "speist_felder": [
+        "z17_bezeichnung_gbr1_person_b",
+        "z18_finanzamt_gbr1_person_b",
+        "z19_steuernummer_gbr1_person_b",
+        "z19_kz857_einkuenfte_gbr1_person_b",
+        "z20_bezeichnung_gbr2_person_b",
+        "z21_finanzamt_gbr2_person_b",
+        "z22_steuernummer_gbr2_person_b",
+        "z22_kz859_einkuenfte_gbr2_person_b",
+        "z23_kz855_einkuenfte_weitere_gbr_person_b",
+        "z24_bezeichnung_fonds_person_b",
+        "z25_finanzamt_fonds_person_b",
+        "z26_steuernummer_fonds_person_b",
+        "z26_kz875_einkuenfte_fonds_person_b",
+        "z27_bezeichnung_bauherren_person_b",
+        "z28_finanzamt_bauherren_person_b",
+        "z29_steuernummer_bauherren_person_b",
+        "z29_kz877_einkuenfte_bauherren_person_b"
+      ],
+      "belege": [
+        "Feststellungsbescheid/Mitteilung über die gesonderte und einheitliche Feststellung"
+      ]
+    },
+    {
+      "id": "vs_widnr",
+      "block": "Sonstige Einkünfte",
+      "frage": "Wurde Ihnen vom Bundeszentralamt für Steuern eine Wirtschafts-Identifikationsnummer für die hier erklärte Vermietung/Verpachtung mitgeteilt (Person A / Person B)?",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "wenn eine W-IdNr für die Tätigkeit der Zeilen 31–36 mitgeteilt wurde",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z30_wirtschafts_idnr_person_a",
+        "z30_wirtschafts_idnr_person_b"
+      ],
+      "belege": [
+        "Mitteilung des BZSt"
+      ]
+    },
+    {
+      "id": "vs_untervermietung",
+      "block": "Sonstige Einkünfte",
+      "frage": "Haben Sie gemietete Räume untervermietet? Bitte Bezeichnung, die Einkünfte (Einnahmen abzüglich Ihrer anteiligen Kosten) je Person.",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "bei Einkünften aus Untervermietung von gemieteten Räumen",
+      "wiederholbar_je": "Untermietverhältnis",
+      "speist_felder": [
+        "z31_untervermietung_bezeichnung",
+        "z31_kz866_untervermietung_person_a",
+        "z31_kz867_untervermietung_person_b"
+      ],
+      "belege": [
+        "Untermietvertrag",
+        "Hauptmietvertrag",
+        "Kontoauszüge"
+      ]
+    },
+    {
+      "id": "vs_unbebaut_rechte",
+      "block": "Sonstige Einkünfte",
+      "frage": "Haben Sie 2025 Einkünfte aus unbebauten Grundstücken (z. B. Parkplatz), anderem unbeweglichen Vermögen (z. B. Schiffe), Sachinbegriffen (z. B. Geschäftseinrichtung) oder aus der Überlassung von Rechten (z. B. Erbbaurecht, Urheberrechte)? Bezeichnung und Einkünfte je Person.",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "bei Einkünften dieser Art",
+      "wiederholbar_je": "Überlassung",
+      "speist_felder": [
+        "z32_unbebaute_grundstuecke_bezeichnung",
+        "z32_unbebaute_grundstuecke_person_a",
+        "z32_unbebaute_grundstuecke_person_b",
+        "z33_anderes_unbewegliches_vermoegen_bezeichnung",
+        "z33_anderes_unbewegliches_vermoegen_person_a",
+        "z33_anderes_unbewegliches_vermoegen_person_b",
+        "z34_sachinbegriffe_bezeichnung",
+        "z34_sachinbegriffe_person_a",
+        "z34_sachinbegriffe_person_b",
+        "z35_ueberlassung_rechte_bezeichnung",
+        "z35_ueberlassung_rechte_person_a",
+        "z35_ueberlassung_rechte_person_b"
+      ],
+      "belege": [
+        "Miet-/Pacht-/Lizenzverträge",
+        "Kontoauszüge",
+        "Aufstellung der Kosten"
+      ],
+      "ableitung": "Einkünfte = Einnahmen − Werbungskosten je Art; Summe in Z. 36 wird berechnet"
+    },
+    {
+      "id": "vs_zinsen",
+      "block": "Sonstige Einkünfte",
+      "frage": "Haben Sie Prozess- oder Verzugszinsen erhalten, die mit Ihrer Vermietung zusammenhängen (z. B. aus einer erfolgreich eingeklagten Mietforderung)? Bezeichnung und Betrag je Person.",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "bei vereinnahmten Prozess-/Verzugszinsen, die mit der Vermietungs-/Verpachtungstätigkeit zusammenhängen",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z37_prozess_verzugszinsen_bezeichnung",
+        "z37_kz864_prozess_verzugszinsen_person_a",
+        "z37_kz865_prozess_verzugszinsen_person_b"
+      ],
+      "belege": [
+        "Urteil/Vergleich",
+        "Zinsabrechnung",
+        "Kontoauszug"
+      ]
+    },
+    {
+      "id": "vs_34",
+      "block": "Besondere Einkünfte",
+      "frage": "Sind in Ihren Vermietungseinkünften (Anlage V und/oder V-Sonstige) Einkünfte enthalten, für die die ermäßigte Besteuerung (§ 34 Abs. 1 EStG, z. B. Nachzahlungen für mehrere Jahre) gilt? Bezeichnung und Betrag je Person.",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "bei Einkünften mit ermäßigter Besteuerung nach § 34 Abs. 1 EStG (in Anlage V und / oder Anlage V-Sonstige enthalten)",
+      "wiederholbar_je": null,
+      "speist_felder": [
+        "z38_ermaessigt_34_bezeichnung",
+        "z38_kz862_ermaessigt_34_person_a",
+        "z38_kz863_ermaessigt_34_person_b"
+      ],
+      "belege": [
+        "Nachzahlungsvereinbarung/Abrechnung",
+        "Berechnung des Steuerberaters"
+      ]
+    },
+    {
+      "id": "vs_15b",
+      "block": "Besondere Einkünfte",
+      "frage": "Haben Sie Einkünfte aus Gesellschaften/Gemeinschaften/Modellen, bei denen die Verlustverrechnung nach § 15b EStG (Steuerstundungsmodell) gilt? Bezeichnung und Betrag je Person.",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "bei Einkünften aus Gesellschaften / Gemeinschaften / ähnlichen Modellen i. S. d. § 15b EStG (laut gesonderter Aufstellung)",
+      "wiederholbar_je": "Modell",
+      "speist_felder": [
+        "z39_steuerstundungsmodelle_bezeichnung",
+        "z39_steuerstundungsmodelle_person_a",
+        "z39_steuerstundungsmodelle_person_b"
+      ],
+      "belege": [
+        "Gesonderte Aufstellung/Feststellungsbescheid",
+        "Fondsprospekt/Mitteilung des Initiators"
+      ]
+    }
+  ]
+}

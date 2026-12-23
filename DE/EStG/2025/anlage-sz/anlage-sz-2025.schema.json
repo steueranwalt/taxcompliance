@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/steueranwalt/taxcompliance/DE/EStG/2025/anlage-sz/anlage-sz-2025.schema.json",
+  "title": "Anlage SZ 2025 – Datensatz zum Ausfüllen",
+  "description": "Ein Datensatz für Anlage SZ (VZ 2025). Felder und Zeilen siehe feldkatalog-anlage-sz-2025.json. Nicht betroffene Zeilen nicht ausfüllen (auch nicht mit 0,00). Bedingte Pflichten stehen in den Property-Beschreibungen.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "z01_name": {
+      "type": "string",
+      "description": "Z. 1, ohne Kz: Name des Steuerpflichtigen"
+    },
+    "z02_vorname": {
+      "type": "string",
+      "description": "Z. 2, ohne Kz: Vorname"
+    },
+    "z03_steuernummer": {
+      "type": "string",
+      "pattern": "^[0-9]{10,13}$",
+      "description": "Z. 3, ohne Kz: (Betriebs-)Steuernummer"
+    },
+    "z04_wirtschafts_idnr": {
+      "type": "string",
+      "description": "Z. 4, ohne Kz: Wirtschafts-Identifikationsnummer [bedingt: Nur wenn vergeben]"
+    },
+    "z05_betriebseinnahmen": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 5, ohne Kz: Betriebseinnahmen (Übertrag aus Zeile 23 der Anlage EÜR) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z06_betriebsausgaben": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 6, ohne Kz: abzüglich Betriebsausgaben (Übertrag aus Zeile 75 der Anlage EÜR) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z07_kz151_steuerfreie_gewinne": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 7, Kz 151: zuzüglich steuerfreie Gewinne, die nicht in der Anlage EÜR enthalten sind"
+    },
+    "z08_kz152_nicht_abziehbare_betriebsausgaben": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 8, Kz 152: abzüglich nicht abziehbare Betriebsausgaben"
+    },
+    "z09_kz153_beteiligungsergebnisse": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 9, Kz 153: zuzüglich Gewinne bzw. abzüglich Verluste aus Beteiligungen an vermögensverwaltenden Personengesellschaften und abzüglich Ergebnisanteile aus Kostenträgergemeinschaften (in Zeile 91 der Anlage EÜR enthalten)"
+    },
+    "z10_kz154_veraeusserungsgewinn_wechsel": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 10, Kz 154: zuzüglich Veräußerungs-/Aufgabegewinn bzw. abzüglich Veräußerungs-/Aufgabeverlust und zuzüglich Hinzu- bzw. abzüglich Abrechnungen beim Wechsel der Gewinnermittlungsart"
+    },
+    "z11_massgeblicher_gewinn": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 11, ohne Kz: Maßgeblicher Gewinn/Verlust für Zwecke des § 4 Abs. 4a EStG (in Zeile 13 eintragen) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z12_kz100_entnahmen": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 12, Kz 100: Entnahmen (Übertrag aus Zeile 106 der Anlage EÜR) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z13_gewinn_verlust": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 13, ohne Kz: abzüglich Gewinn/zuzüglich Verlust (Betrag aus Zeile 11) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z14_kz210_einlagen": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 14, Kz 210: Einlagen (Übertrag aus Zeile 107 der Anlage EÜR) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z15_ueber_unterentnahme_laufend": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 15, ohne Kz: Über-/Unterentnahme des laufenden Wirtschaftsjahres [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z16_kz315_ueber_unterentnahme_vorjahre": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 16, Kz 315: zuzüglich Über-/abzüglich Unterentnahmen der vorangegangenen Wirtschaftsjahre (Betrag aus Zeile 17 der Anlage SZ des Vorjahres)"
+    },
+    "z17_kumulierte_ueber_unterentnahmen": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 17, ohne Kz: Kumulierte Über-/Unterentnahmen [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z18_entnahmen_laufend": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 18, ohne Kz: Entnahmen des laufenden Wirtschaftsjahres (Betrag aus Zeile 12) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z19_kz325_entnahmen_vorjahre": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 19, Kz 325: Entnahmen der vorangegangenen Wirtschaftsjahre (Betrag aus Zeile 20 der Anlage SZ des Vorjahres)"
+    },
+    "z20_kumulierte_entnahmen": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 20, ohne Kz: Kumulierte Entnahmen [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z21_einlagen_laufend": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 21, ohne Kz: Einlagen des laufenden Wirtschaftsjahres (Betrag aus Zeile 14) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z22_kz335_einlagen_vorjahre": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 22, Kz 335: Einlagen der vorangegangenen Wirtschaftsjahre (Betrag aus Zeile 23 der Anlage SZ des Vorjahres)"
+    },
+    "z23_kumulierte_einlagen": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 23, ohne Kz: Kumulierte Einlagen [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z24_kumulierter_entnahmenueberschuss": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 24, ohne Kz: Kumulierter Entnahmenüberschuss [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z25_sechs_prozent": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 25, ohne Kz: 6 % des niedrigeren Betrags aus Zeile 17 oder 24 (Ergibt sich in Zeile 17 oder 24 ein negativer Betrag, ist hier der Wert „0“ einzutragen.) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z26_uebrige_schuldzinsen": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 26, ohne Kz: Übrige Schuldzinsen (Übertrag aus Zeile 56 der Anlage EÜR) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z27_kz405_korrekturbetrag_schuldzinsen": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 27, Kz 405: Korrekturbetrag zu den übrigen Schuldzinsen (siehe Anleitung zur Anlage EÜR)"
+    },
+    "z28_kuerzungsbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 28, ohne Kz: Kürzungsbetrag gem. § 4 Abs. 4a Satz 4 EStG [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z29_hoechstbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 29, ohne Kz: Höchstbetrag der nicht abziehbaren Schuldzinsen (Ergibt sich ein negativer Betrag, ist hier der Wert „0“ einzutragen.) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    },
+    "z30_hinzurechnungsbetrag": {
+      "type": "number",
+      "multipleOf": 0.01,
+      "description": "Z. 30, ohne Kz: Niedrigerer Betrag aus Zeile 25 oder 29 (Übertrag in Zeile 96 der Anlage EÜR) [berechnet/Übertrag, wird von ELSTER ermittelt]"
+    }
+  },
+  "required": [
+    "z01_name",
+    "z02_vorname",
+    "z03_steuernummer"
+  ]
+}

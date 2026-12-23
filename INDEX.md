@@ -4,6 +4,12 @@
 
 ## Deutsches Steuerrecht (`DE/`)
 
+### Steuererklärungen: Katalog und Schemas
+
+- [Katalog der Steuererklärungen und -anmeldungen (Ebene 1)](DE/erklaerungen-katalog.md) — Übersicht aller Erklärungen/Anlagen mit Rechtsgrundlage und Abgabeweg; maschinenlesbar [`DE/erklaerungen-katalog.json`](DE/erklaerungen-katalog.json), Schema [`DE/erklaerungen-katalog.schema.json`](DE/erklaerungen-katalog.schema.json)
+- [`DE/schemas/erklaerung-feldkatalog.schema.json`](DE/schemas/erklaerung-feldkatalog.schema.json) — gemeinsames Schema der Feldkataloge (Ebene 2)
+- [`DE/schemas/erklaerung-erhebungsliste.schema.json`](DE/schemas/erklaerung-erhebungsliste.schema.json) — gemeinsames Schema der Erhebungslisten (Ebene 3)
+
 ### ELSTER-Infrastruktur
 
 - Übersicht: [`DE/README.md`](DE/README.md)
@@ -23,7 +29,19 @@
 - Übersicht: [`DE/AO/README.md`](DE/AO/README.md)
 
 ### Einkommensteuer (EStG)
-_noch keine Dokumente_
+
+- Übersicht: [`DE/EStG/README.md`](DE/EStG/README.md) — drei Ebenen, Ordnerstruktur, Zahlen, bekannte Lücken (Anlage S, Anlage FG)
+- [Anlage AUS (VZ 2025)](DE/EStG/2025/anlage-aus/README.md) — Ausländische Einkünfte und Steuern; 61 Felder, 14 Erhebungsfragen ([Feldkatalog](DE/EStG/2025/anlage-aus/formulardaten-anlage-aus-2025.md), [Erhebungsliste](DE/EStG/2025/anlage-aus/erhebungsliste-anlage-aus-2025.md))
+- [Anlage AVEÜR (VZ 2025)](DE/EStG/2025/anlage-aveuer/README.md) — Anlageverzeichnis / Umlaufvermögen zur EÜR; 96 Felder, 19 Erhebungsfragen ([Feldkatalog](DE/EStG/2025/anlage-aveuer/formulardaten-anlage-aveuer-2025.md), [Erhebungsliste](DE/EStG/2025/anlage-aveuer/erhebungsliste-anlage-aveuer-2025.md))
+- [Anlage EÜR (VZ 2025)](DE/EStG/2025/anlage-euer/README.md) — Einnahmenüberschussrechnung (§ 4 Abs. 3 EStG); 114 Felder, 59 Erhebungsfragen ([Feldkatalog](DE/EStG/2025/anlage-euer/formulardaten-anlage-euer-2025.md), [Erhebungsliste](DE/EStG/2025/anlage-euer/erhebungsliste-anlage-euer-2025.md))
+- [Anlage FG-S (VZ 2025)](DE/EStG/2025/anlage-fg-s/README.md) — Feststellung der Einkünfte aus selbständiger Arbeit; 6 Felder, 5 Erhebungsfragen ([Feldkatalog](DE/EStG/2025/anlage-fg-s/formulardaten-anlage-fg-s-2025.md), [Erhebungsliste](DE/EStG/2025/anlage-fg-s/erhebungsliste-anlage-fg-s-2025.md))
+- [Anlage SZ (VZ 2025)](DE/EStG/2025/anlage-sz/README.md) — Nicht abziehbare Schuldzinsen (zur EÜR); 30 Felder, 8 Erhebungsfragen ([Feldkatalog](DE/EStG/2025/anlage-sz/formulardaten-anlage-sz-2025.md), [Erhebungsliste](DE/EStG/2025/anlage-sz/erhebungsliste-anlage-sz-2025.md))
+- [Anlage V-FeWo (VZ 2025)](DE/EStG/2025/anlage-v-fewo/README.md) — Ferienwohnungen / kurzfristige Vermietung; 52 Felder, 17 Erhebungsfragen ([Feldkatalog](DE/EStG/2025/anlage-v-fewo/formulardaten-anlage-v-fewo-2025.md), [Erhebungsliste](DE/EStG/2025/anlage-v-fewo/erhebungsliste-anlage-v-fewo-2025.md))
+- [Anlage V-Sonstige (VZ 2025)](DE/EStG/2025/anlage-v-sonstige/README.md) — Weitere Einkünfte aus Vermietung/Verpachtung; 65 Felder, 9 Erhebungsfragen ([Feldkatalog](DE/EStG/2025/anlage-v-sonstige/formulardaten-anlage-v-sonstige-2025.md), [Erhebungsliste](DE/EStG/2025/anlage-v-sonstige/erhebungsliste-anlage-v-sonstige-2025.md))
+- [Anlage V (VZ 2025)](DE/EStG/2025/anlage-v/README.md) — Vermietung/Verpachtung bebauter Grundstücke; 168 Felder, 38 Erhebungsfragen ([Feldkatalog](DE/EStG/2025/anlage-v/formulardaten-anlage-v-2025.md), [Erhebungsliste](DE/EStG/2025/anlage-v/erhebungsliste-anlage-v-2025.md))
+- [ESt 1 A (VZ 2025)](DE/EStG/2025/est1a/README.md) — Hauptvordruck, unbeschränkt Steuerpflichtige; 65 Felder, 22 Erhebungsfragen ([Feldkatalog](DE/EStG/2025/est1a/formulardaten-est1a-2025.md), [Erhebungsliste](DE/EStG/2025/est1a/erhebungsliste-est1a-2025.md))
+- [ESt 1 C (VZ 2025)](DE/EStG/2025/est1c/README.md) — Hauptvordruck, beschränkt Steuerpflichtige; 126 Felder, 28 Erhebungsfragen ([Feldkatalog](DE/EStG/2025/est1c/formulardaten-est1c-2025.md), [Erhebungsliste](DE/EStG/2025/est1c/erhebungsliste-est1c-2025.md))
+- [ESt 1 D (VZ 2025)](DE/EStG/2025/est1d/README.md) — Gesonderte Feststellung (Einzelunternehmer, mehrere Finanzämter); 11 Felder, 5 Erhebungsfragen ([Feldkatalog](DE/EStG/2025/est1d/formulardaten-est1d-2025.md), [Erhebungsliste](DE/EStG/2025/est1d/erhebungsliste-est1d-2025.md))
 
 ### Körperschaftsteuer (KStG)
 _noch keine Dokumente_
@@ -32,7 +50,10 @@ _noch keine Dokumente_
 _noch keine Dokumente_
 
 ### Umsatzsteuer (UStG)
-_noch keine Dokumente_
+
+- Übersicht: [`DE/UStG/README.md`](DE/UStG/README.md) — drei Ebenen, Ordnerstruktur, Zahlen, bekannte Lücken
+- [Anlage UN (VZ 2025)](DE/UStG/2025/anlage-un/README.md) — Umsatzsteuererklärung für im Ausland ansässige Unternehmer; 25 Felder, 9 Erhebungsfragen ([Feldkatalog](DE/UStG/2025/anlage-un/formulardaten-anlage-un-2025.md), [Erhebungsliste](DE/UStG/2025/anlage-un/erhebungsliste-anlage-un-2025.md))
+- [USt 2 A (VZ 2025)](DE/UStG/2025/ust2a/README.md) — Umsatzsteuererklärung; 155 Felder, 54 Erhebungsfragen ([Feldkatalog](DE/UStG/2025/ust2a/formulardaten-ust2a-2025.md), [Erhebungsliste](DE/UStG/2025/ust2a/erhebungsliste-ust2a-2025.md))
 
 ### Erbschaft- und Schenkungsteuer (ErbStG)
 _noch keine Dokumente_

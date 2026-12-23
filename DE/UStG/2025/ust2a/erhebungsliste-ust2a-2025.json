@@ -1,0 +1,943 @@
+{
+  "schema_version": "1.0",
+  "vz": 2025,
+  "formular_id": "ust2a",
+  "feldkatalog": "feldkatalog-ust2a-2025.json",
+  "stand": "2026-12-16",
+  "fragen": [
+    {
+      "id": "a_steuernummer_finanzamt",
+      "block": "A. Stammdaten und Allgemeines",
+      "frage": "Wie lautet die Steuernummer für die Umsatzsteuer und welches Finanzamt ist zuständig?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "speist_felder": [
+        "z01_finanzamt",
+        "z02_steuernummer"
+      ],
+      "belege": [
+        "Steuerbescheid / Zuteilungsschreiben des Finanzamts",
+        "Umsatzsteuer-Voranmeldung des Vorjahres"
+      ]
+    },
+    {
+      "id": "a_wirtschafts_idnr",
+      "block": "A. Stammdaten und Allgemeines",
+      "frage": "Haben Sie vom Bundeszentralamt für Steuern bereits eine Wirtschafts-Identifikationsnummer erhalten? Wenn ja, wie lautet sie?",
+      "antworttyp": "text",
+      "pflicht": "optional",
+      "bedingung": null,
+      "speist_felder": [
+        "z04_wirtschafts_idnr"
+      ],
+      "belege": [
+        "Mitteilung des BZSt"
+      ],
+      "erlaeuterung": "Nur angeben, wenn bereits zugeteilt."
+    },
+    {
+      "id": "a_unternehmen",
+      "block": "A. Stammdaten und Allgemeines",
+      "frage": "Wie lautet der Name des Unternehmers (Firma / Name laut Handelsregister bzw. Gewerbeanmeldung), gibt es einen abweichenden Firmennamen, und welche Art von Unternehmen ist es?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "speist_felder": [
+        "z05_name_unternehmer",
+        "z06_firmenname",
+        "z07_art_unternehmen"
+      ],
+      "belege": [
+        "Handelsregisterauszug",
+        "Gewerbeanmeldung",
+        "Vorjahreserklärung"
+      ]
+    },
+    {
+      "id": "a_anschrift",
+      "block": "A. Stammdaten und Allgemeines",
+      "frage": "Wie lautet die Anschrift des Unternehmens (Straße, Hausnummer, PLZ, Ort) – oder alternativ das Postfach?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "speist_felder": [
+        "z08_strasse",
+        "z09_hausnummer",
+        "z09_hausnummerzusatz",
+        "z09_adressergaenzung",
+        "z10_plz",
+        "z10_ort",
+        "z11_plz_postfach",
+        "z11_postfach"
+      ],
+      "belege": [
+        "Handelsregisterauszug",
+        "Gewerbeanmeldung",
+        "Vorjahreserklärung"
+      ]
+    },
+    {
+      "id": "a_telefon",
+      "block": "A. Stammdaten und Allgemeines",
+      "frage": "Unter welcher Telefonnummer ist das Unternehmen für Rückfragen des Finanzamts erreichbar? (freiwillig)",
+      "antworttyp": "text",
+      "pflicht": "optional",
+      "bedingung": null,
+      "speist_felder": [
+        "z12_telefon"
+      ],
+      "belege": []
+    },
+    {
+      "id": "a_berichtigung",
+      "block": "A. Stammdaten und Allgemeines",
+      "frage": "Handelt es sich um eine berichtigte Erklärung, d. h. wurde für 2025 bereits eine Umsatzsteuererklärung abgegeben?",
+      "antworttyp": "ja_nein",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "speist_felder": [
+        "z03_kz110_berichtigte_erklaerung"
+      ],
+      "belege": [
+        "Bisher abgegebene Erklärung / Übermittlungsprotokoll"
+      ]
+    },
+    {
+      "id": "a_auslandsansaessig",
+      "block": "A. Stammdaten und Allgemeines",
+      "frage": "Hat das Unternehmen Wohnsitz, Sitz oder Geschäftsleitung im Ausland (außerhalb des Geltungsbereichs des UStG)?",
+      "antworttyp": "ja_nein",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "speist_felder": [
+        "z14_kz125_im_ausland_ansaessig"
+      ],
+      "belege": [
+        "Handelsregister-/Gründungsunterlagen",
+        "Ansässigkeitsbescheinigung"
+      ],
+      "erlaeuterung": "Bei Ja ist zusätzlich die Anlage UN auszufüllen (eigene Erhebungsliste)."
+    },
+    {
+      "id": "a_fiskalvertreter",
+      "block": "A. Stammdaten und Allgemeines",
+      "frage": "Wird das Unternehmen als Fiskalvertreter (§ 22a UStG) für andere Unternehmer tätig?",
+      "antworttyp": "ja_nein",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "speist_felder": [
+        "z15_kz126_fiskalvertreter"
+      ],
+      "belege": [
+        "Fiskalvertretungsvertrag"
+      ],
+      "erlaeuterung": "Bei Ja ist zusätzlich die Anlage FV auszufüllen (nicht Gegenstand dieser Erhebung)."
+    },
+    {
+      "id": "a_kleinunternehmer_wechsel",
+      "block": "A. Stammdaten und Allgemeines",
+      "frage": "Sind Sie 2025 von der Kleinunternehmer-Regelung (§ 19 UStG) zur Regelbesteuerung gewechselt (Umsatzgrenze überschritten oder auf die Kleinunternehmer-Regelung verzichtet)? Wenn ja, an welchem Datum?",
+      "antworttyp": "datum",
+      "pflicht": "bedingt",
+      "bedingung": null,
+      "speist_felder": [
+        "z16_kz136_wechsel_kleinunternehmer"
+      ],
+      "belege": [
+        "Umsatzaufstellung 2025 mit Datum der Grenzüberschreitung",
+        "Verzichtserklärung"
+      ],
+      "erlaeuterung": "Überschreiten der 25.000-€-Grenze bei Gründung bzw. der 100.000-€-Grenze: Datum des Umsatzes, mit dem die Grenze überschritten wurde; bei Verzicht: 01.01.2025."
+    },
+    {
+      "id": "a_unternehmereigenschaft",
+      "block": "A. Stammdaten und Allgemeines",
+      "frage": "Bestand das Unternehmen nicht das ganze Jahr 2025 (Gründung, Aufgabe, Unterbrechung)? Wenn ja: Von wann bis wann (Tag und Monat), ggf. in zwei Zeiträumen?",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "nur falls nicht vom 1. Januar bis 31. Dezember 2025",
+      "speist_felder": [
+        "z17_zeitraum_1",
+        "z18_zeitraum_2"
+      ],
+      "belege": [
+        "Gewerbean-/-abmeldung",
+        "Handelsregisterauszug"
+      ]
+    },
+    {
+      "id": "a_soll_ist",
+      "block": "A. Stammdaten und Allgemeines",
+      "frage": "Wie wird die Umsatzsteuer berechnet: nach vereinbarten Entgelten (Soll-Versteuerung), nach vereinnahmten Entgelten (Ist-Versteuerung) oder nur für einzelne Unternehmensteile nach vereinnahmten Entgelten?",
+      "antworttyp": "auswahl",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "speist_felder": [
+        "z19_kz133_steuer_berechnet_nach"
+      ],
+      "belege": [
+        "Genehmigung der Ist-Versteuerung (§ 20 UStG)",
+        "Vorjahreserklärung"
+      ],
+      "auswahlwerte": [
+        "1 = vereinbarte Entgelte (Soll)",
+        "2 = vereinnahmte Entgelte (Ist, § 20 UStG)",
+        "3 = vereinnahmte Entgelte nur für einzelne Unternehmensteile"
+      ]
+    },
+    {
+      "id": "a_verrechnung",
+      "block": "A. Stammdaten und Allgemeines",
+      "frage": "Soll ein Erstattungsbetrag mit Steuerschulden verrechnet werden oder ist der Erstattungsbetrag abgetreten?",
+      "antworttyp": "ja_nein",
+      "pflicht": "optional",
+      "bedingung": null,
+      "speist_felder": [
+        "z20_kz129_verrechnung_erstattung"
+      ],
+      "belege": [
+        "Verrechnungsantrag",
+        "Abtretungsanzeige"
+      ]
+    },
+    {
+      "id": "a_ergaenzende_angaben",
+      "block": "A. Stammdaten und Allgemeines",
+      "frage": "Gibt es weitere oder abweichende Sachverhalte, die das Finanzamt berücksichtigen soll?",
+      "antworttyp": "ja_nein",
+      "pflicht": "optional",
+      "bedingung": null,
+      "speist_felder": [
+        "z21_kz123_ergaenzende_angaben"
+      ],
+      "belege": [
+        "Gesondertes Blatt „Ergänzende Angaben zur Steuererklärung“"
+      ]
+    },
+    {
+      "id": "b_19",
+      "block": "B. Steuerpflichtige Umsätze",
+      "frage": "Wie hoch waren Ihre Netto-Umsätze 2025 (Lieferungen und sonstige Leistungen) zum Steuersatz von 19 %?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn solche Umsätze 2025 vorliegen",
+      "speist_felder": [
+        "z22_kz177_bmg_19"
+      ],
+      "belege": [
+        "Summen- und Saldenliste / Umsatzsteuer-Konten der Buchhaltung",
+        "Umsatzsteuer-Voranmeldungen 2025",
+        "Ausgangsrechnungen"
+      ],
+      "erlaeuterung": "Netto-Entgelte (ohne Umsatzsteuer), in ganzen Euro.",
+      "ableitung": "Summe der Netto-Entgelte des Jahres in ganzen Euro; Steuer errechnet ELSTER."
+    },
+    {
+      "id": "b_wertabgaben_19",
+      "block": "B. Steuerpflichtige Umsätze",
+      "frage": "Haben Sie 2025 Gegenstände oder Leistungen unentgeltlich entnommen oder abgegeben (z. B. Privatentnahmen, Geschenke, private Nutzung) zu 19 %? Welche Beträge (Lieferungen § 3 Abs. 1b / sonstige Leistungen § 3 Abs. 9a UStG)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn solche Umsätze 2025 vorliegen",
+      "speist_felder": [
+        "z23_kz178_bmg_wa_1b_19",
+        "z24_kz179_bmg_wa_9a_19"
+      ],
+      "belege": [
+        "Summen- und Saldenliste / Umsatzsteuer-Konten der Buchhaltung",
+        "Umsatzsteuer-Voranmeldungen 2025",
+        "Ausgangsrechnungen",
+        "Entnahmebelege",
+        "Aufstellung private Nutzung (z. B. Fahrtenbuch)"
+      ],
+      "erlaeuterung": "Netto-Entgelte (ohne Umsatzsteuer), in ganzen Euro.",
+      "ableitung": "Summe der Netto-Entgelte des Jahres in ganzen Euro; Steuer errechnet ELSTER."
+    },
+    {
+      "id": "b_7",
+      "block": "B. Steuerpflichtige Umsätze",
+      "frage": "Wie hoch waren Ihre Netto-Umsätze 2025 zum ermäßigten Steuersatz von 7 %?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn solche Umsätze 2025 vorliegen",
+      "speist_felder": [
+        "z25_kz275_bmg_7"
+      ],
+      "belege": [
+        "Summen- und Saldenliste / Umsatzsteuer-Konten der Buchhaltung",
+        "Umsatzsteuer-Voranmeldungen 2025",
+        "Ausgangsrechnungen"
+      ],
+      "erlaeuterung": "Netto-Entgelte (ohne Umsatzsteuer), in ganzen Euro.",
+      "ableitung": "Summe der Netto-Entgelte des Jahres in ganzen Euro; Steuer errechnet ELSTER."
+    },
+    {
+      "id": "b_wertabgaben_7",
+      "block": "B. Steuerpflichtige Umsätze",
+      "frage": "Unentgeltliche Entnahmen/Abgaben zu 7 %: Welche Beträge (Lieferungen § 3 Abs. 1b / sonstige Leistungen § 3 Abs. 9a UStG)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn solche Umsätze 2025 vorliegen",
+      "speist_felder": [
+        "z26_kz195_bmg_wa_1b_7",
+        "z27_kz196_bmg_wa_9a_7"
+      ],
+      "belege": [
+        "Summen- und Saldenliste / Umsatzsteuer-Konten der Buchhaltung",
+        "Umsatzsteuer-Voranmeldungen 2025",
+        "Ausgangsrechnungen",
+        "Entnahmebelege"
+      ],
+      "erlaeuterung": "Netto-Entgelte (ohne Umsatzsteuer), in ganzen Euro.",
+      "ableitung": "Summe der Netto-Entgelte des Jahres in ganzen Euro; Steuer errechnet ELSTER."
+    },
+    {
+      "id": "b_0",
+      "block": "B. Steuerpflichtige Umsätze",
+      "frage": "Hatten Sie 2025 Umsätze, die mit 0 % besteuert wurden (z. B. bestimmte Photovoltaik-Lieferungen)? Wie hoch waren sie, auch als unentgeltliche Wertabgaben?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn solche Umsätze 2025 vorliegen",
+      "speist_felder": [
+        "z28_kz157_bmg_0",
+        "z29_kz158_bmg_wa_1b_0",
+        "z30_kz159_bmg_wa_9a_0"
+      ],
+      "belege": [
+        "Summen- und Saldenliste / Umsatzsteuer-Konten der Buchhaltung",
+        "Umsatzsteuer-Voranmeldungen 2025",
+        "Ausgangsrechnungen",
+        "Ausgangsrechnungen mit 0 % USt"
+      ],
+      "erlaeuterung": "Netto-Entgelte (ohne Umsatzsteuer), in ganzen Euro.",
+      "ableitung": "Summe der Netto-Entgelte des Jahres in ganzen Euro; Steuer errechnet ELSTER."
+    },
+    {
+      "id": "b_andere_satz",
+      "block": "B. Steuerpflichtige Umsätze",
+      "frage": "Hatten Sie Umsätze zu anderen Steuersätzen (nicht 19 %, 7 % oder 0 %)? Netto-Umsatz und darauf entfallende Steuer?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn solche Umsätze 2025 vorliegen",
+      "speist_felder": [
+        "z31_kz155_bmg_andere_steuersaetze",
+        "z31_kz156_steuer_andere_steuersaetze"
+      ],
+      "belege": [
+        "Summen- und Saldenliste / Umsatzsteuer-Konten der Buchhaltung",
+        "Umsatzsteuer-Voranmeldungen 2025",
+        "Ausgangsrechnungen"
+      ],
+      "erlaeuterung": "Netto-Entgelt in ganzen Euro; Steuer in Euro und Cent.",
+      "ableitung": "Summe der Netto-Entgelte des Jahres in ganzen Euro; Steuer errechnet ELSTER."
+    },
+    {
+      "id": "b_landwirtschaft",
+      "block": "B. Land- und Forstwirtschaft (§ 24 UStG)",
+      "frage": "Betreiben Sie einen land- oder forstwirtschaftlichen Betrieb mit Durchschnittssatzbesteuerung (§ 24 UStG)? Wenn ja: Umsätze mit Sägewerkserzeugnissen, Getränken/alkoholischen Flüssigkeiten (Steuerbetrag), übrige Umsätze ohne Steuer, Lieferungen in das übrige EU-Gebiet an Abnehmer mit USt-IdNr.?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Durchschnittssatzbesteuerung nach § 24 UStG",
+      "speist_felder": [
+        "z32_kz777_lieferungen_eu_mit_ustid",
+        "z33_kz346_bmg_par24_steuerpflichtig",
+        "z33_kz347_steuer_par24",
+        "z34_kz361_par24_ohne_steuer"
+      ],
+      "belege": [
+        "Summen- und Saldenliste / Umsatzsteuer-Konten der Buchhaltung",
+        "Umsatzsteuer-Voranmeldungen 2025",
+        "Ausgangsrechnungen"
+      ],
+      "erlaeuterung": "Der Steuerbetrag (Kz 347) wird mit dem für 2025 maßgeblichen verminderten Prozentsatz berechnet (BMF-Schreiben 9.12.2024)."
+    },
+    {
+      "id": "b_wechsel_nachsteuer",
+      "block": "B. Wechsel der Besteuerungsform / Steuersatzänderung",
+      "frage": "Haben Sie wegen eines Wechsels der Besteuerungsform (Kleinunternehmer → Regelbesteuerung bzw. § 24 UStG) Steuer auf vereinnahmte Anzahlungen nachzuversteuern? Gibt es Nachsteuer auf bereits versteuerte Anzahlungen wegen einer Steuersatzänderung?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Wechsel der Besteuerungsform bzw. Steuersatzänderung",
+      "speist_felder": [
+        "z35_kz317_nachsteuer_wechsel_besteuerungsform",
+        "z36_kz319_nachsteuer_steuersatzaenderung"
+      ],
+      "belege": [
+        "Anzahlungsrechnungen",
+        "Aufstellung Anzahlungen zum Wechselzeitpunkt"
+      ]
+    },
+    {
+      "id": "c_igl",
+      "block": "C. Steuerfreie Umsätze",
+      "frage": "Haben Sie 2025 Waren an Unternehmer in anderen EU-Staaten geliefert (innergemeinschaftliche Lieferungen)? Summe der Netto-Entgelte an Abnehmer mit USt-IdNr.; zusätzlich Lieferungen neuer Fahrzeuge an Abnehmer ohne USt-IdNr. bzw. durch Nichtunternehmer (§ 2a UStG)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn solche Umsätze 2025 vorliegen",
+      "speist_felder": [
+        "z38_kz741_igl_ustid",
+        "z39_kz744_igl_neue_fahrzeuge_ohne_ustid",
+        "z40_kz749_igl_neue_fahrzeuge_ausserhalb_unternehmen"
+      ],
+      "belege": [
+        "Ausgangsrechnungen",
+        "Gelangensbestätigungen / Versandnachweise",
+        "Zusammenfassende Meldung (ZM)"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro."
+    },
+    {
+      "id": "c_ausfuhr",
+      "block": "C. Steuerfreie Umsätze",
+      "frage": "Haben Sie 2025 Waren in Drittländer (außerhalb der EU) ausgeführt (Ausfuhrlieferungen)? Summe der Netto-Entgelte?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn solche Umsätze 2025 vorliegen",
+      "speist_felder": [
+        "z41_kz752_ausfuhrlieferungen"
+      ],
+      "belege": [
+        "Ausgangsrechnungen",
+        "Ausfuhrnachweise (Ausgangsvermerk/ATLAS)"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro."
+    },
+    {
+      "id": "c_weitere_befreit_vst",
+      "block": "C. Steuerfreie Umsätze",
+      "frage": "Gab es weitere steuerfreie Umsätze mit Vorsteuerabzug (z. B. nach § 4 Nr. 2–7 UStG): welche Vorschrift und welcher Betrag; Umsätze nach Offshore-/NATO-Abkommen; Reiseleistungen nach § 25 Abs. 2 UStG?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn solche Umsätze 2025 vorliegen",
+      "speist_felder": [
+        "z42_paragraph_weitere_steuerfreie",
+        "z42_bmg_weitere_steuerfreie",
+        "z43_bmg_offshore_nato",
+        "z44_bmg_reiseleistungen_par25"
+      ],
+      "belege": [
+        "Ausgangsrechnungen",
+        "Buchhaltung: Erlöskonten steuerfrei"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro.",
+      "ableitung": "Zeilen 42–44 werden zur Summe Kz 237 (Zeile 45) zusammengefasst."
+    },
+    {
+      "id": "c_vermietung",
+      "block": "C. Steuerfreie Umsätze",
+      "frage": "Haben Sie 2025 Grundstücke oder Gebäude umsatzsteuerfrei vermietet oder verpachtet (§ 4 Nr. 12 UStG)? Jahresnettomiete?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn solche Umsätze 2025 vorliegen",
+      "speist_felder": [
+        "z46_kz286_par4_nr12_vermietung"
+      ],
+      "belege": [
+        "Mietverträge",
+        "Mietaufstellung"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro."
+    },
+    {
+      "id": "c_sonst_befreit_ohne_vst",
+      "block": "C. Steuerfreie Umsätze",
+      "frage": "Gab es weitere steuerfreie Umsätze ohne Vorsteuerabzug (z. B. Heilbehandlungen, Versicherungsvermittlung)? Welche Vorschrift (§ 4 Nr. …) und welcher Betrag; zählen sie zum Gesamtumsatz oder nicht?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn solche Umsätze 2025 vorliegen",
+      "speist_felder": [
+        "z47_nummer_par4_sonstige",
+        "z47_kz287_par4_sonstige",
+        "z49_paragraph_sonstige_steuerfrei",
+        "z49_kz240_sonstige_steuerfrei"
+      ],
+      "belege": [
+        "Ausgangsrechnungen",
+        "Buchhaltung: Erlöskonten steuerfrei"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro."
+    },
+    {
+      "id": "c_kleinunternehmer_steuerfrei",
+      "block": "C. Steuerfreie Umsätze",
+      "frage": "Waren Sie 2025 zeitweise Kleinunternehmer und haben die Umsätze nach § 19 Abs. 1 UStG steuerfrei behandelt? Betrag dieser steuerfreien Umsätze?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn solche Umsätze 2025 vorliegen",
+      "speist_felder": [
+        "z48_kz236_par19_abs1"
+      ],
+      "belege": [
+        "Umsatzaufstellung bis zur Grenzüberschreitung"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro."
+    },
+    {
+      "id": "d_steuerfreie_erwerbe",
+      "block": "D. Innergemeinschaftliche Erwerbe",
+      "frage": "Haben Sie aus dem EU-Ausland Gegenstände erworben, die nach §§ 4b oder 25c UStG steuerfrei sind (z. B. bestimmte Gegenstände, Anlagegold)? Betrag?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn Erwerbe aus dem EU-Ausland 2025 vorliegen",
+      "speist_felder": [
+        "z50_kz791_steuerfrei_ig_erwerbe_4b_25c"
+      ],
+      "belege": [
+        "Eingangsrechnungen EU",
+        "Zusammenfassende Meldung des Lieferers"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro."
+    },
+    {
+      "id": "d_erwerbe_steuerpflichtig",
+      "block": "D. Innergemeinschaftliche Erwerbe",
+      "frage": "Welche Waren haben Sie 2025 von Unternehmern aus dem EU-Ausland erworben? Bitte Netto-Beträge nach Steuersatz (19 %, 7 %, 0 %, andere Sätze mit Steuer).",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn Erwerbe aus dem EU-Ausland 2025 vorliegen",
+      "speist_felder": [
+        "z51_kz781_bmg_ig_erwerbe_19",
+        "z52_kz793_bmg_ig_erwerbe_7",
+        "z53_kz780_bmg_ig_erwerbe_0",
+        "z54_kz798_bmg_ig_erwerbe_andere",
+        "z54_kz799_steuer_ig_erwerbe_andere"
+      ],
+      "belege": [
+        "Eingangsrechnungen EU-Lieferer",
+        "Buchhaltung: Konten innergemeinschaftliche Erwerbe"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro."
+    },
+    {
+      "id": "d_neue_fahrzeuge",
+      "block": "D. Innergemeinschaftliche Erwerbe",
+      "frage": "Haben Sie neue Fahrzeuge von Lieferern ohne USt-IdNr. aus dem EU-Ausland erworben (§ 1b UStG)? Netto-Betrag und Steuer?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn Erwerbe aus dem EU-Ausland 2025 vorliegen",
+      "speist_felder": [
+        "z55_kz794_bmg_ig_erwerb_neue_fahrzeuge",
+        "z55_kz796_steuer_ig_erwerb_neue_fahrzeuge"
+      ],
+      "belege": [
+        "Rechnung, Zulassungsunterlagen"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro."
+    },
+    {
+      "id": "e_auslagerung",
+      "block": "E. Auslagerung (§ 13a Abs. 1 Nr. 6 UStG)",
+      "frage": "Haben Sie 2025 als Lieferer Waren in ein Konsignations-/Steuerlager geliefert, die später ausgelagert wurden (Lieferung vor Auslagerung, § 4 Nr. 4a UStG)? Netto-Betrag und Steuer?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Lieferungen im Zusammenhang mit Steuerlagern",
+      "speist_felder": [
+        "z57_kz852_bmg_auslagerung",
+        "z57_kz853_steuer_auslagerung"
+      ],
+      "belege": [
+        "Lagerbuchführung",
+        "Rechnungen"
+      ]
+    },
+    {
+      "id": "f_dreieck",
+      "block": "F. Dreiecksgeschäfte (§ 25b UStG)",
+      "frage": "Waren Sie an innergemeinschaftlichen Dreiecksgeschäften beteiligt? (a) als erster Abnehmer: Lieferungen; (b) als Lieferer, wenn der letzte Abnehmer die Steuer schuldet: Netto-Beträge nach Steuersatz (19 %, 7 %, 0 %, andere mit Steuer).",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Dreiecksgeschäften",
+      "speist_felder": [
+        "z59_kz742_lieferungen_erster_abnehmer",
+        "z60_kz751_bmg_letzter_abnehmer_19",
+        "z61_kz746_bmg_letzter_abnehmer_7",
+        "z62_kz750_bmg_letzter_abnehmer_0",
+        "z63_kz747_bmg_letzter_abnehmer_andere",
+        "z63_kz748_steuer_letzter_abnehmer_andere"
+      ],
+      "belege": [
+        "Rechnungen",
+        "Zusammenfassende Meldung (Dreiecksgeschäft)"
+      ]
+    },
+    {
+      "id": "g_13b",
+      "block": "G. Steuerschuldnerschaft des Leistungsempfängers (§ 13b UStG)",
+      "frage": "Haben Sie 2025 Leistungen bezogen, für die Sie selbst die Umsatzsteuer schulden (z. B. Leistungen von EU-Unternehmern nach § 3a Abs. 2 UStG, Grundstücksumsätze nach GrEStG, Bauleistungen, Reinigung, Schrott, Gas/Strom u. a. nach § 13b Abs. 2 UStG)? Bitte Netto-Beträge und Steuer je Gruppe.",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn Leistungen mit Steuerschuldnerschaft des Empfängers bezogen wurden",
+      "speist_felder": [
+        "z65_kz846_bmg_13b_eu_leistungen",
+        "z65_kz847_steuer_13b_eu_leistungen",
+        "z66_kz873_bmg_13b_grest",
+        "z66_kz874_steuer_13b_grest",
+        "z67_kz877_bmg_13b_andere",
+        "z67_kz878_steuer_13b_andere"
+      ],
+      "belege": [
+        "Eingangsrechnungen ohne ausgewiesene Umsatzsteuer",
+        "Buchhaltung: § 13b-Konten"
+      ]
+    },
+    {
+      "id": "h_verzicht_par9",
+      "block": "H. Ergänzende Angaben zu Umsätzen",
+      "frage": "Haben Sie auf eine Steuerbefreiung verzichtet (Option zur Steuerpflicht nach § 9 UStG, z. B. Vermietung an Unternehmer)? Netto-Umsätze daraus?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Option nach § 9 UStG",
+      "speist_felder": [
+        "z69_verzicht_steuerbefreiung_par9"
+      ],
+      "belege": [
+        "Mietverträge mit Optionsklausel",
+        "Rechnungen mit Umsatzsteuer"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro."
+    },
+    {
+      "id": "h_13b_abs5_leistender",
+      "block": "H. Ergänzende Angaben zu Umsätzen",
+      "frage": "Haben Sie Leistungen erbracht, bei denen Ihr Kunde die Steuer nach § 13b Abs. 5 UStG schuldet (z. B. Bauleistungen an Bauunternehmer)? Netto-Umsätze?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei solchen Ausgangsleistungen",
+      "speist_felder": [
+        "z70_kz209_13b_abs5_leistender"
+      ],
+      "belege": [
+        "Ausgangsrechnungen ohne Umsatzsteuer mit Hinweis auf § 13b"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro."
+    },
+    {
+      "id": "h_oss_tkre",
+      "block": "H. Ergänzende Angaben zu Umsätzen",
+      "frage": "Haben Sie Telekommunikations-, Rundfunk-/Fernsehdienstleistungen, elektronische Dienstleistungen oder Fernverkäufe an private Kunden in anderen EU-Staaten erbracht? Netto-Beträge (a) im deutschen Umsatz enthalten, (b) in anderen EU-Staaten zu versteuern?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Leistungen an Nichtunternehmer in der EU",
+      "speist_felder": [
+        "z71_kz213_tkrf_ossu_in_b_oder_c",
+        "z72_kz214_tkrf_ossu_andere_eu_staaten"
+      ],
+      "belege": [
+        "OSS-Meldungen",
+        "Ausgangsrechnungen"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro."
+    },
+    {
+      "id": "h_geschaeftsveraeusserung",
+      "block": "H. Ergänzende Angaben zu Umsätzen",
+      "frage": "Haben Sie 2025 ein Unternehmen oder einen Betriebsteil im Ganzen veräußert (Geschäftsveräußerung im Ganzen)? Betrag?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Geschäftsveräußerung",
+      "speist_felder": [
+        "z73_kz211_geschaeftsveraeusserung"
+      ],
+      "belege": [
+        "Kaufvertrag"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro."
+    },
+    {
+      "id": "h_nicht_steuerbar",
+      "block": "H. Ergänzende Angaben zu Umsätzen",
+      "frage": "Hatten Sie sonstige Leistungen an Unternehmer in der EU (Leistungsort nicht in Deutschland, § 18b Satz 1 Nr. 2 UStG) oder andere nicht steuerbare Umsätze (Leistungsort im Ausland)? Beträge getrennt; davon Umsätze, die den Vorsteuerabzug ausschließen?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Umsätzen mit Leistungsort im Ausland",
+      "speist_felder": [
+        "z74_kz721_nicht_steuerbar_18b_nr2",
+        "z75_kz205_uebrige_nicht_steuerbare",
+        "z76_kz204_in_z72_74_75_vorsteuerausschluss"
+      ],
+      "belege": [
+        "Ausgangsrechnungen",
+        "Zusammenfassende Meldung (sonstige Leistungen)"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro."
+    },
+    {
+      "id": "h_luftverkehr",
+      "block": "H. Ergänzende Angaben zu Umsätzen",
+      "frage": "Haben Sie grenzüberschreitende Personenbeförderungen im Luftverkehr erbracht? Umsätze auf den inländischen Streckenanteil?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Luftverkehr",
+      "speist_felder": [
+        "z77_kz212_luftverkehr_streckenanteil"
+      ],
+      "belege": [
+        "Flugscheinabrechnungen",
+        "Streckenaufteilung"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro."
+    },
+    {
+      "id": "h_uneinbringlich",
+      "block": "H. Ergänzende Angaben zu Umsätzen",
+      "frage": "Mussten Sie Entgelte wegen Uneinbringlichkeit berichtigen (Forderungsausfälle, Insolvenz von Kunden)? Betrag der Minderung der Bemessungsgrundlage?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Forderungsausfällen",
+      "speist_felder": [
+        "z78_kz650_minderung_bmg_uneinbringlich"
+      ],
+      "belege": [
+        "Forderungsausfall-Aufstellung",
+        "Gutschriften"
+      ],
+      "erlaeuterung": "Netto-Entgelte in ganzen Euro."
+    },
+    {
+      "id": "i_vst_rechnungen",
+      "block": "I. Vorsteuer",
+      "frage": "Wie hoch ist die Summe der Vorsteuer aus Eingangsrechnungen anderer Unternehmer 2025?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn Vorsteuer anfällt",
+      "speist_felder": [
+        "z79_kz320_vorsteuer_rechnungen"
+      ],
+      "belege": [
+        "Eingangsrechnungen",
+        "Buchhaltung: Vorsteuerkonten",
+        "Umsatzsteuer-Voranmeldungen"
+      ],
+      "erlaeuterung": "Steuerbeträge in Euro und Cent."
+    },
+    {
+      "id": "i_vst_ig_erwerbe",
+      "block": "I. Vorsteuer",
+      "frage": "Wie hoch ist die Vorsteuer aus innergemeinschaftlichen Erwerben?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei IG-Erwerben",
+      "speist_felder": [
+        "z80_kz761_vorsteuer_ig_erwerbe"
+      ],
+      "belege": [
+        "Buchhaltung: Vorsteuer IG-Erwerbe"
+      ],
+      "erlaeuterung": "Steuerbeträge in Euro und Cent."
+    },
+    {
+      "id": "i_eust",
+      "block": "I. Vorsteuer",
+      "frage": "Wie hoch ist die bei der Einfuhr aus Drittländern entstandene Einfuhrumsatzsteuer?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Einfuhren",
+      "speist_felder": [
+        "z81_kz762_einfuhrumsatzsteuer"
+      ],
+      "belege": [
+        "Einfuhrabgabenbescheide / Zollbelege (EUSt)",
+        "Monatliche EUSt-Aufstellung (Zoll)"
+      ],
+      "erlaeuterung": "Steuerbeträge in Euro und Cent."
+    },
+    {
+      "id": "i_vst_13b_auslagerung",
+      "block": "I. Vorsteuer",
+      "frage": "Wie hoch ist die abziehbare Vorsteuer aus Leistungen nach § 13b UStG bzw. aus Steuer, die der Abnehmer als Auslagerer schuldet?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei entsprechenden Sachverhalten",
+      "speist_felder": [
+        "z82_kz466_vorsteuer_auslagerer",
+        "z83_kz467_vorsteuer_13b"
+      ],
+      "belege": [
+        "Buchhaltung: § 13b-Konten",
+        "Eingangsrechnungen"
+      ],
+      "erlaeuterung": "Steuerbeträge in Euro und Cent."
+    },
+    {
+      "id": "i_vst_durchschnitt_23a",
+      "block": "I. Vorsteuer",
+      "frage": "Wenden Sie als Verein/Körperschaft den Vorsteuer-Durchschnittssatz nach § 23a UStG an? Betrag?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Anwendung von § 23a UStG",
+      "speist_felder": [
+        "z84_kz334_vorsteuer_durchschnitt_23a"
+      ],
+      "belege": [
+        "Berechnung nach § 23a UStG"
+      ],
+      "erlaeuterung": "Steuerbeträge in Euro und Cent."
+    },
+    {
+      "id": "i_vst_fahrzeuge_dreieck",
+      "block": "I. Vorsteuer",
+      "frage": "Gibt es Vorsteuer aus IG-Lieferungen neuer Fahrzeuge außerhalb eines Unternehmens / durch Kleinunternehmer (§ 15 Abs. 4a UStG) oder aus Dreiecksgeschäften (§ 25b Abs. 5 UStG)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei entsprechenden Sachverhalten",
+      "speist_felder": [
+        "z85_kz759_vorsteuer_igl_neue_fahrzeuge_kleinunternehmer",
+        "z86_kz760_vorsteuer_dreiecksgeschaefte"
+      ],
+      "belege": [
+        "Rechnungen",
+        "Buchhaltung"
+      ],
+      "erlaeuterung": "Steuerbeträge in Euro und Cent."
+    },
+    {
+      "id": "i_vst_minderung",
+      "block": "I. Vorsteuer",
+      "frage": "Mussten Sie Vorsteuer wegen Uneinbringlichkeit (§ 17 UStG) mindern, z. B. weil Sie Lieferanten nicht bezahlt haben? Betrag?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Minderung",
+      "speist_felder": [
+        "z88_kz637_minderung_vorsteuer_17"
+      ],
+      "belege": [
+        "Aufstellung unbezahlter Eingangsrechnungen"
+      ],
+      "erlaeuterung": "Steuerbeträge in Euro und Cent."
+    },
+    {
+      "id": "j_erstverwendung",
+      "block": "J. Vorsteuerberichtigung (§ 15a UStG)",
+      "frage": "Wurden 2025 Grundstücke, Gebäude oder Gebäudeteile, für die Vorsteuer abgezogen wurde, erstmals tatsächlich genutzt (z. B. Fertigstellung/Bezug)?",
+      "antworttyp": "ja_nein",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "speist_felder": [
+        "z89_kz370_grundstuecke_erstmals_verwendet"
+      ],
+      "belege": [
+        "Fertigstellungsanzeige",
+        "Aufstellung abgezogener Vorsteuer je Objekt"
+      ],
+      "erlaeuterung": "Bei Ja bitte je Objekt: Lage, Zeitpunkt der Erstverwendung, Art/Umfang der Nutzung, insgesamt angefallene und bereits abgezogene Vorsteuer."
+    },
+    {
+      "id": "j_aenderung_verhaeltnisse",
+      "block": "J. Vorsteuerberichtigung (§ 15a UStG)",
+      "frage": "Haben sich 2025 die Verhältnisse für den ursprünglichen Vorsteuerabzug geändert bei (1) Grundstücken/Gebäuden der letzten 10 Jahre, (2) anderen Wirtschaftsgütern der letzten 5 Jahre, (3) nur einmalig verwendeten Wirtschaftsgütern/Leistungen?",
+      "antworttyp": "ja_nein",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "speist_felder": [
+        "z90_kz371_aenderung_grundstuecke_10_jahre",
+        "z91_kz372_aenderung_andere_wg_5_jahre",
+        "z92_kz369_aenderung_einmalig_verwendet"
+      ],
+      "belege": [
+        "Anlagenverzeichnis",
+        "Aufstellung § 15a-Objekte aus Vorjahren"
+      ],
+      "erlaeuterung": "Je Teilfrage getrennt mit Ja/Nein beantworten."
+    },
+    {
+      "id": "j_ursache",
+      "block": "J. Vorsteuerberichtigung (§ 15a UStG)",
+      "frage": "Was hat die Änderung verursacht: Veräußerung, unentgeltliche Entnahme/Lieferung (§ 3 Abs. 1b UStG), Wechsel der Besteuerungsform (§ 15a Abs. 7 UStG bzw. Kleinunternehmer-Regelung), Nutzungsänderung (Wechsel steuerpflichtige/steuerfreie Vermietung bzw. Verwendungsschlüssel; Vermietung eigengewerblich/NATO) oder anderes?",
+      "antworttyp": "auswahl",
+      "pflicht": "bedingt",
+      "bedingung": "nur wenn eine der Fragen zu § 15a mit Ja beantwortet wurde",
+      "speist_felder": [
+        "z93_veraeusserung",
+        "z93_lieferung_3_abs_1b",
+        "z93_wechsel_besteuerungsform_15a_abs7",
+        "z94_wechsel_besteuerungsform_kleinunternehmer",
+        "z95_nutzungsaenderung",
+        "z96_uebergang_steuerpfl_steuerfrei_vermietung",
+        "z97_steuerfreie_vermietung_eigengewerblich_nato",
+        "z98_sonstige_nutzungsaenderung_freitext"
+      ],
+      "belege": [
+        "Kaufvertrag",
+        "Mietverträge / Mieterwechsel",
+        "Nutzungsänderungsunterlagen"
+      ],
+      "auswahlwerte": [
+        "Veräußerung",
+        "Lieferung im Sinne des § 3 Abs. 1b UStG",
+        "Wechsel der Besteuerungsform (§ 15a Abs. 7 UStG)",
+        "Wechsel der Besteuerungsform im Rahmen der Kleinunternehmer-Regelung",
+        "Nutzungsänderung: steuerpflichtig/steuerfrei oder Verwendungsschlüssel",
+        "Nutzungsänderung: eigengewerblich/NATO ↔ steuerfreie Vermietung",
+        "Sonstiges (Freitext)"
+      ]
+    },
+    {
+      "id": "j_betraege",
+      "block": "J. Vorsteuerberichtigung (§ 15a UStG)",
+      "frage": "Wie hoch sind die Vorsteuerberichtigungsbeträge: nachträglich abziehbar bzw. zurückzuzahlen – getrennt nach (1) Grundstücke, (2) andere Wirtschaftsgüter, (3) nur einmal verwendete Wirtschaftsgüter?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei Berichtigung nach § 15a UStG",
+      "speist_felder": [
+        "z99_nachtraeglich_abziehbar_grundstuecke",
+        "z99_zurueckzuzahlen_grundstuecke",
+        "z100_nachtraeglich_abziehbar_andere_wg",
+        "z100_zurueckzuzahlen_andere_wg",
+        "z101_nachtraeglich_abziehbar_einmalig",
+        "z101_zurueckzuzahlen_einmalig"
+      ],
+      "belege": [
+        "Berichtigungsberechnung nach § 15a UStG je Objekt"
+      ],
+      "erlaeuterung": "Steuerbeträge in Euro und Cent; Summen bildet ELSTER."
+    },
+    {
+      "id": "k_14c_6a_17",
+      "block": "K. Berechnung / Zahlungen",
+      "frage": "Gibt es 2025 Steuerbeträge, die Sie aus unrichtig/unberechtigt ausgewiesenen Rechnungen (§ 14c UStG), nach § 6a Abs. 4 Satz 2 UStG oder nach § 17 Abs. 1 Satz 7 UStG schulden? Beträge?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur bei solchen Sachverhalten",
+      "speist_felder": [
+        "z113_kz318_14c_und_6a_abs4",
+        "z114_kz331_17_abs1_satz7"
+      ],
+      "belege": [
+        "Rechnungen / Rechnungsberichtigungen",
+        "Buchhaltung"
+      ]
+    },
+    {
+      "id": "k_kleinunternehmer_frueher",
+      "block": "K. Berechnung / Zahlungen",
+      "frage": "Nur für Kleinunternehmer (§ 19 Abs. 1 UStG): Gibt es Steuer- oder Vorsteuerbeträge, die auf frühere Besteuerungszeiträume entfallen? Betrag?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "nur für Kleinunternehmer, die § 19 Abs. 1 UStG anwenden",
+      "speist_felder": [
+        "z115_kz391_fruehere_zeitraeume_kleinunternehmer"
+      ],
+      "belege": [
+        "Aufstellung früherer Zeiträume"
+      ]
+    },
+    {
+      "id": "k_vorauszahlungen",
+      "block": "K. Berechnung / Zahlungen",
+      "frage": "Wie hoch ist das Vorauszahlungssoll 2025 insgesamt (Summe der Voranmeldungs-Zahlungen einschließlich Sondervorauszahlung)?",
+      "antworttyp": "betrag",
+      "pflicht": "pflicht",
+      "bedingung": null,
+      "speist_felder": [
+        "z119_vorauszahlungssoll_2025"
+      ],
+      "belege": [
+        "Umsatzsteuer-Voranmeldungen 2025",
+        "Kontoauszüge / Steuerkonto-Auszug",
+        "Bescheid über Sondervorauszahlung"
+      ],
+      "erlaeuterung": "Steuerbetrag in Euro und Cent."
+    }
+  ]
+}

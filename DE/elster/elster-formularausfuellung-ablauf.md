@@ -38,6 +38,7 @@
 | Vollständige Kz-Feldkataloge Erfassung + BZSt2 | [`DE/AO/formulardaten-roherfassung.md`](../AO/formulardaten-roherfassung.md) |
 | Pflichtlogik je Rechtsform | [`DE/AO/Einheitliches-Datenmodell-steuerliche-Erfassung-DE-Auslandsbezug.md`](../AO/Einheitliches-Datenmodell-steuerliche-Erfassung-DE-Auslandsbezug.md) |
 | Maschinenlesbare Verfahren/Datenarten (Header-XSD) | [`DE/elster/katalog-verfahren-datenarten.json`](katalog-verfahren-datenarten.json) |
+| Katalog der Steuererklärungen, Feldkataloge (Zeile/Kz/Pflicht) und Erhebungslisten je Vordruck, VZ 2025 | [`DE/erklaerungen-katalog.md`](../erklaerungen-katalog.md), [`DE/EStG/`](../EStG/README.md), [`DE/UStG/`](../UStG/README.md) |
 | Transport/Auth/Datenabholung/OTTER/RABE/Lohn | [`DE/elster/README.md`](README.md) und Einzelseiten |
 | DIVA / Fehlerliste / FA-Daten / Prüfziffern | [`DE/elster/kataloge/`](kataloge/) |
 

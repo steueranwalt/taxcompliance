@@ -1,0 +1,557 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/steueranwalt/taxcompliance/DE/EStG/2025/est1c/est1c-2025.schema.json",
+  "title": "ESt 1 C 2025 – Datensatz",
+  "description": "Ein Datensatz zum Ausfüllen des Vordrucks ESt 1 C im VZ 2025. Wiederholbare Gruppen sind Arrays; Feld-IDs entsprechen dem Feldkatalog. Bedingte Pflichten stehen in den Beschreibungen.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "z01_est_erklaerung": {
+      "description": "Z. 1, Kz –: Einkommensteuererklärung",
+      "type": "boolean"
+    },
+    "z01_arbeitnehmer_sparzulage": {
+      "description": "Z. 1, Kz –: Festsetzung der Arbeitnehmer-Sparzulage",
+      "type": "boolean"
+    },
+    "z02_verlustvortrag": {
+      "description": "Z. 2, Kz –: Erklärung zur Feststellung des verbleibenden Verlustvortrags",
+      "type": "boolean"
+    },
+    "z02_mobilitaetspraemie": {
+      "description": "Z. 2, Kz –: Festsetzung der Mobilitätsprämie",
+      "type": "boolean"
+    },
+    "z03_steuernummer": {
+      "description": "Z. 3, Kz –: Steuernummer – Bedingung: Falls bereits erteilt (Daten liegen im Regelfall vor)",
+      "type": "string",
+      "pattern": "^[0-9]{10,13}$"
+    },
+    "z04_finanzamt": {
+      "description": "Z. 4, Kz –: An das Finanzamt – Bedingung: Falls nicht an das Bundeszentralamt für Steuern (Z. 5)",
+      "type": "string"
+    },
+    "z05_bzst": {
+      "description": "Z. 5, Kz –: oder an das Bundeszentralamt für Steuern",
+      "type": "boolean"
+    },
+    "z06_idnr": {
+      "description": "Z. 6, Kz –: Identifikationsnummer – falls erhalten – – Bedingung: Falls erhalten",
+      "type": "string",
+      "pattern": "^[0-9]{11}$"
+    },
+    "z06_geburtsdatum": {
+      "description": "Z. 6, Kz –: Geburtsdatum – Bedingung: Falls nicht vorliegend",
+      "type": "string",
+      "format": "date"
+    },
+    "z06_sterbedatum": {
+      "description": "Z. 6, Kz –: im Sterbefall: Sterbedatum – Bedingung: Nur im Sterbefall",
+      "type": "string",
+      "format": "date"
+    },
+    "z07_name": {
+      "description": "Z. 7, Kz –: Name",
+      "type": "string"
+    },
+    "z08_vorname": {
+      "description": "Z. 8, Kz –: Vorname",
+      "type": "string"
+    },
+    "z09_titel": {
+      "description": "Z. 9, Kz –: Titel, akademischer Grad",
+      "type": "string"
+    },
+    "z10_beruf": {
+      "description": "Z. 10, Kz –: Ausgeübter Beruf",
+      "type": "string"
+    },
+    "z11_strasse": {
+      "description": "Z. 11, Kz –: Straße (derzeitige Adresse)",
+      "type": "string"
+    },
+    "z12_hausnummer": {
+      "description": "Z. 12, Kz –: Hausnummer",
+      "type": "string"
+    },
+    "z12_hausnummerzusatz": {
+      "description": "Z. 12, Kz –: Hausnummerzusatz",
+      "type": "string"
+    },
+    "z12_adressergaenzung": {
+      "description": "Z. 12, Kz –: Adressergänzung",
+      "type": "string"
+    },
+    "z13_plz": {
+      "description": "Z. 13, Kz –: Postleitzahl",
+      "type": "string"
+    },
+    "z14_wohnort": {
+      "description": "Z. 14, Kz –: Wohnort",
+      "type": "string"
+    },
+    "z15_wohnsitzstaat_aktuell": {
+      "description": "Z. 15, Kz –: Aktueller Wohnsitzstaat",
+      "type": "string"
+    },
+    "z16_geburtsort": {
+      "description": "Z. 16, Kz –: Geburtsort",
+      "type": "string"
+    },
+    "z17_geburtsland": {
+      "description": "Z. 17, Kz –: Geburtsland",
+      "type": "string"
+    },
+    "z18_staatsangehoerigkeit": {
+      "description": "Z. 18, Kz –: Staatsangehörigkeit",
+      "type": "string"
+    },
+    "z19_wohnsitzstaat_2025": {
+      "description": "Z. 19, Kz –: Wohnsitzstaat im Kalenderjahr 2025 (falls von Zeile 15 abweichend) – Bedingung: Falls vom aktuellen Wohnsitzstaat (Z. 15) abweichend",
+      "type": "string"
+    },
+    "z20_weitere_wohnsitzstaaten_2025": {
+      "description": "Z. 20, Kz –: Ggf. weitere Wohnsitzstaaten im Kalenderjahr 2025 – Bedingung: Falls vorhanden",
+      "type": "string"
+    },
+    "z21_iban_inland": {
+      "description": "Z. 21, Kz –: IBAN (inländisches Geldinstitut) – Bedingung: Entweder Z. 21 (inländisches) oder Z. 22/23 (ausländisches Geldinstitut); Vordruck: „Bitte stets angeben“ – Hinweis: Im Vordruck ist „DE“ vorgedruckt.",
+      "type": "string",
+      "pattern": "^[A-Z]{2}[0-9A-Z]{13,32}$"
+    },
+    "z22_iban_ausland": {
+      "description": "Z. 22, Kz –: IBAN (ausländisches Geldinstitut) – Bedingung: Falls ausländisches Geldinstitut",
+      "type": "string",
+      "pattern": "^[A-Z]{2}[0-9A-Z]{13,32}$"
+    },
+    "z23_bic_ausland": {
+      "description": "Z. 23, Kz –: BIC zur IBAN des ausländischen Geldinstituts – Bedingung: Falls Z. 22 ausgefüllt",
+      "type": "string",
+      "pattern": "^[A-Z0-9]{8}([A-Z0-9]{3})?$"
+    },
+    "z24_abweichender_kontoinhaber": {
+      "description": "Z. 24, Kz –: Name eines von der steuerpflichtigen Person abweichenden Kontoinhabers – Bedingung: Nur bei abweichendem Kontoinhaber – Hinweis: Bei Abtretung bitte amtlichen Abtretungsvordruck einreichen (Vordruckhinweis).",
+      "type": "string"
+    },
+    "z25_kz824_einkuenfte_50d_abs10": {
+      "description": "Z. 25, Kz 824: Einkünfte i. S. d. § 50d Abs. 10 EStG – Bedingung: Nur bei Einkünften i. S. d. § 50d Abs. 10 EStG",
+      "type": "integer"
+    },
+    "z25_kz825_anrechenbare_steuer_50d_abs10": {
+      "description": "Z. 25, Kz 825: Anrechenbare ausländische Steuer nach § 50d Abs. 10 Satz 5 EStG – Bedingung: Falls Z. 25 (Kz 824) ausgefüllt",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z26_kz109_beschaeftigung_in": {
+      "description": "Z. 26, Kz 109: Beschäftigung in – Bedingung: Falls Arbeitslohn ohne inländischen Steuerabzug (Z. 27) – Hinweis: Staat/Ort der Beschäftigung; die Felder „vom“ und „bis“ (Zeitraum) tragen keine eigene Kz.",
+      "type": "string"
+    },
+    "z26_beschaeftigung_vom": {
+      "description": "Z. 26, Kz –: vom – Bedingung: Wie Z. 26 Kz 109",
+      "type": "string",
+      "format": "date"
+    },
+    "z26_beschaeftigung_bis": {
+      "description": "Z. 26, Kz –: bis – Bedingung: Wie Z. 26 Kz 109",
+      "type": "string",
+      "format": "date"
+    },
+    "z27_kz110_arbeitslohn_ohne_steuerabzug": {
+      "description": "Z. 27, Kz 110: Arbeitslohn, der im Inland nicht dem Steuerabzug unterlegen hat – Bedingung: Nur wenn kein inländischer Steuerabzug",
+      "type": "integer"
+    },
+    "z27_kz111_werbungskosten": {
+      "description": "Z. 27, Kz 111: Werbungskosten dazu – Bedingung: Falls Z. 27 Kz 110 ausgefüllt",
+      "type": "integer"
+    },
+    "z28_kz827_einkuenfte_50d_abs7": {
+      "description": "Z. 28, Kz 827: Einkünfte i. S. d. § 50d Abs. 7 EStG – Bedingung: Nur bei Einkünften i. S. d. § 50d Abs. 7 EStG",
+      "type": "integer"
+    },
+    "z28_kz828_anrechenbare_steuer_50d_abs7": {
+      "description": "Z. 28, Kz 828: Anrechenbare ausländische Steuer nach § 50d Abs. 7 Satz 2 EStG – Bedingung: Falls Z. 28 (Kz 827) ausgefüllt",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z29_kz132_kapitalertraege": {
+      "description": "Z. 29, Kz 132: Erträge aus Kapitalvermögen i. S. d. § 49 Abs. 1 Nr. 5 EStG (ohne Einnahmen in den Zeilen 31 und 32)",
+      "type": "integer"
+    },
+    "z30_guenstigerpruefung": {
+      "description": "Z. 30, Kz –: Ich beantrage die Günstigerprüfung für die in Zeile 29 erklärten Kapitalerträge. – Bedingung: Falls Z. 29 ausgefüllt",
+      "type": "boolean"
+    },
+    "z31_kz115_kapitalertraege_tarif": {
+      "description": "Z. 31, Kz 115: Erträge aus Kapitalvermögen i. S. d. § 49 Abs. 1 Nr. 5 EStG, die der tariflichen Einkommensteuer unterliegen (ohne Einnahmen in Zeile 32)",
+      "type": "integer"
+    },
+    "z32_kz134_kapitalertraege_versicherung": {
+      "description": "Z. 32, Kz 134: Erträge aus Kapitalvermögen i. S. d. § 49 Abs. 1 Nr. 5 EStG aus Versicherungsverträgen (§ 20 Abs. 1 Nr. 6 Satz 2 EStG)",
+      "type": "integer"
+    },
+    "z33_kz147_kapitalertragsteuer": {
+      "description": "Z. 33, Kz 147: Kapitalertragsteuer",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z33_kz154_steuerabzug_50a": {
+      "description": "Z. 33, Kz 154: Steuerabzugsbeträge nach § 50a EStG (ohne Betrag in Zeile 35)",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z34_kz152_soli_zu_z33": {
+      "description": "Z. 34, Kz 152: Solidaritätszuschlag zu Zeile 33",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z35_kz105_steuerabzug_50a_abs7_rentenbezugsmitteilung": {
+      "description": "Z. 35, Kz 105: Steuerabzugsbeträge nach § 50a Abs. 7 EStG laut Rentenbezugsmitteilung",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z35_kz106_soli_50a_abs7": {
+      "description": "Z. 35, Kz 106: Solidaritätszuschlag zu § 50a Abs. 7 EStG",
+      "type": "number",
+      "multipleOf": 0.01
+    },
+    "z36_kz138_anrechenbarkeit_36a": {
+      "description": "Z. 36, Kz 138: Ich habe Kapitalerträge erzielt, bei denen die Voraussetzungen für eine volle Anrechnung der Kapitalertragsteuer nach § 36a EStG nicht erfüllt sind.",
+      "type": "boolean"
+    },
+    "z37_kz178_arbeitnehmer_abgabepflicht": {
+      "description": "Z. 37, Kz 178: Ich bin Arbeitnehmer und verpflichtet, eine Einkommensteuererklärung abzugeben (§ 50 Abs. 2 Satz 2 Nr. 4 Buchst. a und / oder c EStG).",
+      "type": "boolean"
+    },
+    "z38_kz179_antrag_eu_ewr_schweiz": {
+      "description": "Z. 38, Kz 179: Ich bin Arbeitnehmer und Staatsangehöriger – eines EU- / EWR-Staates, habe im Hoheitsgebiet eines dieser Staaten oder in der Schweiz meinen Wohnsitz oder gewöhnlichen Aufenthalt oder – der Schweiz, habe in der Schweiz oder in einem EU-Staat meinen Wohnsitz oder gewöhnlichen Aufenthalt und beantrage die Veranlagung zur Einkommensteuer (§ 50 Abs. 2 Satz 2 Nr. 4 Buchst. b EStG).",
+      "type": "boolean"
+    },
+    "z39_kz157_antrag_ausserordentliche_einkuenfte": {
+      "description": "Z. 39, Kz 157: Ich bin Arbeitnehmer mit Wohnsitz oder gewöhnlichem Aufenthalt in einem Staat außerhalb der EU / des EWR oder der Schweiz, habe außerordentliche Einkünfte i. S. d. § 34 Abs. 1 und Abs. 2 Nr. 2 und 4 EStG (z. B. Abfindungen, Vergütungen für mehrere Jahre) bezogen und beantrage in diesem Zusammenhang die Veranlagung zur Einkommensteuer (§ 50 Abs. 2 Satz 2 Nr. 4 Buchst. d EStG).",
+      "type": "boolean"
+    },
+    "z40_antrag_oeffentliche_kasse": {
+      "description": "Z. 40, Kz –: Ich habe Arbeitslohn aus einer inländischen öffentlichen Kasse bezogen und beantrage zur Anrechnung der ausländischen Steuer die Veranlagung zur Einkommensteuer (§ 50 Abs. 2 Satz 2 Nr. 4 Buchst. e EStG). – Hinweis: Zur Anrechnung der ausländischen Steuer bitte die Zeile 28 ausfüllen (Vordruckhinweis). Im Druck-PDF trägt dieses Kästchen keine Kennzahl.",
+      "type": "boolean"
+    },
+    "z41_einkuenfte_nichtselbst_laut_anlage_n": {
+      "description": "Z. 41, Kz –: Einkünfte aus nichtselbständiger Arbeit, die im Inland dem Steuerabzug unterliegen, laut Anlage N – Bedingung: Falls Zeile 37, 38, 39 oder 40 mit „Ja“ beantwortet wurde",
+      "type": "boolean"
+    },
+    "z42_kz123_einkuenfte_50a": {
+      "description": "Z. 42, Kz 123: Einkünfte, die dem Steuerabzug nach § 50a EStG unterliegen",
+      "type": "integer"
+    },
+    "z43_kz124_summe_nicht_dt_besteuert": {
+      "description": "Z. 43, Kz 124: Summe der Einkünfte, die nicht der deutschen Einkommensteuer unterliegen (ohne Kapitalerträge, die der Abgeltungsteuer unterliegen oder – im Fall von ausländischen Kapitalerträgen – unterliegen würden)",
+      "type": "integer"
+    },
+    "z44_kz177_ausserordentliche_einkuenfte": {
+      "description": "Z. 44, Kz 177: In Zeile 43 enthaltene außerordentliche Einkünfte i. S. d. §§ 34, 34b EStG",
+      "type": "integer"
+    },
+    "z45_kz120_einkommensersatzleistungen_inland": {
+      "description": "Z. 45, Kz 120: Einkommensersatzleistungen aus dem Inland, z. B. Elterngeld, Krankengeld, Mutterschaftsgeld – ohne Beträge laut Zeile 20 der Anlage N – – Hinweis: Im Vordruck grau hinterlegt und mit dem ELSTER-Symbol gekennzeichnet (Daten liegen im Regelfall vor).",
+      "type": "integer"
+    },
+    "z46_kz136_leistungen_eu_ewr": {
+      "description": "Z. 46, Kz 136: Leistungen aus einem EU- / EWR-Staat, die mit Einkommensersatzleistungen i. S. d. Zeile 45 vergleichbar sind – ohne Beträge laut Zeile 20 der Anlage N –",
+      "type": "integer"
+    },
+    "z47_kz180_antrag_50a_eu_ewr": {
+      "description": "Z. 47, Kz 180: Ich bin Staatsangehöriger eines EU- / EWR-Staates, habe im Hoheitsgebiet eines dieser Staaten meinen Wohnsitz oder gewöhnlichen Aufenthalt und habe Einkünfte i. S. d. § 50a Abs. 1 Nr. 1, 2 oder 4 EStG erzielt und beantrage die Veranlagung zur Einkommensteuer (§ 50 Abs. 2 Satz 2 Nr. 5 EStG).",
+      "type": "boolean"
+    },
+    "z48_bezeichnung_anlagen": {
+      "description": "Z. 48, Kz –: Die Einkünfte aus Gewerbebetrieb / selbständiger Arbeit / nichtselbständiger Arbeit / Vermietung und Verpachtung / sonstigen Einkünfte, die im Inland dem Steuerabzug unterliegen, sind erklärt in der Anlage / den Anlagen (Bezeichnung der Anlage(n)) – Bedingung: Falls Zeile 47 mit „Ja“ beantwortet wurde",
+      "type": "string"
+    },
+    "z49_kz17_antrag_sparzulage": {
+      "description": "Z. 49, Kz 17: Für alle vom Anbieter und / oder Arbeitgeber übermittelten elektronischen Vermögensbildungsbescheinigungen wird die Festsetzung der Arbeitnehmer-Sparzulage beantragt.",
+      "type": "boolean"
+    },
+    "z50_arbeitgeber_name_adresse": {
+      "description": "Z. 50, Kz –: Name, Adresse des Arbeitgebers – Bedingung: Bei Antrag auf Arbeitnehmer-Sparzulage",
+      "type": "string"
+    },
+    "z51_rechtsgrund_datum_vertrag": {
+      "description": "Z. 51, Kz –: Gezahlte Versorgungsleistungen aus Renten laut Vertrag: Rechtsgrund, Datum des Vertrags – Bedingung: Bei gezahlten Versorgungsleistungen aus Renten laut Vertrag",
+      "type": "string"
+    },
+    "z51_kz102_abziehbar_prozent": {
+      "description": "Z. 51, Kz 102: abziehbar (in %) – Bedingung: Wie Z. 51",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "z51_kz101_tatsaechlich_gezahlt": {
+      "description": "Z. 51, Kz 101: tatsächlich gezahlt – Bedingung: Wie Z. 51",
+      "type": "integer"
+    },
+    "z52_empfaenger_name_geburtsdatum": {
+      "description": "Z. 52, Kz –: Name und Geburtsdatum der empfangsberechtigten Person – Bedingung: Wie Z. 51",
+      "type": "string"
+    },
+    "z53_kz136_empfaenger_idnr": {
+      "description": "Z. 53, Kz 136: Identifikationsnummer der empfangsberechtigten Person – Bedingung: Wie Z. 51",
+      "type": "string",
+      "pattern": "^[0-9]{11}$"
+    },
+    "z53_kz153_empfaenger_inland": {
+      "description": "Z. 53, Kz 153: Die empfangsberechtigte Person hat ihren Wohnsitz / gewöhnlichen Aufenthalt im Inland – Bedingung: Wie Z. 51 – Hinweis: 1 = Ja, 2 = Nein.",
+      "type": "boolean"
+    },
+    "z54_kz150_renten_festst_prozent": {
+      "description": "Z. 54, Kz 150: Gezahlte Versorgungsleistungen aus Renten laut gesonderter und einheitlicher Feststellung – abziehbar (in %) – Bedingung: Bei Feststellung – Hinweis: Z. 54 hat im Vordruck keine eigenen Spaltenköpfe; Zuordnung Kz 150 = abziehbar (%) und Kz 151 = Betrag (EUR) ist nur aus der Spaltenlage unter Z. 51 (Kz 102 / 101) abgeleitet.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "z54_kz151_renten_festst_betrag": {
+      "description": "Z. 54, Kz 151: Gezahlte Versorgungsleistungen aus Renten laut gesonderter und einheitlicher Feststellung – Betrag – Bedingung: Bei Feststellung – Hinweis: Spaltenlage wie Kz 101 in Z. 51 („tatsächlich gezahlt“); Zuordnung abgeleitet, nicht ausdrücklich beschriftet.",
+      "type": "integer"
+    },
+    "z55_rechtsgrund_datum_dauernde_last": {
+      "description": "Z. 55, Kz –: Gezahlte Versorgungsleistungen aus Dauernden Lasten laut Vertrag: Rechtsgrund, Datum des Vertrags – Bedingung: Bei Dauernden Lasten laut Vertrag",
+      "type": "string"
+    },
+    "z55_kz100_geldleistungen": {
+      "description": "Z. 55, Kz 100: tatsächlich gezahlte Geldleistungen – Bedingung: Wie Z. 55",
+      "type": "integer"
+    },
+    "z56_dl_empfaenger_name_geburtsdatum": {
+      "description": "Z. 56, Kz –: Name und Geburtsdatum der empfangsberechtigten Person – Bedingung: Wie Z. 55",
+      "type": "string"
+    },
+    "z56_kz161_sachleistungen": {
+      "description": "Z. 56, Kz 161: tatsächlich erbrachte Sachleistungen – Bedingung: Wie Z. 55",
+      "type": "integer"
+    },
+    "z57_kz144_dl_empfaenger_idnr": {
+      "description": "Z. 57, Kz 144: Identifikationsnummer der empfangsberechtigten Person – Bedingung: Wie Z. 55",
+      "type": "string",
+      "pattern": "^[0-9]{11}$"
+    },
+    "z57_kz155_dl_empfaenger_inland": {
+      "description": "Z. 57, Kz 155: Die empfangsberechtigte Person hat ihren Wohnsitz / gewöhnlichen Aufenthalt im Inland – Bedingung: Wie Z. 55 – Hinweis: 1 = Ja, 2 = Nein.",
+      "type": "boolean"
+    },
+    "z58_kz152_dl_festst_betrag": {
+      "description": "Z. 58, Kz 152: Gezahlte Versorgungsleistungen aus Dauernden Lasten laut gesonderter und einheitlicher Feststellung – Bedingung: Bei Feststellung",
+      "type": "integer"
+    },
+    "z59_kz123_spenden_inland_bestaetigung": {
+      "description": "Z. 59, Kz 123: Spenden und Mitgliedsbeiträge zur Förderung steuerbegünstigter Zwecke an Empfänger im Inland – laut Bestätigungen",
+      "type": "integer"
+    },
+    "z59_kz124_spenden_inland_betriebsfa": {
+      "description": "Z. 59, Kz 124: Spenden und Mitgliedsbeiträge zur Förderung steuerbegünstigter Zwecke an Empfänger im Inland – laut Betriebsfinanzamt",
+      "type": "integer"
+    },
+    "z60_kz133_spenden_eu_bestaetigung": {
+      "description": "Z. 60, Kz 133: Spenden und Mitgliedsbeiträge zur Förderung steuerbegünstigter Zwecke an Empfänger im EU- / EWR-Ausland – laut Bestätigungen",
+      "type": "integer"
+    },
+    "z60_kz134_spenden_eu_betriebsfa": {
+      "description": "Z. 60, Kz 134: Spenden und Mitgliedsbeiträge zur Förderung steuerbegünstigter Zwecke an Empfänger im EU- / EWR-Ausland – laut Betriebsfinanzamt",
+      "type": "integer"
+    },
+    "z61_kz127_parteien_bestaetigung": {
+      "description": "Z. 61, Kz 127: Spenden und Mitgliedsbeiträge an politische Parteien (§§ 34g, 10b EStG) – laut Bestätigungen",
+      "type": "integer"
+    },
+    "z61_kz128_parteien_betriebsfa": {
+      "description": "Z. 61, Kz 128: Spenden und Mitgliedsbeiträge an politische Parteien (§§ 34g, 10b EStG) – laut Betriebsfinanzamt",
+      "type": "integer"
+    },
+    "z62_kz129_waehlervereinigungen_bestaetigung": {
+      "description": "Z. 62, Kz 129: Spenden und Mitgliedsbeiträge an unabhängige Wählervereinigungen (§ 34g EStG) – laut Bestätigungen",
+      "type": "integer"
+    },
+    "z62_kz130_waehlervereinigungen_betriebsfa": {
+      "description": "Z. 62, Kz 130: Spenden und Mitgliedsbeiträge an unabhängige Wählervereinigungen (§ 34g EStG) – laut Betriebsfinanzamt",
+      "type": "integer"
+    },
+    "z63_kz220_vermoegensstock_inland_bestaetigung": {
+      "description": "Z. 63, Kz 220: Spenden in das zu erhaltende Vermögen (Vermögensstock) einer Stiftung: 2025 geleistete Spenden an Empfänger im Inland – laut Bestätigungen",
+      "type": "integer"
+    },
+    "z63_kz221_vermoegensstock_inland_betriebsfa": {
+      "description": "Z. 63, Kz 221: Spenden in das zu erhaltende Vermögen (Vermögensstock) einer Stiftung: 2025 geleistete Spenden an Empfänger im Inland – laut Betriebsfinanzamt",
+      "type": "integer"
+    },
+    "z64_kz226_vermoegensstock_eu_bestaetigung": {
+      "description": "Z. 64, Kz 226: 2025 geleistete Spenden an Empfänger im EU- / EWR-Ausland (Vermögensstock) – laut Bestätigungen",
+      "type": "integer"
+    },
+    "z64_kz227_vermoegensstock_eu_betriebsfa": {
+      "description": "Z. 64, Kz 227: 2025 geleistete Spenden an Empfänger im EU- / EWR-Ausland (Vermögensstock) – laut Betriebsfinanzamt",
+      "type": "integer"
+    },
+    "z65_kz212_vermoegensstock_2025_beruecksichtigen": {
+      "description": "Z. 65, Kz 212: Von den Spenden in den Zeilen 63 und 64 sollen 2025 berücksichtigt werden",
+      "type": "integer"
+    },
+    "z66_kz214_vermoegensstock_vorjahre": {
+      "description": "Z. 66, Kz 214: 2025 zu berücksichtigende Spenden aus Vorjahren in das zu erhaltende Vermögen (Vermögensstock) einer Stiftung, die bisher noch nicht berücksichtigt wurden",
+      "type": "integer"
+    },
+    "z67_kz195_registriernummer": {
+      "description": "Z. 67, Kz 195: Registriernummer – Bedingung: Nutzer einer grenzüberschreitenden Steuergestaltung nach den §§ 138d ff. AO, deren steuerlicher Vorteil sich erstmals 2025 auswirken soll",
+      "type": "string"
+    },
+    "z68_kz196_offenlegungsnummer": {
+      "description": "Z. 68, Kz 196: Offenlegungsnummer – Bedingung: Wie Z. 67",
+      "type": "string"
+    },
+    "z69_kz197_gestaltung_ohne_nummer": {
+      "description": "Z. 69, Kz 197: Ich habe im Jahr 2025 mindestens eine grenzüberschreitende Steuergestaltung verwirklicht, für die mir noch keine Registriernummer und Offenlegungsnummer vorliegt. – Hinweis: Erläuterungen in formloser Anlage „Ergänzende Angaben zur Steuererklärung“; in Zeile 90 eine „1“ eintragen (Vordruckhinweis).",
+      "type": "boolean"
+    },
+    "z70_unbeschr_stpfl_vorher": {
+      "description": "Z. 70, Kz –: Ich war vor Begründung der beschränkten Steuerpflicht unbeschränkt steuerpflichtig.",
+      "type": "boolean"
+    },
+    "z71_unbeschr_stpfl_nach_2014_beendet": {
+      "description": "Z. 71, Kz –: Meine unbeschränkte Steuerpflicht hat nach dem 31.12.2014 geendet. – Bedingung: Falls Zeile 70 mit „Ja“ beantwortet wurde",
+      "type": "boolean"
+    },
+    "z72_beendigung_datum": {
+      "description": "Z. 72, Kz –: Datum der Beendigung der unbeschränkten Steuerpflicht – Bedingung: Falls Zeile 71 mit „Ja“ beantwortet wurde",
+      "type": "string",
+      "format": "date"
+    },
+    "z72_bisheriges_finanzamt_steuernummer": {
+      "description": "Z. 72, Kz –: bisher zuständiges Finanzamt, Steuernummer – Bedingung: Falls Zeile 71 mit „Ja“ beantwortet wurde",
+      "type": "string"
+    },
+    "z73_5_jahre_unbeschraenkt": {
+      "description": "Z. 73, Kz –: Ich war in den letzten 10 Jahren vor diesem Zeitpunkt als Deutscher insgesamt mindestens 5 Jahre unbeschränkt steuerpflichtig. – Bedingung: Falls Zeile 71 mit „Ja“ beantwortet wurde",
+      "type": "boolean"
+    },
+    "z74_zeitraum_unbeschr_vom": {
+      "description": "Z. 74, Kz –: Zeitraum der unbeschränkten Steuerpflicht – vom – Bedingung: Falls Zeile 73 mit „Ja“ beantwortet wurde",
+      "type": "string",
+      "format": "date"
+    },
+    "z74_zeitraum_unbeschr_bis": {
+      "description": "Z. 74, Kz –: Zeitraum der unbeschränkten Steuerpflicht – bis – Bedingung: Falls Zeile 73 mit „Ja“ beantwortet wurde",
+      "type": "string",
+      "format": "date"
+    },
+    "z75_wohnsitz_niedrig_besteuernd": {
+      "description": "Z. 75, Kz –: Im Zeitraum zwischen Beendigung der unbeschränkten Steuerpflicht bis zur Abgabe der Einkommensteuererklärung 2025 lag mein Wohnsitz zumindest zeitweise in einem niedrig besteuernden Gebiet i. S. d. § 2 Abs. 2 AStG. – Bedingung: Falls Zeile 73 mit „Ja“ beantwortet wurde",
+      "type": "boolean"
+    },
+    "z76_beteiligung_17_estg": {
+      "description": "Z. 76, Kz –: a) Mir gehörte am 1.1.2025 eine Beteiligung i. S. d. § 17 EStG an einer inländischen Kapitalgesellschaft / Genossenschaft. – Bedingung: Falls Zeile 73 mit „Ja“ beantwortet wurde",
+      "type": "boolean"
+    },
+    "z77_erlaeuterung_beteiligung_17": {
+      "description": "Z. 77, Kz –: Erläuterungen (insbesondere Name, Sitz, Art der Tätigkeit der Gesellschaft, zuständiges Finanzamt) zu a) – Bedingung: Falls Zeile 76 mit „Ja“ beantwortet wurde",
+      "type": "string"
+    },
+    "z78_auslaendische_personengesellschaft": {
+      "description": "Z. 78, Kz –: b) Ich war am 1.1.2025 an einer ausländischen Personengesellschaft beteiligt, die wesentliche wirtschaftliche Interessen i. S. d. § 2 Abs. 1 Nr. 2 und Abs. 3 AStG hatte. – Bedingung: Falls Zeile 73 mit „Ja“ beantwortet wurde",
+      "type": "boolean"
+    },
+    "z79_erlaeuterung_personengesellschaft": {
+      "description": "Z. 79, Kz –: Erläuterungen (insbesondere Name, Sitz, Art der Tätigkeit der Gesellschaft, zuständiges Finanzamt) zu b) – Bedingung: Falls Zeile 78 mit „Ja“ beantwortet wurde",
+      "type": "string"
+    },
+    "z80_auslaendische_gesellschaft_7_astg": {
+      "description": "Z. 80, Kz –: c) Ich war im Kalenderjahr 2025 allein oder zusammen mit anderen Personen, die der unbeschränkten oder erweitert beschränkten Steuerpflicht (§ 5 AStG) unterliegen, an einer ausländischen Gesellschaft i. S. d. § 7 AStG beteiligt. – Bedingung: Falls Zeile 73 mit „Ja“ beantwortet wurde",
+      "type": "boolean"
+    },
+    "z81_erlaeuterung_gesellschaft_7_astg": {
+      "description": "Z. 81, Kz –: Erläuterungen (insbesondere Name, Sitz, Art der Tätigkeit der Gesellschaft, zuständiges Finanzamt) zu c) – Bedingung: Falls Zeile 80 mit „Ja“ beantwortet wurde",
+      "type": "string"
+    },
+    "z82_bevollmaechtigter_80ao": {
+      "description": "Z. 82, Kz –: Zur Wahrnehmung der steuerlichen Pflichten und Rechte als Bevollmächtigter ist bestellt (§ 80 AO):",
+      "type": "boolean"
+    },
+    "z82_empfangsbevollmaechtigter_123ao": {
+      "description": "Z. 82, Kz –: Zum Empfang von Schriftstücken als inländischer Empfangsbevollmächtigter ist bestellt (§ 123 AO):",
+      "type": "boolean"
+    },
+    "z83_vermoegensverwalter_34ao": {
+      "description": "Z. 83, Kz –: Als inländischer Vermögensverwalter ist tätig (§ 34 AO):",
+      "type": "boolean"
+    },
+    "z83_verfuegungsberechtigter_35ao": {
+      "description": "Z. 83, Kz –: Als Verfügungsberechtigter ist tätig (§ 35 AO):",
+      "type": "boolean"
+    },
+    "z84_bevollm_name": {
+      "description": "Z. 84, Kz –: Name / Firmenname – Bedingung: Falls eine der Zeilen 82/83 angekreuzt wurde – Hinweis: Anschrift der in Z. 82/83 bezeichneten Person.",
+      "type": "string"
+    },
+    "z85_bevollm_vorname": {
+      "description": "Z. 85, Kz –: Vorname – Bedingung: Falls eine der Zeilen 82/83 angekreuzt wurde – Hinweis: Anschrift der in Z. 82/83 bezeichneten Person.",
+      "type": "string"
+    },
+    "z86_bevollm_strasse": {
+      "description": "Z. 86, Kz –: Straße – Bedingung: Falls eine der Zeilen 82/83 angekreuzt wurde – Hinweis: Anschrift der in Z. 82/83 bezeichneten Person.",
+      "type": "string"
+    },
+    "z87_bevollm_hausnummer": {
+      "description": "Z. 87, Kz –: Hausnummer – Bedingung: Falls eine der Zeilen 82/83 angekreuzt wurde – Hinweis: Anschrift der in Z. 82/83 bezeichneten Person.",
+      "type": "string"
+    },
+    "z87_bevollm_hausnummerzusatz": {
+      "description": "Z. 87, Kz –: Hausnummerzusatz – Bedingung: Falls eine der Zeilen 82/83 angekreuzt wurde – Hinweis: Anschrift der in Z. 82/83 bezeichneten Person.",
+      "type": "string"
+    },
+    "z87_bevollm_adressergaenzung": {
+      "description": "Z. 87, Kz –: Adressergänzung – Bedingung: Falls eine der Zeilen 82/83 angekreuzt wurde – Hinweis: Anschrift der in Z. 82/83 bezeichneten Person.",
+      "type": "string"
+    },
+    "z88_bevollm_postfach": {
+      "description": "Z. 88, Kz –: Postfach – Bedingung: Falls eine der Zeilen 82/83 angekreuzt wurde – Hinweis: Anschrift der in Z. 82/83 bezeichneten Person.",
+      "type": "string"
+    },
+    "z89_bevollm_plz": {
+      "description": "Z. 89, Kz –: Postleitzahl – Bedingung: Falls eine der Zeilen 82/83 angekreuzt wurde – Hinweis: Anschrift der in Z. 82/83 bezeichneten Person.",
+      "type": "string"
+    },
+    "z89_bevollm_ort": {
+      "description": "Z. 89, Kz –: (Wohn-)Ort – Bedingung: Falls eine der Zeilen 82/83 angekreuzt wurde – Hinweis: Anschrift der in Z. 82/83 bezeichneten Person.",
+      "type": "string"
+    },
+    "z90_kz500_ergaenzende_angaben": {
+      "description": "Z. 90, Kz 500: In dieser Steuererklärung (1 = konnten steuererhebliche Sachverhalte nicht erklärt werden; 2 = wird bewusst eine von der Verwaltungsauffassung abweichende Rechtsauffassung vertreten; 3 = sollen Sachverhalte personell vertieft geprüft werden; 4 = liegen mehrere der vorgenannten Gründe vor (Mehrfachauswahl)) – Bedingung: Nur wenn einer der genannten Sachverhalte vorliegt; Erläuterung in gesonderter Anlage „Ergänzende Angaben zur Steuererklärung“",
+      "type": "string",
+      "enum": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "z91_unterschrift_als": {
+      "description": "Z. 91-92, Kz –: Ich leiste die Unterschrift als steuerpflichtige Person / als Bevollmächtigter (nur in den Fällen des § 150 Abs. 3 AO) – Bedingung: Nur in den Fällen des § 150 Abs. 3 AO – Hinweis: Die Zeile „Datum, Unterschrift“ (eigenhändige Unterschrift) ist kein Datenfeld und nicht aufgenommen.",
+      "type": "string",
+      "enum": [
+        "steuerpflichtige_person",
+        "bevollmaechtigter"
+      ]
+    },
+    "z93_mitwirkung_kaestchen": {
+      "description": "Z. 93, Kz –: Die Steuererklärung wurde unter Mitwirkung einer selbständig und eigenverantwortlich tätigen und zur Hilfeleistung in Steuersachen nach den §§ 3 und 4 des Steuerberatungsgesetzes befugten Person oder Vereinigung angefertigt. – Hinweis: Kanzleivorgabe: leer lassen (Korrektur 13.12.2026)",
+      "type": "boolean"
+    },
+    "z94_mitwirkung_name": {
+      "description": "Z. 94, Kz –: Bei der Anfertigung dieser Steuererklärung hat mitgewirkt: – Hinweis: Kanzleivorgabe: leer lassen (Korrektur 13.12.2026)",
+      "type": "string"
+    }
+  },
+  "required": [
+    "z07_name",
+    "z08_vorname",
+    "z11_strasse",
+    "z13_plz",
+    "z14_wohnort",
+    "z15_wohnsitzstaat_aktuell"
+  ]
+}

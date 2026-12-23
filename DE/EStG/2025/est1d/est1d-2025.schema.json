@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/steueranwalt/taxcompliance/DE/EStG/2025/est1d/est1d-2025.schema.json",
+  "title": "ESt 1 D 2025 – Datensatz (teilweise, siehe README)",
+  "description": "Ein Datensatz zum Ausfüllen des Vordrucks im VZ 2025. Unvollständig: nur aus der ELSTER-Hilfe belegbare Felder.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "z03_wirtschafts_idnr": {
+      "description": "Z. 3, Kz –: Wirtschafts-Identifikationsnummer Bedingung: Nur wenn dem Betrieb/der Tätigkeit vom BZSt bereits eine W-IdNr zugeteilt wurde (DE + 9 Ziffern, ggf. 5-stelliges Unterscheidungsmerkmal) Hinweis: Bezeichnung 'Wirtschafts-Identifikationsnummer' und Zeile 3 laut ELSTER-Hilfe; Kz nicht belegt.",
+      "type": "string",
+      "pattern": "^DE[0-9]{9}([0-9]{5})?$"
+    },
+    "nz_betrieb_bezeichnung": {
+      "description": "Z. –, Kz –: Bezeichnung des Betriebs / der Tätigkeit Hinweis: Zeilennummer nicht belegt. Zeile und Inhalt laut ELSTER-Hilfe 2025 belegt (Wortlaut sinngemäß); Kz nicht belegt.",
+      "type": "string"
+    },
+    "nz_betrieb_anschrift": {
+      "description": "Z. –, Kz –: Anschrift des Betriebs / der Tätigkeit Hinweis: Zeilennummer nicht belegt. Zeile und Inhalt laut ELSTER-Hilfe 2025 belegt (Wortlaut sinngemäß); Kz nicht belegt.",
+      "type": "string"
+    },
+    "nz_betrieb_art": {
+      "description": "Z. –, Kz –: Art des Betriebs / der Tätigkeit Hinweis: Zeilennummer nicht belegt. Zeile und Inhalt laut ELSTER-Hilfe 2025 belegt (Wortlaut sinngemäß); Kz nicht belegt.",
+      "type": "string"
+    },
+    "z13_23_wohnanschrift": {
+      "description": "Z. 13-23, Kz –: Private Wohnanschrift Hinweis: Zeilen 13 bis 23 laut ELSTER-Hilfe; Einzelfelder (Name, Anschrift) nicht belegt. Hier als ein Block geführt.",
+      "type": "string"
+    },
+    "z24_wohnsitzfinanzamt": {
+      "description": "Z. 24, Kz –: Wohnsitzfinanzamt Hinweis: Zeile und Inhalt laut ELSTER-Hilfe 2025 belegt (Wortlaut sinngemäß); Kz nicht belegt.",
+      "type": "string"
+    },
+    "z25_steuernummer_wohnsitz": {
+      "description": "Z. 25, Kz –: Steuernummer beim Wohnsitzfinanzamt Hinweis: Zeile und Inhalt laut ELSTER-Hilfe 2025 belegt (Wortlaut sinngemäß); Kz nicht belegt.",
+      "type": "string",
+      "pattern": "^[0-9]{10,13}$"
+    },
+    "z25_idnr": {
+      "description": "Z. 25, Kz –: Identifikationsnummer Hinweis: Zeile und Inhalt laut ELSTER-Hilfe 2025 belegt (Wortlaut sinngemäß); Kz nicht belegt.",
+      "type": "string",
+      "pattern": "^[0-9]{11}$"
+    },
+    "nz_mitwirkung": {
+      "description": "Z. –, Kz –: Angaben zur Mitwirkung bei der Erstellung (beratende Person) Hinweis: Kanzleivorgabe: leer lassen (Korrektur 13.12.2026). Teilseite 2 laut ELSTER-Hilfe; Einzelfelder/Zeilen nicht belegt.",
+      "type": "string"
+    },
+    "nz_zustellbevollmaechtigter": {
+      "description": "Z. –, Kz –: Zustellbevollmächtigter (Kästchen) Hinweis: Kanzleivorgabe: Kästchen Zustellbevollmächtigter wird nie angekreuzt. Teilseite 3 'Zusendung des Feststellungsbescheides' laut ELSTER-Hilfe; Existenz und Wortlaut des Kästchens nicht am Vordruck belegt.",
+      "type": "boolean"
+    },
+    "z34_ergaenzende_angaben": {
+      "description": "Z. 34, Kz –: Ergänzende Angaben zur Feststellungserklärung Bedingung: Wenn in den Anlagen FG-L/-G/-S mehrere Gründe für Nachversteuerung/Übertragung nach § 34a EStG vorliegen: Erläuterung als fließender Text ohne Absätze Hinweis: Zeile 34 laut ELSTER-Hilfe; Auswahlwerte des Grundfeldes nicht belegt. Zeile und Inhalt laut ELSTER-Hilfe 2025 belegt (Wortlaut sinngemäß); Kz nicht belegt.",
+      "type": "string"
+    }
+  },
+  "required": [
+    "nz_betrieb_bezeichnung",
+    "nz_betrieb_anschrift",
+    "nz_betrieb_art",
+    "z13_23_wohnanschrift",
+    "z24_wohnsitzfinanzamt",
+    "z25_steuernummer_wohnsitz",
+    "z25_idnr"
+  ]
+}

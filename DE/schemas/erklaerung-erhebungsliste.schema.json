@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/steueranwalt/taxcompliance/DE/schemas/erklaerung-erhebungsliste.schema.json",
+  "title": "Erhebungsliste: Angaben und Belege vom Mandanten je Steuererklärung",
+  "description": "Gemeinsames Format für erhebungsliste-<formular>-<vz>.json. Jede Frage speist ein oder mehrere Felder aus dem Feldkatalog desselben Formulars (Feld-IDs). Gedacht als Steuerung einer Datenerhebung wie DE/AO/erfassungs-chat. Keine Mandatsdaten.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "vz",
+    "formular_id",
+    "feldkatalog",
+    "stand",
+    "fragen"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "vz": {
+      "type": "integer"
+    },
+    "formular_id": {
+      "type": "string"
+    },
+    "feldkatalog": {
+      "type": "string",
+      "description": "Relativer Pfad zum Feldkatalog"
+    },
+    "stand": {
+      "type": "string",
+      "format": "date"
+    },
+    "fragen": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "block",
+          "frage",
+          "antworttyp",
+          "pflicht",
+          "speist_felder",
+          "belege"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "block": {
+            "type": "string",
+            "description": "Thematischer Block für die Gesprächsführung"
+          },
+          "frage": {
+            "type": "string",
+            "description": "Frage an den Mandanten in verständlichem Deutsch"
+          },
+          "erlaeuterung": {
+            "type": "string"
+          },
+          "antworttyp": {
+            "type": "string",
+            "enum": [
+              "text",
+              "betrag",
+              "datum",
+              "ja_nein",
+              "auswahl",
+              "liste",
+              "dokument",
+              "zahl"
+            ]
+          },
+          "auswahlwerte": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "pflicht": {
+            "type": "string",
+            "enum": [
+              "pflicht",
+              "optional",
+              "bedingt"
+            ]
+          },
+          "bedingung": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "wiederholbar_je": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "z. B. 'Objekt', 'Betrieb', 'Beteiligter', 'Kind'"
+          },
+          "speist_felder": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Feld-IDs aus dem Feldkatalog"
+          },
+          "belege": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Typische Belege/Quellen, z. B. Mietvertrag, Kontoauszug, Lohnsteuerbescheinigung"
+          },
+          "ableitung": {
+            "type": "string",
+            "description": "Wie aus der Antwort der Feldwert entsteht (Summe, Quote, Umrechnung); nur Verfahrensbeschreibung, keine Rechtsauskunft"
+          }
+        }
+      }
+    }
+  }
+}

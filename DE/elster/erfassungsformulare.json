@@ -1,5 +1,5 @@
 {
-  "stand": "2026-09-28",
+  "stand": "2026-12-16",
   "quelle_elster_entwickler": "01 Projekte/ELSTER-Entwickler (Infrastruktur) + DE/AO Feldkataloge (Erfassung)",
   "regel_zertifikat": {
     "mandatsnummer_start_1": "HH (obenhaus_hh_…)",
@@ -148,6 +148,232 @@
       "pflichtlogik": "DE/elster/elsterlohn-lstb.md",
       "pflicht_kurz": [
         "siehe Kennziffern-Tabelle LStB"
+      ]
+    },
+    {
+      "id": "est-2025-anlage-aus",
+      "label": "Anlage AUS 2025 – Ausländische Einkünfte und Steuern",
+      "kanal": "ELSTER-Portal (Formular-UI)",
+      "elster_verfahren_datenart": null,
+      "hinweis": "Kein ERiC-/Entwicklerpaket; Feldkatalog aus amtlichem Vordruck/Anleitung bzw. ELSTER-Hilfe (VZ 2025); 1 Feld verifiziert=false.",
+      "feldkatalog": "DE/EStG/2025/anlage-aus/formulardaten-anlage-aus-2025.md",
+      "pflichtlogik": "DE/EStG/2025/anlage-aus/feldkatalog-anlage-aus-2025.json",
+      "erhebungsliste": "DE/EStG/2025/anlage-aus/erhebungsliste-anlage-aus-2025.json",
+      "vz": 2025,
+      "pflicht_kurz": [
+        "Z. 1: Name",
+        "Z. 2: Vorname",
+        "Z. 3: lfd. Nr. der Anlage",
+        "Z. 4: aus dem Staat / Spezial-Investmentfonds"
+      ]
+    },
+    {
+      "id": "est-2025-anlage-aveuer",
+      "label": "Anlage AVEÜR 2025 – Anlageverzeichnis / Umlaufvermögen zur EÜR",
+      "kanal": "ELSTER-Portal (Formular-UI)",
+      "elster_verfahren_datenart": null,
+      "hinweis": "Kein ERiC-/Entwicklerpaket; Feldkatalog aus amtlichem Vordruck/Anleitung bzw. ELSTER-Hilfe (VZ 2025).",
+      "feldkatalog": "DE/EStG/2025/anlage-aveuer/formulardaten-anlage-aveuer-2025.md",
+      "pflichtlogik": "DE/EStG/2025/anlage-aveuer/feldkatalog-anlage-aveuer-2025.json",
+      "erhebungsliste": "DE/EStG/2025/anlage-aveuer/erhebungsliste-anlage-aveuer-2025.json",
+      "vz": 2025,
+      "pflicht_kurz": [
+        "Z. 1: Name des Steuerpflichtigen bzw. der Gesellschaft/Gemeinschaft/Körperschaft",
+        "Z. 2: (Betriebs-)Steuernummer"
+      ]
+    },
+    {
+      "id": "est-2025-anlage-euer",
+      "label": "Anlage EÜR 2025 – Einnahmenüberschussrechnung (§ 4 Abs. 3 EStG)",
+      "kanal": "ELSTER-Portal (Formular-UI)",
+      "elster_verfahren_datenart": null,
+      "hinweis": "Kein ERiC-/Entwicklerpaket; Feldkatalog aus amtlichem Vordruck/Anleitung bzw. ELSTER-Hilfe (VZ 2025).",
+      "feldkatalog": "DE/EStG/2025/anlage-euer/formulardaten-anlage-euer-2025.md",
+      "pflichtlogik": "DE/EStG/2025/anlage-euer/feldkatalog-anlage-euer-2025.json",
+      "erhebungsliste": "DE/EStG/2025/anlage-euer/erhebungsliste-anlage-euer-2025.json",
+      "vz": 2025,
+      "pflicht_kurz": [
+        "Z. 1: Name des Steuerpflichtigen bzw. der Gesellschaft/Gemeinschaft/Körperschaft",
+        "Z. 3: (Betriebs-)Steuernummer",
+        "Z. 6: Art des Betriebs",
+        "Z. 7: Rechtsform des Betriebs",
+        "Z. 8: Einkunftsart",
+        "Z. 9: Betriebsinhaber",
+        "Z. 11: Wurden im Kalenderjahr/Wirtschaftsjahr Grundstücke/grundstücksgleiche Rechte entnommen oder veräußert?"
+      ]
+    },
+    {
+      "id": "est-2025-anlage-fg-s",
+      "label": "Anlage FG-S 2025 – Feststellung der Einkünfte aus selbständiger Arbeit",
+      "kanal": "ELSTER-Portal (Formular-UI)",
+      "elster_verfahren_datenart": null,
+      "hinweis": "Kein ERiC-/Entwicklerpaket; Feldkatalog aus amtlichem Vordruck/Anleitung bzw. ELSTER-Hilfe (VZ 2025); 1 Feld verifiziert=false.",
+      "feldkatalog": "DE/EStG/2025/anlage-fg-s/formulardaten-anlage-fg-s-2025.md",
+      "pflichtlogik": "DE/EStG/2025/anlage-fg-s/feldkatalog-anlage-fg-s-2025.json",
+      "erhebungsliste": "DE/EStG/2025/anlage-fg-s/erhebungsliste-anlage-fg-s-2025.json",
+      "vz": 2025,
+      "pflicht_kurz": [
+        "Laufende Einkünfte (Gewinn) aus selbständiger Arbeit"
+      ]
+    },
+    {
+      "id": "est-2025-anlage-sz",
+      "label": "Anlage SZ 2025 – Nicht abziehbare Schuldzinsen (zur EÜR)",
+      "kanal": "ELSTER-Portal (Formular-UI)",
+      "elster_verfahren_datenart": null,
+      "hinweis": "Kein ERiC-/Entwicklerpaket; Feldkatalog aus amtlichem Vordruck/Anleitung bzw. ELSTER-Hilfe (VZ 2025).",
+      "feldkatalog": "DE/EStG/2025/anlage-sz/formulardaten-anlage-sz-2025.md",
+      "pflichtlogik": "DE/EStG/2025/anlage-sz/feldkatalog-anlage-sz-2025.json",
+      "erhebungsliste": "DE/EStG/2025/anlage-sz/erhebungsliste-anlage-sz-2025.json",
+      "vz": 2025,
+      "pflicht_kurz": [
+        "Z. 1: Name des Steuerpflichtigen",
+        "Z. 2: Vorname",
+        "Z. 3: (Betriebs-)Steuernummer"
+      ]
+    },
+    {
+      "id": "est-2025-anlage-v-fewo",
+      "label": "Anlage V-FeWo 2025 – Ferienwohnungen / kurzfristige Vermietung",
+      "kanal": "ELSTER-Portal (Formular-UI)",
+      "elster_verfahren_datenart": null,
+      "hinweis": "Kein ERiC-/Entwicklerpaket; Feldkatalog aus amtlichem Vordruck/Anleitung bzw. ELSTER-Hilfe (VZ 2025).",
+      "feldkatalog": "DE/EStG/2025/anlage-v-fewo/formulardaten-anlage-v-fewo-2025.md",
+      "pflichtlogik": "DE/EStG/2025/anlage-v-fewo/feldkatalog-anlage-v-fewo-2025.json",
+      "erhebungsliste": "DE/EStG/2025/anlage-v-fewo/erhebungsliste-anlage-v-fewo-2025.json",
+      "vz": 2025,
+      "pflicht_kurz": [
+        "Z. 1: Name",
+        "Z. 2: Vorname",
+        "Z. 3: Steuernummer"
+      ]
+    },
+    {
+      "id": "est-2025-anlage-v-sonstige",
+      "label": "Anlage V-Sonstige 2025 – Weitere Einkünfte aus Vermietung/Verpachtung",
+      "kanal": "ELSTER-Portal (Formular-UI)",
+      "elster_verfahren_datenart": null,
+      "hinweis": "Kein ERiC-/Entwicklerpaket; Feldkatalog aus amtlichem Vordruck/Anleitung bzw. ELSTER-Hilfe (VZ 2025).",
+      "feldkatalog": "DE/EStG/2025/anlage-v-sonstige/formulardaten-anlage-v-sonstige-2025.md",
+      "pflichtlogik": "DE/EStG/2025/anlage-v-sonstige/feldkatalog-anlage-v-sonstige-2025.json",
+      "erhebungsliste": "DE/EStG/2025/anlage-v-sonstige/erhebungsliste-anlage-v-sonstige-2025.json",
+      "vz": 2025,
+      "pflicht_kurz": [
+        "Z. 1: Name",
+        "Z. 2: Vorname",
+        "Z. 3: Steuernummer"
+      ]
+    },
+    {
+      "id": "est-2025-anlage-v",
+      "label": "Anlage V 2025 – Vermietung/Verpachtung bebauter Grundstücke",
+      "kanal": "ELSTER-Portal (Formular-UI)",
+      "elster_verfahren_datenart": null,
+      "hinweis": "Kein ERiC-/Entwicklerpaket; Feldkatalog aus amtlichem Vordruck/Anleitung bzw. ELSTER-Hilfe (VZ 2025).",
+      "feldkatalog": "DE/EStG/2025/anlage-v/formulardaten-anlage-v-2025.md",
+      "pflichtlogik": "DE/EStG/2025/anlage-v/feldkatalog-anlage-v-2025.json",
+      "erhebungsliste": "DE/EStG/2025/anlage-v/erhebungsliste-anlage-v-2025.json",
+      "vz": 2025,
+      "pflicht_kurz": [
+        "Z. 1: Name",
+        "Z. 2: Vorname",
+        "Z. 3: Steuernummer",
+        "Z. 4: Straße, Hausnummer (Lage des Grundstücks / der Eigentumswohnung)",
+        "Z. 5: Postleitzahl",
+        "Z. 5: Ort",
+        "Z. 6: Aktenzeichen laut Grundsteuermessbescheid (ohne Sonderzeichen) – bisher Einheitswert-Aktenzeichen –",
+        "Z. 85: Überschuss (Einnahmen laut Zeile 32 abzüglich Werbungskosten laut Zeile 83) – negativen Betrag mit vorangestelltem Minuszeichen eintragen –"
+      ]
+    },
+    {
+      "id": "est-2025-est1a",
+      "label": "ESt 1 A 2025 – Hauptvordruck, unbeschränkt Steuerpflichtige",
+      "kanal": "ELSTER-Portal (Formular-UI)",
+      "elster_verfahren_datenart": null,
+      "hinweis": "Kein ERiC-/Entwicklerpaket; Feldkatalog aus amtlichem Vordruck/Anleitung bzw. ELSTER-Hilfe (VZ 2025).",
+      "feldkatalog": "DE/EStG/2025/est1a/formulardaten-est1a-2025.md",
+      "pflichtlogik": "DE/EStG/2025/est1a/feldkatalog-est1a-2025.json",
+      "erhebungsliste": "DE/EStG/2025/est1a/erhebungsliste-est1a-2025.json",
+      "vz": 2025,
+      "pflicht_kurz": [
+        "Z. 5: An das Finanzamt",
+        "Z. 8: Identifikationsnummer",
+        "Z. 8: Geburtsdatum",
+        "Z. 9: Name",
+        "Z. 10: Vorname",
+        "Z. 11: Religion am 31.12.2025",
+        "Z. 13: Straße (derzeitige Adresse)",
+        "Z. 16: Wohnort"
+      ]
+    },
+    {
+      "id": "est-2025-est1c",
+      "label": "ESt 1 C 2025 – Hauptvordruck, beschränkt Steuerpflichtige",
+      "kanal": "ELSTER-Portal (Formular-UI)",
+      "elster_verfahren_datenart": null,
+      "hinweis": "Kein ERiC-/Entwicklerpaket; Feldkatalog aus amtlichem Vordruck/Anleitung bzw. ELSTER-Hilfe (VZ 2025); 2 Felder verifiziert=false.",
+      "feldkatalog": "DE/EStG/2025/est1c/formulardaten-est1c-2025.md",
+      "pflichtlogik": "DE/EStG/2025/est1c/feldkatalog-est1c-2025.json",
+      "erhebungsliste": "DE/EStG/2025/est1c/erhebungsliste-est1c-2025.json",
+      "vz": 2025,
+      "pflicht_kurz": [
+        "Z. 7: Name",
+        "Z. 8: Vorname",
+        "Z. 11: Straße (derzeitige Adresse)",
+        "Z. 13: Postleitzahl",
+        "Z. 14: Wohnort",
+        "Z. 15: Aktueller Wohnsitzstaat"
+      ]
+    },
+    {
+      "id": "est-2025-est1d",
+      "label": "ESt 1 D 2025 – Gesonderte Feststellung (Einzelunternehmer, mehrere Finanzämter)",
+      "kanal": "ELSTER-Portal (Formular-UI)",
+      "elster_verfahren_datenart": null,
+      "hinweis": "Kein ERiC-/Entwicklerpaket; Feldkatalog aus amtlichem Vordruck/Anleitung bzw. ELSTER-Hilfe (VZ 2025); 5 Felder verifiziert=false.",
+      "feldkatalog": "DE/EStG/2025/est1d/formulardaten-est1d-2025.md",
+      "pflichtlogik": "DE/EStG/2025/est1d/feldkatalog-est1d-2025.json",
+      "erhebungsliste": "DE/EStG/2025/est1d/erhebungsliste-est1d-2025.json",
+      "vz": 2025,
+      "pflicht_kurz": [
+        "Bezeichnung des Betriebs / der Tätigkeit",
+        "Anschrift des Betriebs / der Tätigkeit",
+        "Art des Betriebs / der Tätigkeit",
+        "Z. 13-23: Private Wohnanschrift",
+        "Z. 24: Wohnsitzfinanzamt",
+        "Z. 25: Steuernummer beim Wohnsitzfinanzamt",
+        "Z. 25: Identifikationsnummer"
+      ]
+    },
+    {
+      "id": "ust-2025-anlage-un",
+      "label": "Anlage UN 2025 – Umsatzsteuererklärung für im Ausland ansässige Unternehmer",
+      "kanal": "ELSTER-Portal (Formular-UI)",
+      "elster_verfahren_datenart": null,
+      "hinweis": "Kein ERiC-/Entwicklerpaket; Feldkatalog aus amtlichem Vordruck/Anleitung bzw. ELSTER-Hilfe (VZ 2025).",
+      "feldkatalog": "DE/UStG/2025/anlage-un/formulardaten-anlage-un-2025.md",
+      "pflichtlogik": "DE/UStG/2025/anlage-un/feldkatalog-anlage-un-2025.json",
+      "erhebungsliste": "DE/UStG/2025/anlage-un/erhebungsliste-anlage-un-2025.json",
+      "vz": 2025,
+      "pflicht_kurz": [
+        "Z. 1: Steuernummer",
+        "Z. 17: Ist für das Kalenderjahr 2025 die Vergütung von Vorsteuern in einem besonderen Verfahren (§ 18 Absatz 9 UStG, §§ 59 bis 61a UStDV) beantragt worden?"
+      ]
+    },
+    {
+      "id": "ust-2025-ust2a",
+      "label": "USt 2 A 2025 – Umsatzsteuererklärung",
+      "kanal": "ELSTER-Portal (Formular-UI)",
+      "elster_verfahren_datenart": null,
+      "hinweis": "Kein ERiC-/Entwicklerpaket; Feldkatalog aus amtlichem Vordruck/Anleitung bzw. ELSTER-Hilfe (VZ 2025).",
+      "feldkatalog": "DE/UStG/2025/ust2a/formulardaten-ust2a-2025.md",
+      "pflichtlogik": "DE/UStG/2025/ust2a/feldkatalog-ust2a-2025.json",
+      "erhebungsliste": "DE/UStG/2025/ust2a/erhebungsliste-ust2a-2025.json",
+      "vz": 2025,
+      "pflicht_kurz": [
+        "Z. 2: Steuernummer",
+        "Z. 5: Name des Unternehmers",
+        "Z. 19: Die Steuer wurde berechnet nach"
       ]
     }
   ]

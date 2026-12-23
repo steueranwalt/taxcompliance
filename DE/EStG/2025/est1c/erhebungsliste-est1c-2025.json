@@ -1,0 +1,522 @@
+{
+  "schema_version": "1.0",
+  "vz": 2025,
+  "formular_id": "est1c",
+  "feldkatalog": "feldkatalog-est1c-2025.json",
+  "stand": "2026-12-16",
+  "fragen": [
+    {
+      "id": "e_art",
+      "block": "Antragsart",
+      "frage": "Was möchten Sie mit dieser Erklärung beantragen bzw. erklären (Einkommensteuererklärung, Feststellung des verbleibenden Verlustvortrags, Arbeitnehmer-Sparzulage, Mobilitätsprämie)?",
+      "antworttyp": "liste",
+      "pflicht": "pflicht",
+      "speist_felder": [
+        "z01_est_erklaerung",
+        "z01_arbeitnehmer_sparzulage",
+        "z02_verlustvortrag",
+        "z02_mobilitaetspraemie"
+      ],
+      "belege": [
+        "Aufforderung/Schreiben des Finanzamts",
+        "Vorjahresbescheid"
+      ]
+    },
+    {
+      "id": "e_amt",
+      "block": "Zuständigkeit",
+      "frage": "Welches Finanzamt ist zuständig und welche Steuernummer haben Sie dort? Oder ist das Bundeszentralamt für Steuern zuständig?",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "Falls Steuernummer bereits erteilt",
+      "speist_felder": [
+        "z03_steuernummer",
+        "z04_finanzamt",
+        "z05_bzst"
+      ],
+      "belege": [
+        "letzter Einkommensteuerbescheid",
+        "Schreiben des Finanzamts"
+      ]
+    },
+    {
+      "id": "e_person",
+      "block": "Person",
+      "frage": "Wie lauten Ihre steuerliche Identifikationsnummer (falls erhalten), Ihr Geburtsdatum, Name, Vorname, ggf. Titel und ausgeübter Beruf? (Sterbedatum nur im Sterbefall)",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "speist_felder": [
+        "z06_idnr",
+        "z06_geburtsdatum",
+        "z06_sterbedatum",
+        "z07_name",
+        "z08_vorname",
+        "z09_titel",
+        "z10_beruf"
+      ],
+      "belege": [
+        "Pass/Personalausweis",
+        "Schreiben des Bundeszentralamts für Steuern zur IdNr"
+      ]
+    },
+    {
+      "id": "e_anschrift",
+      "block": "Person",
+      "frage": "Wie lautet Ihre derzeitige Anschrift (Straße, Hausnummer, Zusatz, Adressergänzung, PLZ, Wohnort, Wohnsitzstaat)?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "speist_felder": [
+        "z11_strasse",
+        "z12_hausnummer",
+        "z12_hausnummerzusatz",
+        "z12_adressergaenzung",
+        "z13_plz",
+        "z14_wohnort",
+        "z15_wohnsitzstaat_aktuell"
+      ],
+      "belege": [
+        "Meldebescheinigung oder Wohnsitzbescheinigung"
+      ]
+    },
+    {
+      "id": "e_herkunft",
+      "block": "Person",
+      "frage": "Wo und in welchem Land wurden Sie geboren und welche Staatsangehörigkeit haben Sie?",
+      "antworttyp": "text",
+      "pflicht": "optional",
+      "speist_felder": [
+        "z16_geburtsort",
+        "z17_geburtsland",
+        "z18_staatsangehoerigkeit"
+      ],
+      "belege": [
+        "Pass/Personalausweis"
+      ]
+    },
+    {
+      "id": "e_wohnsitz",
+      "block": "Person",
+      "frage": "Lag Ihr Wohnsitz 2025 in einem anderen Staat als heute, oder hatten Sie 2025 weitere Wohnsitzstaaten? Welche?",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei abweichendem/weiterem Wohnsitzstaat",
+      "speist_felder": [
+        "z19_wohnsitzstaat_2025",
+        "z20_weitere_wohnsitzstaaten_2025"
+      ],
+      "belege": [
+        "Wohnsitzbescheinigung",
+        "Ansässigkeitsbescheinigung"
+      ]
+    },
+    {
+      "id": "e_bank",
+      "block": "Bankverbindung",
+      "frage": "Auf welches Konto sollen Erstattungen gehen (IBAN; bei ausländischem Konto auch BIC)? Ist der Kontoinhaber eine andere Person?",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "speist_felder": [
+        "z21_iban_inland",
+        "z22_iban_ausland",
+        "z23_bic_ausland",
+        "z24_abweichender_kontoinhaber"
+      ],
+      "belege": [
+        "Kontoauszug oder Bankkarte (IBAN)"
+      ]
+    },
+    {
+      "id": "e_50d",
+      "block": "Inländische Einkünfte",
+      "frage": "Haben Sie inländische Einkünfte im Sinne von § 50d Abs. 10 oder Abs. 7 EStG bezogen? Wie hoch sind sie und welche ausländische Steuer ist darauf anrechenbar?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur in diesen Sonderfällen",
+      "speist_felder": [
+        "z25_kz824_einkuenfte_50d_abs10",
+        "z25_kz825_anrechenbare_steuer_50d_abs10",
+        "z28_kz827_einkuenfte_50d_abs7",
+        "z28_kz828_anrechenbare_steuer_50d_abs7"
+      ],
+      "belege": [
+        "Bescheinigung des Quellenstaats über die Steuer",
+        "Einkunftsnachweise"
+      ]
+    },
+    {
+      "id": "e_lohn",
+      "block": "Arbeitslohn",
+      "frage": "Haben Sie 2025 im Inland Arbeitslohn bezogen, von dem kein Lohnsteuerabzug einbehalten wurde? In welchem Staat/Ort, von wann bis wann, wie hoch und welche Werbungskosten hatten Sie dazu?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Arbeitslohn ohne Steuerabzug",
+      "speist_felder": [
+        "z26_kz109_beschaeftigung_in",
+        "z26_beschaeftigung_vom",
+        "z26_beschaeftigung_bis",
+        "z27_kz110_arbeitslohn_ohne_steuerabzug",
+        "z27_kz111_werbungskosten"
+      ],
+      "belege": [
+        "Arbeitsvertrag",
+        "Gehaltsabrechnungen",
+        "Belege zu Werbungskosten"
+      ]
+    },
+    {
+      "id": "e_kap",
+      "block": "Kapitalerträge",
+      "frage": "Welche inländischen Kapitalerträge haben Sie 2025 erzielt: allgemein, solche mit tariflicher Besteuerung, solche aus Versicherungsverträgen? Wünschen Sie die Günstigerprüfung?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Kapitalerträgen",
+      "speist_felder": [
+        "z29_kz132_kapitalertraege",
+        "z30_guenstigerpruefung",
+        "z31_kz115_kapitalertraege_tarif",
+        "z32_kz134_kapitalertraege_versicherung"
+      ],
+      "belege": [
+        "Steuerbescheinigung der Bank",
+        "Jahressteuerbescheinigung",
+        "Versicherungsmitteilung"
+      ]
+    },
+    {
+      "id": "e_steuern",
+      "block": "Kapitalerträge",
+      "frage": "Welche Kapitalertragsteuer, welcher Solidaritätszuschlag und welche Steuerabzugsbeträge nach § 50a EStG (auch laut Rentenbezugsmitteilung) wurden einbehalten?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei einbehaltener Steuer",
+      "speist_felder": [
+        "z33_kz147_kapitalertragsteuer",
+        "z33_kz154_steuerabzug_50a",
+        "z34_kz152_soli_zu_z33",
+        "z35_kz105_steuerabzug_50a_abs7_rentenbezugsmitteilung",
+        "z35_kz106_soli_50a_abs7"
+      ],
+      "belege": [
+        "Steuerbescheinigung",
+        "Rentenbezugsmitteilung"
+      ]
+    },
+    {
+      "id": "e_36a",
+      "block": "Kapitalerträge",
+      "frage": "Haben Sie Kapitalerträge, bei denen die volle Anrechnung der Kapitalertragsteuer nach § 36a EStG nicht möglich ist?",
+      "antworttyp": "ja_nein",
+      "pflicht": "optional",
+      "speist_felder": [
+        "z36_kz138_anrechenbarkeit_36a"
+      ],
+      "belege": [
+        "Bankbescheinigung"
+      ]
+    },
+    {
+      "id": "e_veranlagung",
+      "block": "Veranlagung nach § 50 Abs. 2 EStG",
+      "frage": "Warum geben Sie eine Erklärung ab: Pflicht als Arbeitnehmer, Antrag als EU-/EWR-/Schweiz-Staatsangehöriger, Antrag wegen außerordentlicher Einkünfte, Antrag wegen Arbeitslohn aus öffentlicher Kasse?",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Arbeitnehmern",
+      "speist_felder": [
+        "z37_kz178_arbeitnehmer_abgabepflicht",
+        "z38_kz179_antrag_eu_ewr_schweiz",
+        "z39_kz157_antrag_ausserordentliche_einkuenfte",
+        "z40_antrag_oeffentliche_kasse",
+        "z41_einkuenfte_nichtselbst_laut_anlage_n"
+      ],
+      "belege": [
+        "Lohnsteuerbescheinigung",
+        "Nachweis der Staatsangehörigkeit und des Wohnsitzes"
+      ]
+    },
+    {
+      "id": "e_progression",
+      "block": "Progressionsvorbehalt",
+      "frage": "Hatten Sie 2025 Einkünfte unter Steuerabzug nach § 50a EStG, Einkünfte, die nicht der deutschen Steuer unterliegen (davon außerordentliche), inländische oder EU/EWR-Lohnersatzleistungen (z. B. Elterngeld, Krankengeld)?",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "speist_felder": [
+        "z42_kz123_einkuenfte_50a",
+        "z43_kz124_summe_nicht_dt_besteuert",
+        "z44_kz177_ausserordentliche_einkuenfte",
+        "z45_kz120_einkommensersatzleistungen_inland",
+        "z46_kz136_leistungen_eu_ewr"
+      ],
+      "belege": [
+        "Leistungsbescheide",
+        "Bescheinigungen der Kasse",
+        "Nachweise ausländischer Einkünfte"
+      ]
+    },
+    {
+      "id": "e_50a",
+      "block": "Veranlagung nach § 50 Abs. 2 EStG",
+      "frage": "Haben Sie als EU-/EWR-Staatsangehöriger mit Wohnsitz dort Einkünfte nach § 50a Abs. 1 Nr. 1, 2 oder 4 EStG erzielt und möchten die Veranlagung beantragen? In welchen Anlagen sind diese Einkünfte erklärt?",
+      "antworttyp": "ja_nein",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Einkünften nach § 50a EStG",
+      "speist_felder": [
+        "z47_kz180_antrag_50a_eu_ewr",
+        "z48_bezeichnung_anlagen"
+      ],
+      "belege": [
+        "Steuerabzugsbescheinigung des Vergüters",
+        "Nachweis des Wohnsitzes"
+      ]
+    },
+    {
+      "id": "e_spar",
+      "block": "Arbeitnehmer-Sparzulage",
+      "frage": "Möchten Sie die Arbeitnehmer-Sparzulage für alle elektronischen Vermögensbildungsbescheinigungen beantragen? Wie heißt Ihr Arbeitgeber und wie lautet seine Adresse?",
+      "antworttyp": "ja_nein",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Antrag auf Sparzulage",
+      "speist_felder": [
+        "z49_kz17_antrag_sparzulage",
+        "z50_arbeitgeber_name_adresse"
+      ],
+      "belege": [
+        "Vermögensbildungsbescheinigung",
+        "Gehaltsabrechnung"
+      ]
+    },
+    {
+      "id": "e_versorg_vertrag",
+      "block": "Sonderausgaben – Versorgungsleistungen",
+      "frage": "Zahlen Sie Versorgungsleistungen (Renten) aufgrund eines Vertrags? Rechtsgrund und Datum, Höhe, Empfänger (Name, Geburtsdatum, IdNr, Wohnsitz im Inland?)",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Versorgungsleistungen aus Renten laut Vertrag",
+      "speist_felder": [
+        "z51_rechtsgrund_datum_vertrag",
+        "z51_kz102_abziehbar_prozent",
+        "z51_kz101_tatsaechlich_gezahlt",
+        "z52_empfaenger_name_geburtsdatum",
+        "z53_kz136_empfaenger_idnr",
+        "z53_kz153_empfaenger_inland"
+      ],
+      "belege": [
+        "Übergabe-/Versorgungsvertrag",
+        "Zahlungsnachweise"
+      ]
+    },
+    {
+      "id": "e_versorg_dl",
+      "block": "Sonderausgaben – Versorgungsleistungen",
+      "frage": "Zahlen Sie Versorgungsleistungen als Dauernde Last aufgrund eines Vertrags (Geld- und Sachleistungen, Empfänger)?",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Dauernden Lasten laut Vertrag",
+      "speist_felder": [
+        "z55_rechtsgrund_datum_dauernde_last",
+        "z55_kz100_geldleistungen",
+        "z56_dl_empfaenger_name_geburtsdatum",
+        "z56_kz161_sachleistungen",
+        "z57_kz144_dl_empfaenger_idnr",
+        "z57_kz155_dl_empfaenger_inland"
+      ],
+      "belege": [
+        "Vertrag",
+        "Zahlungsnachweise"
+      ]
+    },
+    {
+      "id": "e_versorg_fest",
+      "block": "Sonderausgaben – Versorgungsleistungen",
+      "frage": "Haben Sie Versorgungsleistungen gezahlt, die in einer gesonderten und einheitlichen Feststellung festgestellt wurden (Renten bzw. Dauernde Lasten)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Feststellung",
+      "speist_felder": [
+        "z54_kz150_renten_festst_prozent",
+        "z54_kz151_renten_festst_betrag",
+        "z58_kz152_dl_festst_betrag"
+      ],
+      "belege": [
+        "Feststellungsbescheid"
+      ]
+    },
+    {
+      "id": "e_spenden",
+      "block": "Sonderausgaben – Spenden",
+      "frage": "Welche Spenden und Mitgliedsbeiträge haben Sie 2025 geleistet (steuerbegünstigte Zwecke Inland/EU-EWR, Parteien, Wählervereinigungen)? Beträge laut Bestätigungen; ggf. Beträge laut Betriebsfinanzamt.",
+      "antworttyp": "betrag",
+      "pflicht": "optional",
+      "speist_felder": [
+        "z59_kz123_spenden_inland_bestaetigung",
+        "z59_kz124_spenden_inland_betriebsfa",
+        "z60_kz133_spenden_eu_bestaetigung",
+        "z60_kz134_spenden_eu_betriebsfa",
+        "z61_kz127_parteien_bestaetigung",
+        "z61_kz128_parteien_betriebsfa",
+        "z62_kz129_waehlervereinigungen_bestaetigung",
+        "z62_kz130_waehlervereinigungen_betriebsfa"
+      ],
+      "belege": [
+        "Zuwendungsbestätigungen",
+        "Kontoauszüge (Spendenquittung)"
+      ]
+    },
+    {
+      "id": "e_stiftung",
+      "block": "Sonderausgaben – Spenden",
+      "frage": "Haben Sie in das zu erhaltende Vermögen (Vermögensstock) einer Stiftung gespendet (2025, Inland/EU-EWR)? Wie viel davon soll 2025 berücksichtigt werden, und gibt es noch nicht berücksichtigte Spenden aus Vorjahren?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Stiftungsspenden",
+      "speist_felder": [
+        "z63_kz220_vermoegensstock_inland_bestaetigung",
+        "z63_kz221_vermoegensstock_inland_betriebsfa",
+        "z64_kz226_vermoegensstock_eu_bestaetigung",
+        "z64_kz227_vermoegensstock_eu_betriebsfa",
+        "z65_kz212_vermoegensstock_2025_beruecksichtigen",
+        "z66_kz214_vermoegensstock_vorjahre"
+      ],
+      "belege": [
+        "Zuwendungsbestätigungen der Stiftung",
+        "Bescheid mit Feststellung des Spendenvortrags"
+      ]
+    },
+    {
+      "id": "e_gestaltung",
+      "block": "Steuergestaltungen",
+      "frage": "Haben Sie eine grenzüberschreitende Steuergestaltung nach §§ 138d ff. AO genutzt oder verwirklicht? Registriernummer und Offenlegungsnummer, falls vorhanden.",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei grenzüberschreitenden Steuergestaltungen",
+      "speist_felder": [
+        "z67_kz195_registriernummer",
+        "z68_kz196_offenlegungsnummer",
+        "z69_kz197_gestaltung_ohne_nummer"
+      ],
+      "belege": [
+        "Mitteilung mit Registriernummer/Offenlegungsnummer (BZSt)"
+      ]
+    },
+    {
+      "id": "e_vorher_unbeschr",
+      "block": "Weitere Angaben",
+      "frage": "Waren Sie vor der beschränkten Steuerpflicht unbeschränkt steuerpflichtig? Wenn ja: Endete das nach dem 31.12.2014 (Datum, bisheriges Finanzamt/Steuernummer)?",
+      "antworttyp": "ja_nein",
+      "pflicht": "pflicht",
+      "speist_felder": [
+        "z70_unbeschr_stpfl_vorher",
+        "z71_unbeschr_stpfl_nach_2014_beendet",
+        "z72_beendigung_datum",
+        "z72_bisheriges_finanzamt_steuernummer"
+      ],
+      "belege": [
+        "Abmeldebescheinigung",
+        "früherer Steuerbescheid"
+      ]
+    },
+    {
+      "id": "e_5_jahre",
+      "block": "Weitere Angaben (erweitert beschränkte Steuerpflicht)",
+      "frage": "Waren Sie in den letzten 10 Jahren vor Beendigung mindestens 5 Jahre als Deutscher unbeschränkt steuerpflichtig (Zeitraum)? Lag Ihr Wohnsitz danach zeitweise in einem niedrig besteuernden Gebiet?",
+      "antworttyp": "ja_nein",
+      "pflicht": "bedingt",
+      "bedingung": "Nur wenn Beendigung nach dem 31.12.2014",
+      "speist_felder": [
+        "z73_5_jahre_unbeschraenkt",
+        "z74_zeitraum_unbeschr_vom",
+        "z74_zeitraum_unbeschr_bis",
+        "z75_wohnsitz_niedrig_besteuernd"
+      ],
+      "belege": [
+        "Meldenachweise",
+        "frühere Steuerbescheide"
+      ]
+    },
+    {
+      "id": "e_beteiligungen",
+      "block": "Weitere Angaben (wesentliche wirtschaftliche Interessen)",
+      "frage": "Hatten Sie am 1.1.2025 eine Beteiligung nach § 17 EStG an einer inländischen Kapitalgesellschaft, eine Beteiligung an einer ausländischen Personengesellschaft mit wesentlichen wirtschaftlichen Interessen oder 2025 eine Beteiligung an einer ausländischen Gesellschaft nach § 7 AStG? Name, Sitz, Tätigkeit, Finanzamt je Gesellschaft.",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "Nur wenn Z. 73 mit Ja beantwortet",
+      "speist_felder": [
+        "z76_beteiligung_17_estg",
+        "z77_erlaeuterung_beteiligung_17",
+        "z78_auslaendische_personengesellschaft",
+        "z79_erlaeuterung_personengesellschaft",
+        "z80_auslaendische_gesellschaft_7_astg",
+        "z81_erlaeuterung_gesellschaft_7_astg"
+      ],
+      "belege": [
+        "Gesellschaftsvertrag",
+        "Gesellschafterliste",
+        "Beteiligungsnachweise"
+      ]
+    },
+    {
+      "id": "e_bevollm",
+      "block": "Bevollmächtigte",
+      "frage": "Gibt es einen Bevollmächtigten, Empfangsbevollmächtigten, inländischen Vermögensverwalter oder Verfügungsberechtigten? Wenn ja: Name/Firma, Anschrift.",
+      "antworttyp": "text",
+      "pflicht": "bedingt",
+      "bedingung": "Nur wenn vorhanden",
+      "speist_felder": [
+        "z82_bevollmaechtigter_80ao",
+        "z82_empfangsbevollmaechtigter_123ao",
+        "z83_vermoegensverwalter_34ao",
+        "z83_verfuegungsberechtigter_35ao",
+        "z84_bevollm_name",
+        "z85_bevollm_vorname",
+        "z86_bevollm_strasse",
+        "z87_bevollm_hausnummer",
+        "z87_bevollm_hausnummerzusatz",
+        "z87_bevollm_adressergaenzung",
+        "z88_bevollm_postfach",
+        "z89_bevollm_plz",
+        "z89_bevollm_ort"
+      ],
+      "belege": [
+        "Vollmacht",
+        "Bestellungsurkunde"
+      ]
+    },
+    {
+      "id": "e_ergaenzend",
+      "block": "Ergänzende Angaben",
+      "frage": "Gibt es steuererhebliche Sachverhalte, die nicht erklärt werden konnten, eine bewusst abweichende Rechtsauffassung oder Sachverhalte, die vertieft geprüft werden sollen?",
+      "antworttyp": "auswahl",
+      "auswahlwerte": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "pflicht": "bedingt",
+      "bedingung": "Nur wenn einer der Sachverhalte vorliegt",
+      "speist_felder": [
+        "z90_kz500_ergaenzende_angaben"
+      ],
+      "belege": [
+        "formlose Anlage „Ergänzende Angaben zur Steuererklärung“"
+      ]
+    },
+    {
+      "id": "e_unterschrift",
+      "block": "Unterschrift",
+      "frage": "Wird die Erklärung ausnahmsweise (§ 150 Abs. 3 AO) von einem Bevollmächtigten statt von Ihnen selbst unterschrieben?",
+      "antworttyp": "auswahl",
+      "auswahlwerte": [
+        "steuerpflichtige_person",
+        "bevollmaechtigter"
+      ],
+      "pflicht": "bedingt",
+      "bedingung": "Nur in den Fällen des § 150 Abs. 3 AO",
+      "speist_felder": [
+        "z91_unterschrift_als"
+      ],
+      "belege": [
+        "Vollmacht"
+      ]
+    }
+  ]
+}

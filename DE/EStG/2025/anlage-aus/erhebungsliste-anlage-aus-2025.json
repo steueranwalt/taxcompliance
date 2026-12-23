@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "vz": 2025,
+  "formular_id": "anlage-aus",
+  "feldkatalog": "feldkatalog-anlage-aus-2025.json",
+  "stand": "2026-12-16",
+  "fragen": [
+    {
+      "id": "a_person",
+      "block": "Person",
+      "frage": "Für wen geben wir die Anlage AUS ab (Sie selbst / Person A oder Ehe-/Lebenspartner / Person B), mit Name, Vorname, Steuernummer? Die wievielte Anlage AUS ist das?",
+      "erlaeuterung": "Jeder Ehegatte / Lebenspartner mit ausländischen Einkünften braucht eine eigene Anlage AUS.",
+      "antworttyp": "text",
+      "pflicht": "pflicht",
+      "speist_felder": [
+        "z01_name",
+        "z02_vorname",
+        "z03_steuernummer",
+        "z03_lfd_nr_anlage",
+        "z03_person_a",
+        "z03_person_b"
+      ],
+      "belege": [
+        "letzter Steuerbescheid"
+      ]
+    },
+    {
+      "id": "a_staaten",
+      "block": "Ausländische Einkünfte",
+      "frage": "Aus welchen Staaten (oder Spezial-Investmentfonds) hatten Sie 2025 ausländische Einkünfte, die im Ausland besteuert wurden? Aus welcher Einkunftsquelle, und in welcher Anlage/Zeile der Erklärung stehen die Einkünfte schon?",
+      "erlaeuterung": "Je Staat eine Spalte; bei mehr als drei weitere Anlage AUS.",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei ausländischen Einkünften",
+      "wiederholbar_je": "Staat / Spezial-Investmentfonds (max. 3 je Anlage)",
+      "speist_felder": [
+        "z04_staat",
+        "z05_einkunftsquellen",
+        "z06_enthalten_in_anlage_zeile"
+      ],
+      "belege": [
+        "Einkunftsnachweise des Quellenstaats",
+        "ausländische Steuerbescheide",
+        "Aufstellung der Einkünfte"
+      ]
+    },
+    {
+      "id": "a_einkuenfte",
+      "block": "Ausländische Einkünfte",
+      "frage": "Wie hoch sind die Einkünfte je Staat in Euro (nach deutschem Steuerrecht ermittelt), davon Teileinkünfteverfahren, Teilfreistellungsbeträge und die bereits abgezogenen ausländischen Steuern (§ 34c Abs. 2 / Abs. 3 EStG)?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei ausländischen Einkünften",
+      "wiederholbar_je": "Staat / Spezial-Investmentfonds",
+      "speist_felder": [
+        "z07_kz107_einkuenfte",
+        "z08_kz108_einkuenfte_3_nr_40",
+        "z09_kz115_teilfreistellung",
+        "z10_kz113_abgezogene_steuer_34c_abs2",
+        "z11_abgezogene_steuer_34c_abs3"
+      ],
+      "belege": [
+        "Einnahmen-/Kostenaufstellung",
+        "Kontoauszüge",
+        "Fondsabrechnung/Steuerbescheinigung",
+        "Umrechnungskurs-Nachweis"
+      ]
+    },
+    {
+      "id": "a_steuern",
+      "block": "Ausländische Steuern",
+      "frage": "Welche ausländische Steuer wurde je Staat gezahlt und soll angerechnet werden? Sind davon fiktive Steuern nach einem Doppelbesteuerungsabkommen?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei ausländischer Steuer",
+      "wiederholbar_je": "Staat / Spezial-Investmentfonds",
+      "speist_felder": [
+        "z12_kz109_anzurechnende_steuern",
+        "z13_fiktive_steuern_dba"
+      ],
+      "belege": [
+        "ausländischer Steuerbescheid",
+        "Zahlungsnachweis der Steuer",
+        "Quellensteuer-Bescheinigung"
+      ]
+    },
+    {
+      "id": "a_pauschal",
+      "block": "Pauschalierung",
+      "frage": "Möchten Sie für ausländische Einkünfte, die oben nicht enthalten sind, die Pauschalbesteuerung nach § 34c Abs. 5 EStG beantragen? Wie hoch sind diese Einkünfte?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur in der ersten Anlage AUS",
+      "speist_felder": [
+        "z14_kz800_pauschalierung"
+      ],
+      "belege": [
+        "Einkunftsnachweise"
+      ]
+    },
+    {
+      "id": "a_50d",
+      "block": "Steueranrechnung § 50d",
+      "frage": "Gibt es Einkünfte/ausländische Steuer nach § 50d Abs. 7 EStG (Arbeitslohn) oder § 50d Abs. 10 EStG (Anlagen G, S)? Beträge?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur in der ersten Anlage AUS",
+      "speist_felder": [
+        "z15_kz827_einkuenfte_50d_abs7",
+        "z16_kz828_anrechenbare_steuer_50d_abs7",
+        "z17_kz824_einkuenfte_50d_abs10",
+        "z18_kz825_anrechenbare_steuer_50d_abs10"
+      ],
+      "belege": [
+        "Bescheinigung über ausländische Steuer",
+        "Lohnabrechnungen",
+        "Gewinnermittlung"
+      ]
+    },
+    {
+      "id": "a_hinzurechnung",
+      "block": "Hinzurechnungsbesteuerung (AStG)",
+      "frage": "Haben Sie einen Hinzurechnungsbetrag aus einer ausländischen Zwischengesellschaft (§§ 7–13 AStG)? Welches Finanzamt hat festgestellt, unter welcher Steuernummer, in welchem Staat, und wie hoch sind Betrag und anzurechnende Steuern?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur in der ersten Anlage AUS",
+      "speist_felder": [
+        "z19_hb_finanzamt",
+        "z20_hb_steuernummer",
+        "z21_hb_staat",
+        "z22_kz801_hinzurechnungsbetrag",
+        "z23_kz802_steuern_12_abs1",
+        "z24_kz803_steuern_12_abs2"
+      ],
+      "belege": [
+        "Feststellungsbescheid zum Hinzurechnungsbetrag"
+      ]
+    },
+    {
+      "id": "a_stiftung",
+      "block": "Familienstiftung (AStG)",
+      "frage": "Haben Sie Einkünfte einer ausländischen Familienstiftung (§ 15 AStG)? Bezeichnung, Finanzamt und Steuernummer der Feststellung, Betrag und anzurechnende Steuern?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur in der ersten Anlage AUS",
+      "speist_felder": [
+        "z25_stiftung_bezeichnung",
+        "z26_stiftung_finanzamt",
+        "z27_stiftung_steuernummer",
+        "z28_kz818_stiftung_betrag",
+        "z29_kz819_stiftung_steuern_15_abs5",
+        "z30_kz820_stiftung_steuern_15_abs11"
+      ],
+      "belege": [
+        "Feststellungsbescheid",
+        "Stiftungsunterlagen"
+      ]
+    },
+    {
+      "id": "a_verluste_2a",
+      "block": "Negative ausländische Einkünfte (§ 2a EStG)",
+      "frage": "Hatten Sie negative ausländische Einkünfte (§ 2a Abs. 1 EStG), die nicht nach DBA steuerfrei sind? Staat, Nummer nach § 2a, Verluste aus 1985–2024, nicht ausgleichsfähige Verluste 2025, positive Einkünfte 2025, Fundstellen in den Anlagen.",
+      "erlaeuterung": "Die Summe (Spalte 8) wird berechnet.",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei § 2a-Verlusten",
+      "wiederholbar_je": "Zeile (max. 5)",
+      "speist_felder": [
+        "z31_35_staat",
+        "z31_35_2a_nr",
+        "z31_35_verluste_1985_2024",
+        "z31_35_nicht_ausgleichsfaehig_2025",
+        "z31_35_enthalten_in_spalte5",
+        "z31_35_positive_einkuenfte_2025",
+        "z31_35_enthalten_in_spalte7"
+      ],
+      "belege": [
+        "Verlustfeststellungsbescheid",
+        "Aufstellung der Verluste"
+      ]
+    },
+    {
+      "id": "a_progression",
+      "block": "Progressionsvorbehalt",
+      "frage": "Hatten Sie 2025 Einkünfte aus einem Staat, mit dem ein Doppelbesteuerungsabkommen besteht und die in Deutschland steuerfrei sind? Staat, Einkunftsquelle, Einkunftsart, Betrag in Euro.",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei DBA-steuerfreien Einkünften",
+      "wiederholbar_je": "Einkunftsquelle (max. 5)",
+      "speist_felder": [
+        "z36_40_staat",
+        "z36_40_einkunftsquelle",
+        "z36_40_einkunftsart",
+        "z36_40_kz810_einkuenfte"
+      ],
+      "belege": [
+        "ausländische Einkommensnachweise",
+        "Steuerbescheid des Quellenstaats",
+        "Gehalts-/Mietabrechnungen"
+      ]
+    },
+    {
+      "id": "a_progression_zus",
+      "block": "Progressionsvorbehalt",
+      "frage": "Gehören dazu ausländische Kapitalerträge (Abgeltungsteuersatz-Fälle), Gewinne aus gewerblichen Betriebsstätten mit Hinzurechnung nach § 2a Abs. 3/4 EStG oder außerordentliche Einkünfte? Beträge? Betreffen die Einkünfte ein Steuerstundungsmodell (§ 15b EStG)? In welcher Zeile?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei DBA-steuerfreien Einkünften",
+      "speist_felder": [
+        "z41_kz817_kapitalertraege_32d",
+        "z42_kz815_gewinne_betriebsstaetten",
+        "z43_kz816_ausserordentliche_einkuenfte",
+        "z44_steuerstundungsmodell_zeile"
+      ],
+      "belege": [
+        "Einkunftsnachweise",
+        "Fondsunterlagen/Prospekt zum Steuerstundungsmodell"
+      ]
+    },
+    {
+      "id": "a_veraeusserung",
+      "block": "Private Veräußerungsgeschäfte",
+      "frage": "Gab es DBA-steuerfreie Einkünfte aus privaten Veräußerungsgeschäften (§ 23 EStG)? Staat, Einkunftsquelle, Betrag?",
+      "antworttyp": "betrag",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei solchen Veräußerungen",
+      "speist_felder": [
+        "z45_staat",
+        "z45_einkunftsquelle",
+        "z45_kz826_einkuenfte"
+      ],
+      "belege": [
+        "Kauf-/Verkaufsabrechnung",
+        "Notarvertrag"
+      ]
+    },
+    {
+      "id": "a_10d",
+      "block": "Verlustabzug (§ 10d EStG)",
+      "frage": "Wurden zum 31.12.2024 verbleibende negative Einkünfte nach § 10d EStG festgestellt? Möchten Sie auf den Verlustrücktrag nach 2024 verzichten?",
+      "antworttyp": "ja_nein",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei Verlusten",
+      "speist_felder": [
+        "z46_negative_einkuenfte_10d_festgestellt",
+        "z47_verzicht_verlustruecktrag"
+      ],
+      "belege": [
+        "Verlustfeststellungsbescheid 2024"
+      ]
+    },
+    {
+      "id": "a_verluste_dba",
+      "block": "Negative DBA-Einkünfte (§ 2a EStG)",
+      "frage": "Hatten Sie nach DBA steuerfreie negative Einkünfte (§ 2a Abs. 1 EStG)? Staat, Nummer nach § 2a, Verluste 1985–2024, nicht ausgleichsfähige Verluste 2025, positive Einkünfte 2025, Fundstelle der positiven Summe.",
+      "erlaeuterung": "Die Summe (Spalte 6) wird berechnet.",
+      "antworttyp": "liste",
+      "pflicht": "bedingt",
+      "bedingung": "Nur bei solchen Verlusten",
+      "wiederholbar_je": "Zeile (max. 5)",
+      "speist_felder": [
+        "z48_52_staat",
+        "z48_52_2a_nr",
+        "z48_52_verluste_1985_2024",
+        "z48_52_nicht_ausgleichsfaehig_2025",
+        "z48_52_positive_einkuenfte_2025",
+        "z48_52_enthalten_in_zeile"
+      ],
+      "belege": [
+        "Verlustfeststellungsbescheid",
+        "Aufstellung der Verluste"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # ELSTER-Portal: Ausfüllhinweise aus der Praxis
 
-**Stand:** 2026-11-24
+**Stand:** 2026-12-16
 **Zweck:** Portal- und Formularwissen für das Ausfüllen von ESt 1 C (Anlage S), ESt 1 D (Anlage FG bzw. FG-S), Anlage EÜR und USt 2 A (Anlage UN) im Mein-ELSTER-Portal.
 **Abgrenzung:** Die festen Betriebsregeln (keine fiktiven Daten, Absenden nur mit ausdrücklicher Freigabe, Zertifikat HH/ZH nach Mandatsnummer, Passwörter nur über Secrets, Übermittlungsprotokoll) stehen in [`../elster-formularausfuellung-ablauf.md`](../elster-formularausfuellung-ablauf.md). Diese Seite ergänzt den Ablauf um Beobachtungen aus der Portal-UI; sie ersetzt ihn nicht.
 **Quellen:** Amtliche Vordrucke und ELSTER-Hilfe der betreffenden Veranlagungszeiträume sowie wiederkehrende Prüfergebnisse im Portal. Keine Mandats-, Personen- oder Betragsdaten.
@@ -70,8 +70,8 @@ print(len(text))
 
 ## 4. Mitwirkung und Vertretung
 
-- In der Mitwirkung einer befugten Person steht der Name stets **„Obenhaus International Tax GmbH“**.
-- Einzelne Namensfelder der ESt 1 C (insbesondere beim Empfangsbevollmächtigten) haben ein beobachtetes **Längenlimit von 25 Zeichen**. Die vollständige Firma hat mehr Zeichen. Wird gekürzt, die verwendete Schreibweise dokumentieren und nicht durch eine erfundene andere Bezeichnung ersetzen.
+- **Kanzleivorgabe (Korrektur Nils Obenhaus 13.12.2026):** keine Angaben zur Mitwirkung und keine E-Mail-Adresse in ELSTER-Erklärungen eintragen; alle Mitwirkungsfelder bleiben leer.
+- Einzelne Namensfelder der ESt 1 C (insbesondere beim Empfangsbevollmächtigten) haben ein beobachtetes **Längenlimit von 25 Zeichen**. Wird ein längerer Name gekürzt, die verwendete Schreibweise dokumentieren und nicht durch eine erfundene andere Bezeichnung ersetzen.
 - Empfangsbevollmächtigter nach § 123 AO: Name bzw. Firmenname sowie Anschrift sind typische Pflichtangaben. Das Portal kann auch bei einer juristischen Person einen **Vornamen** verlangen. Einen Vornamen nicht erfinden; die Lösung mit dem Nutzer abstimmen.
 - **Kanzleivorgabe:** In der ESt 1 D das Kästchen „Der Feststellungsbescheid soll an einen Zustellbevollmächtigten gemäß der dem Finanzamt vorliegenden Bekanntgabevollmacht gesandt werden“ **niemals ankreuzen**. Eine etwaige Bekanntgabevollmacht bleibt davon unberührt; der Bescheidadressat wird über die dafür vorgesehenen Anschriftfelder gesetzt.
 - Anlage UN: das Kästchen zur Authentifizierung durch den Bevollmächtigten (§ 150 Abs. 3 AO) nur ankreuzen, wenn das dem zugelassenen Vertretungsverhältnis und der bisherigen Abgabepraxis entspricht.
@@ -212,7 +212,7 @@ Dieses Muster ist eine Kanzleipraxis für die Formularwahl, keine abschliessende
 1. Richtiges Formular des Jahres, Felder nach Bezeichnung, nicht nach Vorjahres-Zeile.
 2. Kein paralleler Bearbeiter im selben Formular; keine fremden Mandantenentwürfe geöffnet.
 3. Freitexte: höchstens 999 Zeichen, kein Gedankenstrich, Beträge stimmig, Linien ESt/USt konsistent, Abschnitt aktiviert.
-4. Mitwirkung „Obenhaus International Tax GmbH“; Zustellbevollmächtigten-Kästchen in der ESt 1 D nicht gesetzt.
+4. Keine Angaben zur Mitwirkung und keine E-Mail-Adresse eingetragen; Zustellbevollmächtigten-Kästchen in der ESt 1 D nicht gesetzt.
 5. EÜR: Entnahmen und Einlagen gesetzt; vereinnahmte Umsatzsteuer gesetzt (gegebenenfalls 0,00); Kleinunternehmer nur wenn einschlägig; Bewirtung 70 %.
 6. Feststellung und ESt 1 C: Gewinn identisch (ganze Euro); in der Anlage S Kz 110 oder Kz 100, nicht beide; kein Betriebsstätten-Text in der ESt 1 C, wenn er in der ESt 1 D steht.
 7. USt: Kz 125/Anlage UN, Vorauszahlungssoll nicht erfunden, Zuständigkeit nach UStZustV geprüft.
